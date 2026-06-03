@@ -27,3 +27,14 @@ Updated [[brain-sense]] (3-component architecture, Planner, peers/, sync/privacy
 [[team-brain-merging]] (divergence confirmed + PII), [[future-directions]], and
 all 3 people pages. Updated `index.md`.
 ⚠️ Flagged 1 contradiction: Asela's leave start (11 June vs 4th) on his page.
+
+## [2026-06-03] lint | Health check (22 pages)
+No orphans (every page ≥2 inbound links); no broken wikilinks. Findings:
+(1) raw/ source links lack `.vtt` ext → won't resolve in Obsidian;
+(2) Asela leave-date contradiction still open;
+(3) [[future-directions]] duplicates [[team-psychology-and-intersubjectivity]] +
+the Planner section on [[brain-sense]] — trim to pointers;
+(4) [[apec-ai-hackathon]] deadline phrasing "~11–12" → tighten to 12 June.
+Gaps: no page yet for Brain Sense Planner / Merger / Code analyzer; research
+papers not ingested here; open questions (conflict scope, alert delivery,
+repo privacy). Awaiting user go-ahead on fixes.
