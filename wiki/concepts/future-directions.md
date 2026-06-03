@@ -28,15 +28,12 @@ core [[team-brain-merging|merge]]. Captured as candidates, not commitments.
   human–system interaction logs.
 
 ## Psychological layer
-- **Big Five** analysis of individuals, aggregated to a **team psychological
-  profile** (e.g. "five introverts" → a different project character). Goal: model
-  what's *not* in the code.
+- Now has its own page → [[team-psychology-and-intersubjectivity]] (Big Five,
+  MBTI/Jung, team profile, intersubjectivity).
 
 ## Setup wizard / website
-- A web flow: log in, describe the project, add members; each member picks an
-  [[ingestion-archetypes-ontologies|archetype]]. It then creates the GitHub team
-  + individual repos and any initial scaffolding. MVP = just create 1 team repo
-  + N member repos.
+- Now active on the project → the **Brain Sense Planner** (see
+  [[brain-sense-planner]] and [[brain-sense]]).
 
 ## Inspiration
 - An unidentified prolific Claude-skills author (name garbled in transcript;

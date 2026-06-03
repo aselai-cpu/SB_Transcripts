@@ -6,7 +6,7 @@ client: "[[apec-ai-hackathon]]"
 project: "[[brain-sense]]"
 tags: [hackathon, ontology, tacit-knowledge, design]
 participants: ["[[asela-illayapparachchi]]", "[[ameen-a]]", "[[annabel-tukiman]]"]
-sources: ["[[raw/transcripts/GMT20260603-022727_Recording.transcript]]"]
+sources: ["[[raw/transcripts/GMT20260603-022727_Recording.transcript.vtt]]"]
 duration: ~1h15
 follows: "[[2026-06-02-brain-sense-design-discussion]]"
 ---

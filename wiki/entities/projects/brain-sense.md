@@ -34,7 +34,7 @@ grounded in [[meta-ethnography-and-cis]]. What it's *for*:
 3. **Code analyzer** — verifies conversational claims against the codebase as
    ground truth ([[code-as-ground-truth]]). "Where AI works comes in."
 
-Plus a **Setup wizard / "Brain Sense Planner" website** — describe project, add
+Plus a **Setup wizard** — the [[brain-sense-planner]]: describe project, add
 members, members pick archetypes → creates GitHub team + individual repos +
 initial scaffolding. (Asela to spec + build via Claude/Superpowers.)
 
@@ -56,7 +56,7 @@ initial scaffolding. (Asela to spec + build via Claude/Superpowers.)
   (records WebM UI demos).
 
 ## Milestones
-- **Round 1: video demo**, due ~June 11–12 (Pacific). Top 5 per region advance.
+- **Round 1: video demo**, last day to publish **12 June** (Pacific). Top 5 per region advance.
 - Dogfood first: [[dogfood-individual-brains-then-merge]].
 
 ## Team → [[asela-illayapparachchi]], [[ameen-a]], [[annabel-tukiman]]

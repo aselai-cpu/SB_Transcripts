@@ -38,3 +38,11 @@ the Planner section on [[brain-sense]] — trim to pointers;
 Gaps: no page yet for Brain Sense Planner / Merger / Code analyzer; research
 papers not ingested here; open questions (conflict scope, alert delivery,
 repo privacy). Awaiting user go-ahead on fixes.
+
+## [2026-06-03] lint-fix | Applied lint fixes
+(1) Added `.vtt` to both raw source links (resolve in Obsidian).
+(2) Resolved leave-date contradiction → Asela on leave from 4 June (confirmed).
+(3) Trimmed [[future-directions]] duplicates to pointers.
+(4) Tightened deadline to 12 June on [[apec-ai-hackathon]] + [[brain-sense]].
+New: created [[brain-sense-planner]] stub; wired into hub, Asela, future-directions, index.
+Re-checked: no orphans, no broken wikilinks.

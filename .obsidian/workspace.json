@@ -41,10 +41,14 @@
                 "id": "d4835a8e08cea48c",
                 "type": "leaf",
                 "state": {
-                  "type": "graph",
-                  "state": {},
-                  "icon": "lucide-git-fork",
-                  "title": "Graph view"
+                  "type": "markdown",
+                  "state": {
+                    "file": "wiki/entities/clients/apec-ai-hackathon.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "apec-ai-hackathon"
                 }
               }
             ],
@@ -175,6 +179,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "wiki/entities/clients/apec-ai-hackathon.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -184,7 +189,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for apec-ai-hackathon"
             }
           },
           {
@@ -193,11 +198,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "wiki/entities/clients/apec-ai-hackathon.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from apec-ai-hackathon"
             }
           },
           {
@@ -235,12 +241,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "wiki/entities/clients/apec-ai-hackathon.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of apec-ai-hackathon"
             }
           }
         ]
@@ -264,6 +271,10 @@
   },
   "active": "d4835a8e08cea48c",
   "lastOpenFiles": [
+    "wiki/entities/projects/brain-sense-planner.md",
+    "wiki/entities/people/ameen-a.md",
+    "wiki/entities/people/annabel-tukiman.md",
+    "wiki/entities/people/asela-illayapparachchi.md",
     "wiki/decisions/pii-guardrail-at-merge.md",
     "wiki/decisions/adopt-ontology-based-ingestion.md",
     "wiki/concepts/team-psychology-and-intersubjectivity.md",
@@ -279,9 +290,6 @@
     "wiki/concepts/team-brain-merging.md",
     "wiki/decisions/start-with-gcp.md",
     "wiki/entities/clients/apec-ai-hackathon.md",
-    "wiki/entities/people/ameen-a.md",
-    "wiki/entities/people/annabel-tukiman.md",
-    "wiki/entities/people/asela-illayapparachchi.md",
     "wiki/entities/projects/brain-sense.md",
     "wiki/meetings/2026-06-02-brain-sense-design-discussion.md"
   ]

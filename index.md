@@ -9,6 +9,7 @@ Updated on every ingest.
 
 ## Projects
 - [[brain-sense]] — hackathon project: an LLM second brain whose novelty is merging individual brains into a team brain. *(hub)*
+- [[brain-sense-planner]] — setup-wizard component: generates team + member repos. *(planned)*
 
 ## People
 - [[asela-illayapparachchi]] — team; driving the design and the merging concept.

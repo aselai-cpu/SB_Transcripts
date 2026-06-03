@@ -34,9 +34,8 @@ hands-on with second brains so far.
 - Doing the Anthropic certification (Claude API course) but paused for ~a week.
 - Uses Whisper for voice input; builds via Claude + Superpowers.
 
-> ⚠️ Contradiction: leave start given as "from 11 June" (per
-> [[2026-06-02-brain-sense-design-discussion]]) vs "on leave from the 4th" (per
-> [[2026-06-03-brain-sense-ontology-deep-dive]]). Needs confirming.
+- **On leave from 4 June** (confirmed). The day-1 "from 11 June" reference was
+  about the video-deadline week, not his leave start.
 
 ## Lesson noted
 His **HTX** submission was not selected; he believes he **over-engineered / went
@@ -45,7 +44,7 @@ deliverables within scope and **validatable**.
 
 ## Action items (as of [[2026-06-03-brain-sense-ontology-deep-dive]])
 - Finalize the ontology-based LLM-wiki prompt (needs fixes).
-- Spec + build the **Brain Sense Planner** website via Claude.
+- Spec + build the [[brain-sense-planner]] website via Claude.
 - Share **Playwright** WebM demos of any UI; produce a POC/artifacts before 12 June.
 
 ## Projects → [[brain-sense]]

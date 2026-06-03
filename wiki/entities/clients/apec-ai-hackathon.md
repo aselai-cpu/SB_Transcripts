@@ -11,8 +11,8 @@ entering. (Treated as the "client/org" context here.)
 
 ## What's known
 - Regional hackathon (APEC). Teams compete within their region.
-- **Round 1 deliverable: a video demo**, due ~**June 11–12** (Pacific time;
-  likely ~June 13 locally).
+- **Round 1 deliverable: a video demo**. **Last day to publish: 12 June**
+  (confirmed day 2; Pacific time).
 - **Top 5 teams per region** advance.
 - ~66 projects observed in the participant list (Asela had recalled ~80).
 - All Singapore teams appear to share the **same mentor**.

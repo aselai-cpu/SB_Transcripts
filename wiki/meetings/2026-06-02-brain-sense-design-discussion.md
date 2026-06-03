@@ -6,7 +6,7 @@ client: "[[apec-ai-hackathon]]"
 project: "[[brain-sense]]"
 tags: [hackathon, design, second-brain, kickoff]
 participants: ["[[asela-illayapparachchi]]", "[[ameen-a]]", "[[annabel-tukiman]]"]
-sources: ["[[raw/transcripts/GMT20260602-063032_Recording.transcript]]"]
+sources: ["[[raw/transcripts/GMT20260602-063032_Recording.transcript.vtt]]"]
 duration: ~2h
 ---
 
