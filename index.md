@@ -4,25 +4,32 @@ Content catalog of the wiki. Every page listed under its category with a
 one-line summary. Read this first when answering a query, then drill into pages.
 Updated on every ingest.
 
-> Empty for now — pages appear here as sources are ingested.
-
 ## Clients
-_(client hub pages — `wiki/entities/clients/`)_
+- [[apec-ai-hackathon]] — the regional hackathon context for Brain Sense (Round 1 = video demo, ~June 11–12).
 
 ## Projects
-_(project hub pages — `wiki/entities/projects/`)_
+- [[brain-sense]] — hackathon project: an LLM second brain whose novelty is merging individual brains into a team brain. *(hub)*
 
 ## People
-_(people pages — `wiki/entities/people/`)_
+- [[asela-illayapparachchi]] — team; driving the design and the merging concept.
+- [[ameen-a]] — team; clarifier on second-brain vs RAG; doing Claude API course.
+- [[annabel-tukiman]] — team; owns cloud/infra (GCP via NEO); doing agent-skills course.
 
 ## Meetings
-_(meeting/call pages — `wiki/meetings/`)_
+- [[2026-06-02-brain-sense-design-discussion]] — 2h design discussion + live demo; concept, merging, cloud, dogfood plan.
 
 ## Decisions
-_(decision pages — `wiki/decisions/`)_
+- [[build-on-karpathy-llm-wiki]] — adopt Karpathy's ingest/query/lint LLM-wiki base.
+- [[core-novelty-brain-merging]] — the differentiator is merging brains into a team brain.
+- [[start-with-gcp]] — GCP first, local-first on Docker, AWS as fallback.
+- [[dogfood-individual-brains-then-merge]] — each member builds a brain, then merge locally.
 
 ## Concepts
-_(methodologies, themes, recurring ideas — `wiki/concepts/`)_
+- [[second-brain-vs-rag]] — synthesis-at-ingest dual pass; RAG is a subset.
+- [[team-brain-merging]] — core merge mechanism: reconcile divergent member wikis.
+- [[meta-ethnography-and-cis]] — theory behind merging (reciprocal translation, CIS).
+- [[ingestion-archetypes-ontologies]] — summarization vs ontology extraction; archetypes drive diversity.
+- [[future-directions]] — speculative value-add: analytics, psychology, setup wizard.
 
 ## Sources
-_(article/paper summary pages — `wiki/sources/`)_
+- _(transcript raw source summarized by [[2026-06-02-brain-sense-design-discussion]])_
