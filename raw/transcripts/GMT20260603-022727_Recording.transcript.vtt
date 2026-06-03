@@ -1,0 +1,3182 @@
+WEBVTT
+
+1
+00:03:09.280 --> 00:03:11.060
+Annabel Tukiman: Mmm… Acela?
+
+2
+00:03:12.690 --> 00:03:14.140
+Annabel Tukiman: Wait, sorry, can you hear me?
+
+3
+00:03:14.280 --> 00:03:15.020
+Annabel Tukiman: Okay.
+
+4
+00:03:18.060 --> 00:03:20.869
+Asela Illayapparachchi: Sorry, I think my… I rolled somewhere.
+
+5
+00:03:22.340 --> 00:03:29.169
+Annabel Tukiman: I actually had issues, like, ingesting the transcript. For some reason, it doesn't go to the wiki.
+
+6
+00:03:30.860 --> 00:03:33.090
+Asela Illayapparachchi: What it says, sir? Any…
+
+7
+00:03:33.940 --> 00:03:38.170
+Asela Illayapparachchi: Because sometimes, like, the prompt will ask whether you want to continue or something like that.
+
+8
+00:03:38.650 --> 00:03:40.770
+Annabel Tukiman: Oh, okay, let me…
+
+9
+00:03:48.720 --> 00:03:50.679
+Annabel Tukiman: Oh, wait, yeah, okay, nice.
+
+10
+00:03:50.950 --> 00:03:54.240
+Asela Illayapparachchi: It will ask, whether to continue or something, right?
+
+11
+00:03:56.120 --> 00:04:01.730
+Annabel Tukiman: Yeah, I guess… Its response was, does this framing look right? Okay, let me…
+
+12
+00:04:34.300 --> 00:04:35.300
+Ameen A: I'm looking.
+
+13
+00:04:36.110 --> 00:04:36.890
+Asela Illayapparachchi: Good morning.
+
+14
+00:05:01.520 --> 00:05:02.839
+Ameen A: our learnings.
+
+15
+00:05:05.460 --> 00:05:07.110
+Ameen A: So what's the plan?
+
+16
+00:05:08.420 --> 00:05:10.449
+Asela Illayapparachchi: Yep, have you guys,
+
+17
+00:05:10.650 --> 00:05:12.730
+Asela Illayapparachchi: Annabelle was trying to ingest things.
+
+18
+00:05:17.030 --> 00:05:18.939
+Ameen A: Yeah, I'm trying to enjoy this as well.
+
+19
+00:05:23.970 --> 00:05:28.160
+Asela Illayapparachchi: Let me share my screen. I ingested, so this is how it looks like,
+
+20
+00:05:50.200 --> 00:05:51.060
+Asela Illayapparachchi: This one?
+
+21
+00:05:51.300 --> 00:05:55.910
+Asela Illayapparachchi: So this was the basic English, and, like, I put the transcript here.
+
+22
+00:06:00.260 --> 00:06:03.359
+Asela Illayapparachchi: Is it not deleting the data?
+
+23
+00:06:04.230 --> 00:06:08.260
+Asela Illayapparachchi: Oh, sorry, I think it doesn't show it, because it's a VTT file.
+
+24
+00:06:12.960 --> 00:06:14.969
+Asela Illayapparachchi: I didn't put it as a markdown.
+
+25
+00:06:15.760 --> 00:06:20.640
+Asela Illayapparachchi: So, okay, here itself, we can do it, like, what I will do is, like,
+
+26
+00:06:21.960 --> 00:06:24.729
+Asela Illayapparachchi: Here, that, the plugin is not there.
+
+27
+00:06:37.110 --> 00:06:43.789
+Annabel Tukiman: By the way, do you know, like, for Obsidian, do we have to actually install the plugins for each project, or…
+
+28
+00:06:44.060 --> 00:06:48.200
+Asela Illayapparachchi: Yeah, it is, I mean, it is local, right? That is why you want.
+
+29
+00:06:48.200 --> 00:06:48.610
+Annabel Tukiman: I see.
+
+30
+00:06:48.610 --> 00:06:55.220
+Asela Illayapparachchi: the thing is, yeah, let me show you why it is done. I mean, that is the beauty of Obsidian as well.
+
+31
+00:06:55.640 --> 00:07:01.800
+Asela Illayapparachchi: Because it is very local, so that you can share, and you can start from where another person has done.
+
+32
+00:07:03.870 --> 00:07:07.829
+Asela Illayapparachchi: So, so this is our Obsidian folder, right? If I go in VI…
+
+33
+00:07:08.020 --> 00:07:09.950
+Asela Illayapparachchi: So here you can see that,
+
+34
+00:07:10.820 --> 00:07:14.470
+Asela Illayapparachchi: All the obsidian configurations are in .obsidian folder.
+
+35
+00:07:15.330 --> 00:07:19.330
+Asela Illayapparachchi: So, whenever you install a plugin, Right,
+
+36
+00:07:19.930 --> 00:07:23.390
+Asela Illayapparachchi: So the plugins are here, like, which plugins you had.
+
+37
+00:07:24.140 --> 00:07:32.030
+Asela Illayapparachchi: So then, like, if someone opened the same vault in Obsidian, so that specific plugins that you have installed will be loaded.
+
+38
+00:07:33.180 --> 00:07:34.030
+Annabel Tukiman: Nice.
+
+39
+00:07:34.630 --> 00:07:35.470
+Annabel Tukiman: Thank you.
+
+40
+00:07:37.350 --> 00:07:42.520
+Asela Illayapparachchi: So, I think, we look into this one, right? Terminal, right? So, this is the terminal…
+
+41
+00:07:42.980 --> 00:07:46.220
+Asela Illayapparachchi: manifest and, other ones.
+
+42
+00:07:49.240 --> 00:07:53.110
+Ameen A: Any reason, why we choose Obsidian? So…
+
+43
+00:07:53.410 --> 00:07:58.979
+Asela Illayapparachchi: The… the obsidian for second brain, obsidian is the default,
+
+44
+00:07:59.450 --> 00:08:05.149
+Asela Illayapparachchi: I mean, initially, the Andrikarpati prompt is also, like, targeting Obsidian.
+
+45
+00:08:07.310 --> 00:08:13.960
+Asela Illayapparachchi: And, the Notion was not picked, because Notion is a very proprietary tool, like, it has its own… I mean, it was…
+
+46
+00:08:14.260 --> 00:08:19.560
+Asela Illayapparachchi: the whole control with the Notion company. In Obsidian, it's like a kind of a…
+
+47
+00:08:19.860 --> 00:08:21.760
+Asela Illayapparachchi: Free to use, not taking up.
+
+48
+00:08:22.260 --> 00:08:29.709
+Asela Illayapparachchi: The commercial version, what only does is, like, syncing your notes between multiple Obsidian, notebooks.
+
+49
+00:08:29.940 --> 00:08:30.770
+Ameen A: Right.
+
+50
+00:08:33.990 --> 00:08:38.470
+Asela Illayapparachchi: So if you, if you search Second Brain in YouTube, like, always it is Obsidian.
+
+51
+00:08:38.570 --> 00:08:39.520
+Asela Illayapparachchi: Either.
+
+52
+00:08:40.909 --> 00:08:47.120
+Asela Illayapparachchi: The, the, the, I think most attractive part is the… The graph, like, people…
+
+53
+00:08:47.900 --> 00:08:53.080
+Asela Illayapparachchi: I mean, it depends on how they are using it, but it is kind of a…
+
+54
+00:08:54.210 --> 00:08:56.600
+Asela Illayapparachchi: Quite nice to have, kind of a thing.
+
+55
+00:08:56.730 --> 00:08:58.730
+Asela Illayapparachchi: So this was, like, what is ingested.
+
+56
+00:08:59.560 --> 00:09:00.380
+Ameen A: Right.
+
+57
+00:09:00.380 --> 00:09:03.279
+Asela Illayapparachchi: So here, I came to show the raw file, right?
+
+58
+00:09:04.340 --> 00:09:08.689
+Asela Illayapparachchi: So in the transcript, so here, the raw file is there in this folder.
+
+59
+00:09:08.870 --> 00:09:12.029
+Asela Illayapparachchi: But it was not showing, because it is a VTT file,
+
+60
+00:09:16.150 --> 00:09:17.710
+Asela Illayapparachchi: Ctrl-W.
+
+61
+00:09:18.510 --> 00:09:20.290
+Asela Illayapparachchi: Yeah, it's a VTT file.
+
+62
+00:09:20.600 --> 00:09:22.709
+Asela Illayapparachchi: That is why it is not showing here.
+
+63
+00:09:24.480 --> 00:09:27.489
+Asela Illayapparachchi: So it is there, so what I did was I ingested it.
+
+64
+00:09:29.310 --> 00:09:35.869
+Asela Illayapparachchi: So then, these are the content, like, so these are the content created.
+
+65
+00:09:36.590 --> 00:09:37.470
+Asela Illayapparachchi: Through that.
+
+66
+00:09:38.220 --> 00:09:38.920
+Ameen A: Hmm.
+
+67
+00:09:39.670 --> 00:09:44.219
+Asela Illayapparachchi: So, since VTT had our… and Zoom has our names, right?
+
+68
+00:09:44.610 --> 00:09:51.480
+Asela Illayapparachchi: So it figured… picked up the names. So this is basic, LLM wiki prompt.
+
+69
+00:09:52.400 --> 00:09:54.709
+Asela Illayapparachchi: So these were the ideas captured.
+
+70
+00:09:54.860 --> 00:09:57.559
+Asela Illayapparachchi: So this is how things are connected now.
+
+71
+00:09:58.360 --> 00:10:04.870
+Asela Illayapparachchi: Right, I think everything is connected to the log, and Index.
+
+72
+00:10:05.170 --> 00:10:07.600
+Asela Illayapparachchi: But what we can do is,
+
+73
+00:10:13.070 --> 00:10:16.259
+Asela Illayapparachchi: Yeah, add a filter to… Only show wiki.
+
+74
+00:10:33.050 --> 00:10:39.430
+Asela Illayapparachchi: So, this is how things are connected. So, all related to brain, since?
+
+75
+00:10:40.230 --> 00:10:46.089
+Asela Illayapparachchi: So these ideas are there, like, here, your idea, yeah, I mean…
+
+76
+00:10:46.850 --> 00:10:49.219
+Asela Illayapparachchi: Discussions that you were connected to.
+
+77
+00:10:49.880 --> 00:10:51.979
+Asela Illayapparachchi: And Annabelle is here.
+
+78
+00:10:53.690 --> 00:10:57.579
+Asela Illayapparachchi: Right? And this is our… the… the main transcript.
+
+79
+00:10:58.330 --> 00:11:00.820
+Asela Illayapparachchi: A transcript, summary, right?
+
+80
+00:11:06.310 --> 00:11:07.020
+Ameen A: Hmm.
+
+81
+00:11:07.370 --> 00:11:11.480
+Asela Illayapparachchi: So it was capturing this information, right? Video demo round one.
+
+82
+00:11:11.840 --> 00:11:18.219
+Asela Illayapparachchi: June 11, 12. I mean, it was not captured from the other sources, because it is very isolated, it's all from the…
+
+83
+00:11:18.530 --> 00:11:19.440
+Asela Illayapparachchi: Transcript.
+
+84
+00:11:33.760 --> 00:11:35.789
+Asela Illayapparachchi: Right? Then the brain sends.
+
+85
+00:11:43.580 --> 00:11:47.070
+Asela Illayapparachchi: In a way, it is like meeting minutes, right? There are…
+
+86
+00:11:47.230 --> 00:11:49.850
+Asela Illayapparachchi: Apps already, like, do the meeting minutes.
+
+87
+00:11:50.030 --> 00:11:55.009
+Asela Illayapparachchi: If you do the con… The… conversation with,
+
+88
+00:11:55.670 --> 00:12:05.320
+Asela Illayapparachchi: where meeting minutes were, like, automatically taken, like, it will create a summary. But the thing is, the idea is, like, capturing the same sense, in a different angle.
+
+89
+00:12:14.200 --> 00:12:21.490
+Annabel Tukiman: Okay, when I ingested my… the transcript, like… For example, for entities…
+
+90
+00:12:21.960 --> 00:12:32.599
+Annabel Tukiman: the people doesn't get put under a different… a separate folder. It's just under entities, so it's, like, Amin, Annabelle, Acela under entities instead of entities people.
+
+91
+00:12:33.160 --> 00:12:34.100
+Annabel Tukiman: Brilliant.
+
+92
+00:12:34.100 --> 00:12:45.890
+Asela Illayapparachchi: It depends on the model that you're using, what is… I mean, it all depends, LLM model, and as well as, like, what are the options you are given when creating the LLMB key?
+
+93
+00:12:46.470 --> 00:12:49.070
+Asela Illayapparachchi: Because it will initially ask you some questions, right?
+
+94
+00:12:51.650 --> 00:12:59.380
+Annabel Tukiman: It just wrote a summary of it, and asked me if it's correct framing, and then if yes, it'll write the leaky.
+
+95
+00:12:59.380 --> 00:13:03.010
+Asela Illayapparachchi: Did you put the option, like, planning, shift tab?
+
+96
+00:13:03.900 --> 00:13:06.230
+Annabel Tukiman: Oh my gosh, I forgot to put it here.
+
+97
+00:13:06.230 --> 00:13:11.420
+Asela Illayapparachchi: Yeah, point is, like, nothing is inaccurate. The thing is, like, when you add more information.
+
+98
+00:13:11.420 --> 00:13:12.030
+Annabel Tukiman: Yeah.
+
+99
+00:13:12.030 --> 00:13:18.029
+Asela Illayapparachchi: It become more, kind of. Align with what you, what you want to do.
+
+100
+00:13:18.710 --> 00:13:19.150
+Annabel Tukiman: Hmm.
+
+101
+00:13:19.150 --> 00:13:20.020
+Asela Illayapparachchi: Right.
+
+102
+00:13:20.020 --> 00:13:21.070
+Annabel Tukiman: Right?
+
+103
+00:13:21.540 --> 00:13:29.310
+Ameen A: Alright. It even mentioned about the… what we talked about initially in the conversation, that they're from… Sri Lankan.
+
+104
+00:13:29.920 --> 00:13:30.560
+Ameen A: the country.
+
+105
+00:13:30.560 --> 00:13:32.379
+Asela Illayapparachchi: Because the meeting was on at the early…
+
+106
+00:13:33.060 --> 00:13:38.049
+Ameen A: Yeah. It's good to go off Tangent and see how it reacts as well.
+
+107
+00:13:38.230 --> 00:13:50.169
+Asela Illayapparachchi: So, I mean, somehow it is… in a way, like, so that, that, let's say that, we can say that this was a PII, like, personally identifiable information.
+
+108
+00:13:50.610 --> 00:13:54.550
+Asela Illayapparachchi: But… but in a way, like, it will show that,
+
+109
+00:13:54.810 --> 00:14:01.380
+Asela Illayapparachchi: Kind of, like, what were our interests are, like, what alignments that we do have, right?
+
+110
+00:14:01.790 --> 00:14:11.679
+Asela Illayapparachchi: it will show some… some… maybe my point is, like, sometimes maybe openness, like, maybe in Singapore, like, it's not a taboo to talk about, the religion.
+
+111
+00:14:11.880 --> 00:14:14.790
+Asela Illayapparachchi: Right? But in some cultures, like, it's a taboo.
+
+112
+00:14:15.050 --> 00:14:20.729
+Asela Illayapparachchi: So, these conversations will show some… some of those angles later.
+
+113
+00:14:21.600 --> 00:14:25.430
+Asela Illayapparachchi: I don't mind it to be having here, like, it will…
+
+114
+00:14:25.910 --> 00:14:27.710
+Asela Illayapparachchi: Kind of give some kind of a…
+
+115
+00:14:28.140 --> 00:14:32.149
+Asela Illayapparachchi: Notion, like, yeah, what is the context that we are working on?
+
+116
+00:14:33.030 --> 00:14:40.640
+Ameen A: Yeah, because the last thing is, once you merge, this information… this information is going to be in some sort of central wiki.
+
+117
+00:14:42.480 --> 00:14:44.079
+Asela Illayapparachchi: Yep,
+
+118
+00:14:44.590 --> 00:14:46.630
+Ameen A: And how do you.
+
+119
+00:14:47.130 --> 00:14:53.100
+Asela Illayapparachchi: I mean, for that, I mean, yeah. Another angle is, like, that earlier we talked, like, personally identifiable information.
+
+120
+00:14:53.340 --> 00:14:57.739
+Asela Illayapparachchi: Like, when we are merging, right, we can have a kind of a guardrail saying that,
+
+121
+00:14:58.150 --> 00:15:02.369
+Asela Illayapparachchi: If it is a personally identifiable information, not to include.
+
+122
+00:15:07.100 --> 00:15:13.000
+Ameen A: Okay, and is, now, looking at this, right, it's good we have some…
+
+123
+00:15:13.240 --> 00:15:20.790
+Ameen A: information, which is off-tangent, right? So when we merge the MINS, do we have to,
+
+124
+00:15:21.680 --> 00:15:24.970
+Ameen A: Like, do it domain-specific example.
+
+125
+00:15:25.200 --> 00:15:25.790
+Ameen A: Huh.
+
+126
+00:15:25.790 --> 00:15:26.450
+Asela Illayapparachchi: Yes.
+
+127
+00:15:26.450 --> 00:15:33.859
+Ameen A: If we… if my ingestion has support, 6 to 10 domains.
+
+128
+00:15:34.810 --> 00:15:44.160
+Ameen A: Then we should only be focusing on… I don't know, maybe it's up to an individual, isn't it, as to what they do, but that seems to be a bit of a manual process, but I think…
+
+129
+00:15:44.360 --> 00:15:53.819
+Ameen A: I'm just talking a lot, but still, we have to go through that process, as Annette said, like, choosing what needs to be merged, what domains should be merged, and what should be,
+
+130
+00:15:54.220 --> 00:15:59.130
+Ameen A: left obsolete, yeah. I don't know how, like, I think the LLM will…
+
+131
+00:16:00.010 --> 00:16:05.889
+Asela Illayapparachchi: Yeah, I mean, initially, like, I mean, this kind of, like, we can bring that into another angle, like.
+
+132
+00:16:06.470 --> 00:16:12.880
+Asela Illayapparachchi: What you're saying is, if this discussion is not related to the… to the project, we should ignore it.
+
+133
+00:16:13.490 --> 00:16:14.510
+Asela Illayapparachchi: Right,
+
+134
+00:16:15.020 --> 00:16:25.409
+Asela Illayapparachchi: But sometimes, like, that, the understanding of the teammates, like, I mean, some abstractions, like, for example, how to measure the openness of the team.
+
+135
+00:16:26.880 --> 00:16:31.819
+Asela Illayapparachchi: like, I mean, I was wondering on, like, there was this…
+
+136
+00:16:32.800 --> 00:16:37.490
+Asela Illayapparachchi: I mean, currently, like, as I know, this… this is the most,
+
+137
+00:16:40.050 --> 00:16:44.210
+Asela Illayapparachchi: I mean, nowadays, like, most psychologists who are using this as the…
+
+138
+00:16:44.720 --> 00:16:48.500
+Asela Illayapparachchi: the way to kind of profiling people. Like, it's a spectrum, but…
+
+139
+00:16:48.780 --> 00:16:58.560
+Asela Illayapparachchi: Like, with openness and exp… Experience. Like, conscious, conscious, concierge… Conscious.
+
+140
+00:16:59.130 --> 00:17:00.070
+Ameen A: Conscience.
+
+141
+00:17:00.070 --> 00:17:01.630
+Asela Illayapparachchi: Conscientiousness.
+
+142
+00:17:01.870 --> 00:17:03.000
+Ameen A: countries.
+
+143
+00:17:03.370 --> 00:17:13.470
+Asela Illayapparachchi: Correct. So how well you, kind of, aware of the things surrounding you, right? Extrovertedness, or… Introvertedness. Agreeableness.
+
+144
+00:17:13.800 --> 00:17:15.079
+Asela Illayapparachchi: And neurotism.
+
+145
+00:17:15.359 --> 00:17:20.779
+Asela Illayapparachchi: So these were kind of like, in modern psychology, like, these were the spectrum that,
+
+146
+00:17:21.099 --> 00:17:25.570
+Asela Illayapparachchi: They usually catac… I mean, try to, like, evaluate people on.
+
+147
+00:17:26.119 --> 00:17:29.609
+Asela Illayapparachchi: And give some feedback based on, like, what things can be done.
+
+148
+00:17:31.160 --> 00:17:38.199
+Asela Illayapparachchi: Right, so it is also related to that Mary Begins type indicate, I think this may… you have done some point of time.
+
+149
+00:17:38.640 --> 00:17:40.089
+Asela Illayapparachchi: Have you come across it, or…
+
+150
+00:17:42.610 --> 00:17:44.800
+Asela Illayapparachchi: Mary begins typing together like a…
+
+151
+00:17:44.800 --> 00:17:46.340
+Annabel Tukiman: Yep, UTI.
+
+152
+00:17:46.510 --> 00:17:49.379
+Asela Illayapparachchi: Yeah, that's I-N-T-J, I-N-F-P.
+
+153
+00:17:49.820 --> 00:17:50.460
+Ameen A: Yeah, I forgot.
+
+154
+00:17:50.460 --> 00:17:50.909
+Asela Illayapparachchi: It was…
+
+155
+00:17:50.910 --> 00:17:54.280
+Ameen A: So, those electronics have a… never really tried it, yeah.
+
+156
+00:17:56.210 --> 00:18:01.839
+Asela Illayapparachchi: It, it, the thing is, like, this is… the Mary Begins also coming from this,
+
+157
+00:18:02.380 --> 00:18:06.510
+Asela Illayapparachchi: from, I mean, Mary Begins, like, Mary, or the Begins, or the…
+
+158
+00:18:06.800 --> 00:18:13.220
+Asela Illayapparachchi: Megan's was a part, like, A student of, call… called you.
+
+159
+00:18:15.260 --> 00:18:24.379
+Asela Illayapparachchi: Right, the Carl Jung… that… the thing is, like, Carl Jung is the one who come with, shadow therapy, like, the shadows living in our life, like…
+
+160
+00:18:24.620 --> 00:18:30.260
+Asela Illayapparachchi: how our brain works, some… some, ideas about,
+
+161
+00:18:30.730 --> 00:18:33.840
+Asela Illayapparachchi: The internal mechanisms of our brain.
+
+162
+00:18:34.260 --> 00:18:35.450
+Asela Illayapparachchi: Right,
+
+163
+00:18:35.610 --> 00:18:41.950
+Asela Illayapparachchi: So Carl Jung was coming from… I mean, these are, like, all coming from a same set of ideas, like,
+
+164
+00:18:42.630 --> 00:18:58.029
+Asela Illayapparachchi: the shadow work is about, like, the thing is, like, even though we are coming out of schools and, schools or universities, sometimes that student mentality, like, student psyche, is still within us. I think I mentioned earlier, like.
+
+165
+00:18:58.350 --> 00:19:02.029
+Asela Illayapparachchi: So, for example, we sometimes treat our manager as our teacher.
+
+166
+00:19:02.800 --> 00:19:06.450
+Asela Illayapparachchi: Right? We show the same respect. But, it doesn't have to be.
+
+167
+00:19:07.100 --> 00:19:10.839
+Asela Illayapparachchi: Right, because in an official place, that you were…
+
+168
+00:19:11.250 --> 00:19:17.439
+Asela Illayapparachchi: in a kind of a different setup. It's not like a school-teacher relationship or school-principal relationship.
+
+169
+00:19:17.910 --> 00:19:24.690
+Asela Illayapparachchi: Sometimes, like, that particular psychic, notions are working as a grown-up adult.
+
+170
+00:19:24.810 --> 00:19:27.729
+Asela Illayapparachchi: So what Carl Jung suggesting is doing this shadow work.
+
+171
+00:19:27.900 --> 00:19:31.929
+Asela Illayapparachchi: Like, reflection about, like, your behaviors, and try to analyze,
+
+172
+00:19:33.320 --> 00:19:35.910
+Asela Illayapparachchi: Where are it is stemming from?
+
+173
+00:19:36.320 --> 00:19:45.620
+Asela Illayapparachchi: So these… I think Mary… Mary O. Begins was a student of, carl Jung, and
+
+174
+00:19:45.720 --> 00:19:48.809
+Asela Illayapparachchi: I think Kaljung also, like, reviewed this one as well.
+
+175
+00:19:49.620 --> 00:19:51.909
+Asela Illayapparachchi: So this was most prominent.
+
+176
+00:19:52.080 --> 00:19:55.780
+Asela Illayapparachchi: But, this was, like, much more kind of, I felt,
+
+177
+00:19:56.120 --> 00:20:01.559
+Asela Illayapparachchi: I think, as I know, this is the most latest way of analyzing individual psychology.
+
+178
+00:20:02.170 --> 00:20:05.869
+Asela Illayapparachchi: like, profiling people. This… these are, like, spectrums.
+
+179
+00:20:06.070 --> 00:20:10.440
+Asela Illayapparachchi: Like, you can be on one lane, open or close, right?
+
+180
+00:20:11.150 --> 00:20:12.509
+Asela Illayapparachchi: That part is there.
+
+181
+00:20:13.750 --> 00:20:18.849
+Asela Illayapparachchi: So, if… come back to the original discussion, right? So, when we have these notions.
+
+182
+00:20:18.970 --> 00:20:25.269
+Asela Illayapparachchi: So we can kind of create a profile for the team, like, you know a term called that intersubjectivity?
+
+183
+00:20:26.930 --> 00:20:31.350
+Ameen A: Yeah, I heard of it, I don't know the… Meaning?
+
+184
+00:20:31.680 --> 00:20:39.399
+Asela Illayapparachchi: Intersubjectivity means, like, a collective underst… like, a collective understanding.
+
+185
+00:20:39.560 --> 00:20:40.589
+Asela Illayapparachchi: Of a group.
+
+186
+00:20:41.270 --> 00:20:52.129
+Asela Illayapparachchi: Right, the thing is, like, while you were… while we were working on a project or a company, right, there was a particular level… common understanding among individuals.
+
+187
+00:20:52.510 --> 00:20:59.009
+Asela Illayapparachchi: Right, like, for example, Sri Lankans may have a different
+
+188
+00:20:59.150 --> 00:21:15.709
+Asela Illayapparachchi: viewpoint, right? So that is called that intersubjectivity of being a Sri Lankan, and Singaporean may have a different one. I mean, we are all human, but the point is, like, some ideological beliefs are created while in school, right? While working with different individuals.
+
+189
+00:21:16.150 --> 00:21:23.649
+Asela Illayapparachchi: so that there was an inter… like, for example, if I ask, like, whether punishing children were good.
+
+190
+00:21:24.150 --> 00:21:27.459
+Asela Illayapparachchi: Like, some cultures were having different ideas about it.
+
+191
+00:21:28.000 --> 00:21:31.340
+Asela Illayapparachchi: So that is an intersubjectivity of that culture.
+
+192
+00:21:32.260 --> 00:21:39.610
+Asela Illayapparachchi: So, I mean, intersubjectivity can be there in the family level, because families can have certain perspectives that other families doesn't share.
+
+193
+00:21:39.710 --> 00:21:43.900
+Asela Illayapparachchi: Right? And a neighborhood can have an intersubjectivity.
+
+194
+00:21:44.070 --> 00:21:54.399
+Asela Illayapparachchi: If you compare with another, neighborhood, it may not be there. Like, for example, in Singapore, like, say, Tampines and Jurong, right, we consider two main hubs.
+
+195
+00:21:54.550 --> 00:21:58.689
+Asela Illayapparachchi: So the intersubjectivity of tamponese and Jurong may be different.
+
+196
+00:21:58.830 --> 00:22:05.210
+Asela Illayapparachchi: Like, if you see the politics and the news that is getting published on these cultures.
+
+197
+00:22:05.320 --> 00:22:07.050
+Asela Illayapparachchi: it may be different. So…
+
+198
+00:22:07.330 --> 00:22:15.029
+Asela Illayapparachchi: So, here, intersubjectivity means, like, what is that uniqueness about that culture? Like, what are the concepts and ideologies that is,
+
+199
+00:22:15.490 --> 00:22:21.710
+Asela Illayapparachchi: true to that culture. Like, sometimes some part of the… City is getting flooded often.
+
+200
+00:22:21.830 --> 00:22:29.059
+Asela Illayapparachchi: Right? So that flood is something, a kind of a meaningful thing in one city may not be in another city.
+
+201
+00:22:31.390 --> 00:22:37.649
+Asela Illayapparachchi: So here, like, to build an intersubjectivity is also part of this team brain, as an idea.
+
+202
+00:22:45.760 --> 00:22:47.250
+Annabel Tukiman: Sorry, yeah.
+
+203
+00:22:48.130 --> 00:22:55.150
+Annabel Tukiman: The… What are we planning to use the team brain for again? Like, it's to help people on board?
+
+204
+00:22:55.600 --> 00:23:03.810
+Asela Illayapparachchi: Yes, oh, yep, so what I did was, I'm having whisper, right? So, so it is easy to, like, more than typing, just to…
+
+205
+00:23:04.450 --> 00:23:07.019
+Asela Illayapparachchi: Talk about and creating a…
+
+206
+00:23:07.930 --> 00:23:18.169
+Asela Illayapparachchi: So, what I did was I tried to create an ontology for this, like, I'll share that. So, to start with that, what I did was I created a brain sense research, but slash force.
+
+207
+00:23:18.500 --> 00:23:21.809
+Asela Illayapparachchi: Split into two folders, I forgot that part.
+
+208
+00:23:22.290 --> 00:23:26.849
+Asela Illayapparachchi: So here, what I did was, I think… where is it?
+
+209
+00:23:30.370 --> 00:23:34.070
+Asela Illayapparachchi: Okay, so… so what I did was I created a… I mean, I… I…
+
+210
+00:23:35.450 --> 00:23:38.460
+Asela Illayapparachchi: Spoke about it, and then, I, I…
+
+211
+00:23:39.230 --> 00:23:41.620
+Asela Illayapparachchi: Kind of organized, in a way.
+
+212
+00:23:41.900 --> 00:23:47.490
+Asela Illayapparachchi: So, initial, benefits that I see is, like, the onboarding process, right?
+
+213
+00:23:47.630 --> 00:24:01.259
+Asela Illayapparachchi: If someone is getting, someone new joining the project, he can interact with the team brain to get, like, meaning kind of guidance about where to look, what are the things, right? What are the main points of the project?
+
+214
+00:24:01.670 --> 00:24:10.579
+Asela Illayapparachchi: Right? Even, like, let's say that there can be some asymmetry, like, if you go to a project, you'll see that UI project is bigger than the backend.
+
+215
+00:24:11.170 --> 00:24:17.569
+Asela Illayapparachchi: Right? So then, naively, like, someone think that this is a UI project.
+
+216
+00:24:18.460 --> 00:24:23.010
+Asela Illayapparachchi: But ideally, like, it was a… the main core is the, the backend.
+
+217
+00:24:23.340 --> 00:24:28.790
+Asela Illayapparachchi: Because there may be other clients connecting with the API, but our backend is very lean.
+
+218
+00:24:29.300 --> 00:24:31.320
+Asela Illayapparachchi: So this is, this is not a…
+
+219
+00:24:31.820 --> 00:24:35.479
+Asela Illayapparachchi: I, information that may be captured in the
+
+220
+00:24:35.820 --> 00:24:43.640
+Asela Illayapparachchi: the… in the code itself. So there should be some subjective interpretation that may kind of have that in notion.
+
+221
+00:24:43.800 --> 00:24:48.090
+Asela Illayapparachchi: So in the onboarding process, this can be help… helpful.
+
+222
+00:24:49.270 --> 00:24:51.469
+Asela Illayapparachchi: Right, and the next thing is,
+
+223
+00:24:52.330 --> 00:24:56.590
+Asela Illayapparachchi: if the project has been hold for some time, like, let's say we did the POC now.
+
+224
+00:24:56.850 --> 00:24:59.460
+Asela Illayapparachchi: Now, next year, we are starting it again.
+
+225
+00:24:59.620 --> 00:25:04.099
+Asela Illayapparachchi: So, some of the discussion, some of the… Some of the,
+
+226
+00:25:05.070 --> 00:25:15.949
+Asela Illayapparachchi: the stories and some of the experiences that some POCs, like a minor POCs done within the project, may be lost. But if we have the conversation, not as a raw text.
+
+227
+00:25:16.110 --> 00:25:20.759
+Asela Illayapparachchi: But, synthesized into a specific, knowledge structure.
+
+228
+00:25:20.970 --> 00:25:24.849
+Asela Illayapparachchi: Then it will be helpful to, like, start from where it has been left.
+
+229
+00:25:25.950 --> 00:25:28.109
+Asela Illayapparachchi: And, the next phase,
+
+230
+00:25:28.950 --> 00:25:33.730
+Asela Illayapparachchi: Like, like, this can help to kind of,
+
+231
+00:25:34.800 --> 00:25:38.150
+Asela Illayapparachchi: Fix the, misunderstanding about the project.
+
+232
+00:25:38.350 --> 00:25:39.100
+Asela Illayapparachchi: Right?
+
+233
+00:25:39.440 --> 00:25:53.620
+Asela Illayapparachchi: So here, the idea is, like, initially, I think yesterday what we discussed is, like, if two people has a different, ideas about a certain thing, that we will, in the merge, figure that out and alert that there's a misunderstanding.
+
+234
+00:25:53.840 --> 00:25:56.220
+Asela Illayapparachchi: Or, like, competing thoughts.
+
+235
+00:25:56.510 --> 00:26:02.540
+Asela Illayapparachchi: Then, trigger to be… to do an action to kind of resolve that.
+
+236
+00:26:02.650 --> 00:26:15.099
+Asela Illayapparachchi: So then the two individuals can have discussions and fix that. And as well as, I think, previously we discussed that we should also, like, let's say that we should find claims in discussions and verify against the code base.
+
+237
+00:26:15.630 --> 00:26:21.360
+Asela Illayapparachchi: like, let's say that I… I say that our codebase is already doing authorization.
+
+238
+00:26:21.500 --> 00:26:23.830
+Asela Illayapparachchi: Right? Of individuals.
+
+239
+00:26:23.930 --> 00:26:32.559
+Asela Illayapparachchi: But, then I'm kind of promising that it is there. But I may have a notion that it was there, but not in this project, but in another project.
+
+240
+00:26:33.130 --> 00:26:38.689
+Asela Illayapparachchi: But, what the second brain do is, like, it will validate my claim against the code.
+
+241
+00:26:39.100 --> 00:26:43.340
+Asela Illayapparachchi: And give me an alert that even though you said this claim, it is not true.
+
+242
+00:26:47.970 --> 00:26:50.789
+Asela Illayapparachchi: So those were the benefits I see that,
+
+243
+00:26:53.270 --> 00:26:58.449
+Asela Illayapparachchi: I mean, based on our… because I think we initially talk about onboarding idea as well, right?
+
+244
+00:27:00.700 --> 00:27:05.939
+Annabel Tukiman: Yeah, I still remember we talked about, like, Code 2Spec?
+
+245
+00:27:06.070 --> 00:27:06.605
+Annabel Tukiman: Or…
+
+246
+00:27:07.440 --> 00:27:09.280
+Asela Illayapparachchi: Yeah, code to spec and spec to code.
+
+247
+00:27:09.930 --> 00:27:10.650
+Annabel Tukiman: Indiana.
+
+248
+00:27:11.580 --> 00:27:18.690
+Asela Illayapparachchi: So there are also… I think that is the third, fourth point I mentioned. I mean, it is not here, that,
+
+249
+00:27:20.740 --> 00:27:29.120
+Asela Illayapparachchi: When we have, like, a… Verifying the conversations, right?
+
+250
+00:27:29.330 --> 00:27:32.360
+Asela Illayapparachchi: Happening between individuals are aligning with the code.
+
+251
+00:27:34.430 --> 00:27:38.610
+Asela Illayapparachchi: Right, so what we can do is, like, let's say that we have a discussion, right?
+
+252
+00:27:38.770 --> 00:27:43.939
+Asela Illayapparachchi: We have a… let's say that, the inception is going on. We talk certain things.
+
+253
+00:27:44.340 --> 00:27:51.060
+Asela Illayapparachchi: And then, the code is getting done by AI, right, using, different tools and others.
+
+254
+00:27:51.230 --> 00:27:55.220
+Asela Illayapparachchi: So we just want to verify… I mean, what we do is, like, we create a spec.
+
+255
+00:27:55.430 --> 00:27:57.529
+Asela Illayapparachchi: And we verify the spec is aligned.
+
+256
+00:27:57.830 --> 00:28:05.540
+Asela Illayapparachchi: But when we have this vernacular capturing, right, we can also check, like, whether anything is missing in the spec.
+
+257
+00:28:06.150 --> 00:28:11.430
+Asela Illayapparachchi: Right? And as well as, like,
+
+258
+00:28:12.600 --> 00:28:15.830
+Asela Illayapparachchi: like, for example, spec will not have stories, right?
+
+259
+00:28:15.930 --> 00:28:20.320
+Asela Illayapparachchi: For example, let's say that I want a particular UI to be looked like Facebook.
+
+260
+00:28:20.670 --> 00:28:23.490
+Asela Illayapparachchi: But, in the spec, I don't say it is Facebook.
+
+261
+00:28:25.240 --> 00:28:27.540
+Asela Illayapparachchi: Right, I will say that,
+
+262
+00:28:28.120 --> 00:28:34.440
+Asela Illayapparachchi: So that was a kind of a small metaphorical story that can lie in the subjective brain.
+
+263
+00:28:41.430 --> 00:28:49.260
+Asela Illayapparachchi: I'll commit this as another project. It was called, like, I mean, as a… my intention was to create an ontology for it.
+
+264
+00:28:50.360 --> 00:28:51.150
+Asela Illayapparachchi: -Oh.
+
+265
+00:28:51.860 --> 00:28:56.809
+Asela Illayapparachchi: First, let's go through this, like, then I'll say what I try to do there.
+
+266
+00:29:05.530 --> 00:29:08.339
+Asela Illayapparachchi: I hear that your… your professor is here.
+
+267
+00:29:11.300 --> 00:29:12.260
+Asela Illayapparachchi: It was…
+
+268
+00:29:45.750 --> 00:29:47.730
+Asela Illayapparachchi: So this was, like, the basic,
+
+269
+00:29:49.610 --> 00:29:55.639
+Asela Illayapparachchi: basic one, we can, keep ingesting the conversations we are having, right?
+
+270
+00:29:55.980 --> 00:30:00.049
+Asela Illayapparachchi: So then we can put. So then the next thing which I did try to do was,
+
+271
+00:30:00.500 --> 00:30:04.589
+Asela Illayapparachchi: I want to create, like, a very on- I mean, some ontology to capture
+
+272
+00:30:05.260 --> 00:30:11.250
+Asela Illayapparachchi: here that, the one we observed, right, when Annabelle created the project.
+
+273
+00:30:11.390 --> 00:30:15.700
+Asela Illayapparachchi: She didn't have this structure, like, entities and people.
+
+274
+00:30:16.020 --> 00:30:25.450
+Asela Illayapparachchi: Right? And, and we were using the same LLM wiki, but different information we provided.
+
+275
+00:30:25.820 --> 00:30:28.420
+Asela Illayapparachchi: to the Claude Coda has changed that.
+
+276
+00:30:28.560 --> 00:30:34.179
+Asela Illayapparachchi: But similarly, like, we can extend that we can provide more information to… in the LLM wiki.
+
+277
+00:30:34.300 --> 00:30:42.889
+Asela Illayapparachchi: So that we can get a better… better structure or better information extraction out of the… in the ingestion phase.
+
+278
+00:30:43.420 --> 00:30:49.109
+Asela Illayapparachchi: So that is… that's why I thought, like, that the… adding an ontology will be helpful.
+
+279
+00:30:49.320 --> 00:30:55.319
+Asela Illayapparachchi: So what I did was, I mean, I talked about, this, this idea, and then,
+
+280
+00:30:56.800 --> 00:30:58.639
+Asela Illayapparachchi: then what I did was,
+
+281
+00:30:59.910 --> 00:31:06.849
+Asela Illayapparachchi: Then I had another ontology project, like, which I extracted an ontology. So what I did was I prompted,
+
+282
+00:31:07.030 --> 00:31:18.539
+Asela Illayapparachchi: to use that ontology and create an ontology for this particular use case. And, sorry, before that, what I did was, I said that I want to research about the content related to this topic.
+
+283
+00:31:19.300 --> 00:31:21.629
+Asela Illayapparachchi: What are the research papers I should read?
+
+284
+00:31:21.880 --> 00:31:24.460
+Asela Illayapparachchi: Before starting it, and then ask to download.
+
+285
+00:31:24.610 --> 00:31:27.650
+Asela Illayapparachchi: So it downloaded all these research papers, right?
+
+286
+00:31:29.520 --> 00:31:32.080
+Asela Illayapparachchi: And then I ingested them as well.
+
+287
+00:31:32.940 --> 00:31:40.149
+Asela Illayapparachchi: So, the first T is about, Ontology alignment systems, right?
+
+288
+00:31:41.130 --> 00:31:47.400
+Asela Illayapparachchi: So these are, like, storytelling organizational practices, right? This I have… this is IHS.
+
+289
+00:31:47.560 --> 00:31:56.140
+Asela Illayapparachchi: now seeing, right? Because there was a storytelling angle as well, right? What is the content of a story? How the story arc should be looked like?
+
+290
+00:31:56.960 --> 00:31:57.730
+Asela Illayapparachchi: -Oh.
+
+291
+00:31:58.280 --> 00:32:01.030
+Asela Illayapparachchi: Because there was a thing, like, human carry…
+
+292
+00:32:01.280 --> 00:32:06.239
+Asela Illayapparachchi: knowledge with stories much more easily, right? It was not the full book, part of it.
+
+293
+00:32:08.640 --> 00:32:16.880
+Asela Illayapparachchi: Right? What is the storytelling? Like, these were capturing as the nuances, and then… Grounding in communication.
+
+294
+00:32:18.580 --> 00:32:21.430
+Asela Illayapparachchi: Then Context Engineering, it was a big book.
+
+295
+00:32:22.470 --> 00:32:23.280
+Asela Illayapparachchi: Right.
+
+296
+00:32:23.810 --> 00:32:28.380
+Asela Illayapparachchi: Survey of Context Engineering for Large Language Models, Critical Interpretative Synthesis.
+
+297
+00:32:28.980 --> 00:32:30.679
+Asela Illayapparachchi: Dialogue with rational…
+
+298
+00:32:35.390 --> 00:32:38.260
+Asela Illayapparachchi: Emerging meta-ethnographic reporting guidance.
+
+299
+00:32:39.030 --> 00:32:41.500
+Asela Illayapparachchi: I think this is… this should be a medical one.
+
+300
+00:32:41.650 --> 00:32:46.560
+Asela Illayapparachchi: as I said, like, it was… Metaethnography, mostly using in,
+
+301
+00:32:47.870 --> 00:32:51.140
+Asela Illayapparachchi: Medicine, yeah, medical research methodology, right?
+
+302
+00:32:52.700 --> 00:32:54.439
+Asela Illayapparachchi: End-to-end ontology learning.
+
+303
+00:32:57.280 --> 00:33:01.060
+Asela Illayapparachchi: So there were multiple research papers that it found to be relevant.
+
+304
+00:33:01.530 --> 00:33:07.149
+Asela Illayapparachchi: Right? And then I… what I did was I ingested them as well. This was a research wiki.
+
+305
+00:33:07.840 --> 00:33:11.579
+Asela Illayapparachchi: Right, so the concepts that are identified here are this.
+
+306
+00:33:22.500 --> 00:33:24.970
+Asela Illayapparachchi: So now it was capturing some,
+
+307
+00:33:26.550 --> 00:33:33.459
+Asela Illayapparachchi: ontological… I mean, some concepts that we should ingest through a conversation.
+
+308
+00:33:34.040 --> 00:33:36.259
+Asela Illayapparachchi: Right, instead of blindly consuming.
+
+309
+00:33:37.850 --> 00:33:43.009
+Asela Illayapparachchi: So these are the summaries of each… each of the congestion… the ingested file.
+
+310
+00:33:45.980 --> 00:33:53.639
+Asela Illayapparachchi: So the next thing which I did, so then now… now my search project, my wiki, is fully aware about the project.
+
+311
+00:33:54.080 --> 00:33:58.160
+Asela Illayapparachchi: Right, and, concepts surrounding it.
+
+312
+00:33:58.950 --> 00:34:05.630
+Asela Illayapparachchi: And then I point to another existing ontology project I had, and asked to create a
+
+313
+00:34:05.850 --> 00:34:07.499
+Asela Illayapparachchi: Ontology based on that.
+
+314
+00:34:08.310 --> 00:34:12.550
+Asela Illayapparachchi: So then, so what the ontology creation mechanism is, like, it will create
+
+315
+00:34:12.730 --> 00:34:19.810
+Asela Illayapparachchi: first, create competency questions. Like, competency questions are, like, to understand what are the things to be captured. Like, for example, let's say…
+
+316
+00:34:20.139 --> 00:34:26.390
+Asela Illayapparachchi: What is a project? It's a competency question. So, in what is a project, that we know that projects should exist.
+
+317
+00:34:27.179 --> 00:34:36.189
+Asela Illayapparachchi: Right? So, project is something that we should capture. So, such things, like, see here, a CQ is scoping Competency Question.
+
+318
+00:34:36.480 --> 00:34:41.819
+Asela Illayapparachchi: So, like, what are the, what are the domains and technology does the developer have expertise in?
+
+319
+00:34:42.880 --> 00:34:49.980
+Asela Illayapparachchi: Right? So… So there are existing… I mean, it identifies that a domain is an entity.
+
+320
+00:34:50.469 --> 00:34:53.300
+Asela Illayapparachchi: Technology is an entity, right?
+
+321
+00:34:54.840 --> 00:35:00.490
+Asela Illayapparachchi: And with that, it will create the competency questions. And then, these are all the competency questions.
+
+322
+00:35:01.920 --> 00:35:09.239
+Asela Illayapparachchi: Right? Based on these competency questions, it will derive an ontology, like, this is the ontology that was derived. These are the classes, right?
+
+323
+00:35:09.600 --> 00:35:14.519
+Asela Illayapparachchi: So, based on this, like, we should extract person, a developer. Developer is a…
+
+324
+00:35:14.690 --> 00:35:21.540
+Asela Illayapparachchi: Subclass of person, expertise, domain, project, Component, task, decision, rationale.
+
+325
+00:35:21.870 --> 00:35:23.170
+Asela Illayapparachchi: alternatives.
+
+326
+00:35:25.360 --> 00:35:26.150
+Asela Illayapparachchi: Right.
+
+327
+00:35:28.100 --> 00:35:33.449
+Asela Illayapparachchi: So, being aligned with the ontology, what I did was I create this TTL file, right?
+
+328
+00:35:33.630 --> 00:35:36.529
+Asela Illayapparachchi: We have Bontological language, turtle piles.
+
+329
+00:35:37.340 --> 00:35:50.820
+Asela Illayapparachchi: So this is the perturl file. I mean, we are not going to use it, but it was for the reference. So then I create a… using Playground in Cloud, right, I create a UI… I mean, a visual representation of this ontology.
+
+330
+00:35:51.410 --> 00:35:52.320
+Asela Illayapparachchi: So…
+
+331
+00:36:06.280 --> 00:36:07.780
+Asela Illayapparachchi: Open the browser.
+
+332
+00:36:11.890 --> 00:36:13.820
+Asela Illayapparachchi: Yeah, let me open it now.
+
+333
+00:36:24.280 --> 00:36:28.309
+Asela Illayapparachchi: Right? This is the ontology created, right?
+
+334
+00:36:29.300 --> 00:36:33.289
+Asela Illayapparachchi: With all the relationships, I think we can reset here.
+
+335
+00:36:39.980 --> 00:36:43.840
+Asela Illayapparachchi: So, like, for example, a developer is a person.
+
+336
+00:36:44.570 --> 00:36:50.560
+Asela Illayapparachchi: Right? And he can have insights, right?
+
+337
+00:36:51.240 --> 00:36:57.140
+Asela Illayapparachchi: If you go to an insight, is, can be… is a heuristic or gotcha.
+
+338
+00:36:58.040 --> 00:36:59.189
+Asela Illayapparachchi: Or a story.
+
+339
+00:36:59.770 --> 00:37:00.540
+Asela Illayapparachchi: Right.
+
+340
+00:37:01.530 --> 00:37:04.380
+Asela Illayapparachchi: And story involves person.
+
+341
+00:37:04.730 --> 00:37:11.859
+Asela Illayapparachchi: And, Insight can also have components. Like, here also, like, there are different domains, like, this is a full graph.
+
+342
+00:37:12.180 --> 00:37:16.349
+Asela Illayapparachchi: let's say that if it is decision and rationales, right? So, developer.
+
+343
+00:37:16.750 --> 00:37:19.439
+Asela Illayapparachchi: Has expertise on a specific domain.
+
+344
+00:37:20.040 --> 00:37:22.140
+Asela Illayapparachchi: And developer also,
+
+345
+00:37:23.480 --> 00:37:28.730
+Asela Illayapparachchi: have expertise claims. Like, he may not be an expert, but he can have expertise claims.
+
+346
+00:37:29.410 --> 00:37:31.620
+Asela Illayapparachchi: And claim can be on a domain.
+
+347
+00:37:32.210 --> 00:37:39.890
+Asela Illayapparachchi: And claim can also be… claim about a person, I mean, another developer as well, right?
+
+348
+00:37:40.210 --> 00:37:42.519
+Asela Illayapparachchi: About a person means a developer password.
+
+349
+00:37:42.800 --> 00:37:47.260
+Asela Illayapparachchi: We can have other ones. Like, then the developer is working on a task.
+
+350
+00:37:48.140 --> 00:37:49.879
+Asela Illayapparachchi: Task may be part of a project.
+
+351
+00:37:50.970 --> 00:37:52.930
+Asela Illayapparachchi: All are related to a component.
+
+352
+00:37:53.380 --> 00:37:59.730
+Asela Illayapparachchi: And component, and component is about concerns… a decision made about a component.
+
+353
+00:38:00.370 --> 00:38:02.609
+Asela Illayapparachchi: A decision can have alternatives.
+
+354
+00:38:02.720 --> 00:38:05.159
+Asela Illayapparachchi: And rational. So, here we can also, like.
+
+355
+00:38:05.540 --> 00:38:07.630
+Asela Illayapparachchi: Include that, what is,
+
+356
+00:38:09.180 --> 00:38:12.039
+Asela Illayapparachchi: Marginal values as well, right?
+
+357
+00:38:12.350 --> 00:38:17.399
+Asela Illayapparachchi: Like, why alternatives were… Removed and, adhere to.
+
+358
+00:38:17.740 --> 00:38:19.860
+Asela Illayapparachchi: A specific, decision.
+
+359
+00:38:21.210 --> 00:38:24.669
+Asela Illayapparachchi: So then we can have conversations and preservations, right?
+
+360
+00:38:24.860 --> 00:38:28.349
+Asela Illayapparachchi: So, if you see, conversation has an utterance.
+
+361
+00:38:28.470 --> 00:38:32.170
+Asela Illayapparachchi: Right, involve the person. Conversation can have insights.
+
+362
+00:38:32.660 --> 00:38:34.910
+Asela Illayapparachchi: Curistics and cultures.
+
+363
+00:38:36.150 --> 00:38:41.649
+Asela Illayapparachchi: And then, expertise and what to do work on. So this is the expertise part of the ontology.
+
+364
+00:38:42.450 --> 00:38:46.949
+Asela Illayapparachchi: And tacit knowledge. Have you come across this tacit knowledge idea that,
+
+365
+00:38:48.510 --> 00:38:49.479
+Ameen A: No.
+
+366
+00:38:51.180 --> 00:38:56.420
+Asela Illayapparachchi: This was kind of a… I mean, not… I mean, it is considered as a, like, a…
+
+367
+00:38:57.820 --> 00:38:59.969
+Asela Illayapparachchi: A foundational theory, like a…
+
+368
+00:39:05.010 --> 00:39:07.960
+Asela Illayapparachchi: Let's see, I remember the theory around it.
+
+369
+00:39:09.150 --> 00:39:11.769
+Asela Illayapparachchi: This doesn't have the information.
+
+370
+00:39:24.800 --> 00:39:29.729
+Asela Illayapparachchi: Okay, so the tacit knowledge means, like, like riding a bicycle, right?
+
+371
+00:39:30.070 --> 00:39:37.489
+Asela Illayapparachchi: it is something that you can't explain to someone, right? But you know how to ride a bicycle.
+
+372
+00:39:37.610 --> 00:39:41.760
+Asela Illayapparachchi: But you can explain to that. Like, for example, if I… if you ask me how to…
+
+373
+00:39:41.890 --> 00:39:48.829
+Asela Illayapparachchi: do an ontology, like, it's still static, tacit knowledge on me, like, I know what are the steps to do it.
+
+374
+00:39:49.000 --> 00:39:54.950
+Asela Illayapparachchi: But I don't… I'm not a… I don't have a very deep understanding or articulatable knowledge about, like, creating ontology.
+
+375
+00:39:55.540 --> 00:40:07.909
+Asela Illayapparachchi: So what happened is, like… but, like, for example, if you work… let's say, now I have this tacit knowledge. Like, for example, I mean, not maybe in Singapore, like, in Sri Lanka, like, sometimes you go to a…
+
+376
+00:40:08.010 --> 00:40:15.750
+Asela Illayapparachchi: let's say even in Singapore, right? Even you get out from the low college, you can't be a star lawyer.
+
+377
+00:40:16.090 --> 00:40:23.720
+Asela Illayapparachchi: Right? You go for a law firm and work under a, like, a good lawyer, and learn the tacit knowledge about the law.
+
+378
+00:40:24.450 --> 00:40:25.230
+Asela Illayapparachchi: Right?
+
+379
+00:40:25.380 --> 00:40:39.560
+Asela Illayapparachchi: And then, so the… once you, like, sometimes when you socialize with them, like, you… you get the tacit knowledge. But the thing is, like, while working with the lawyer, you make certain short notes, right? Sometimes it was not…
+
+380
+00:40:39.620 --> 00:40:49.080
+Asela Illayapparachchi: Then, if you… you can ask, like, if you have come from law college, why you need to write things the conversation that you had with an expert or a expert lawyer.
+
+381
+00:40:49.410 --> 00:40:52.569
+Asela Illayapparachchi: Right? There are… so some… some form of, like,
+
+382
+00:40:52.890 --> 00:40:58.390
+Asela Illayapparachchi: You can kind of create an explicit knowledge out of this tacit knowledge.
+
+383
+00:40:58.640 --> 00:41:03.840
+Asela Illayapparachchi: Right? Usually what happens is, like, once you have the static knowledge, like, what you may do is,
+
+384
+00:41:05.890 --> 00:41:15.990
+Asela Illayapparachchi: externalize it, right? Externalizing means, like, you may kind of write a book, or write a… write a publication, like, or write a report.
+
+385
+00:41:16.100 --> 00:41:21.410
+Asela Illayapparachchi: So now, the knowledge is no longer…
+
+386
+00:41:21.830 --> 00:41:30.429
+Asela Illayapparachchi: with individuals, it is, like, canonized, like, canonical, or, like, it is out of vernacular, it was written already.
+
+387
+00:41:30.860 --> 00:41:33.469
+Asela Illayapparachchi: Right, once it is written, right,
+
+388
+00:41:33.760 --> 00:41:37.860
+Asela Illayapparachchi: It was, now the tacitness of the written knowledge is gone.
+
+389
+00:41:38.160 --> 00:41:43.390
+Asela Illayapparachchi: So let's say that another person, what can do is, like, who can read this book that you have produced.
+
+390
+00:41:43.870 --> 00:41:46.519
+Asela Illayapparachchi: And build an intuition, that tacit knowledge.
+
+391
+00:41:47.560 --> 00:41:57.179
+Asela Illayapparachchi: Right? And the tacit knowledge can also, again, go through the socialization. So, in my point, in my angle, right, the code base is a…
+
+392
+00:41:57.390 --> 00:42:01.010
+Asela Illayapparachchi: Is a, a full, explicit knowledge.
+
+393
+00:42:02.420 --> 00:42:05.929
+Asela Illayapparachchi: Right? There was a tacit knowledge, like, that,
+
+394
+00:42:06.240 --> 00:42:11.799
+Asela Illayapparachchi: that individuals has. Like, through the socialization, we… Share that information.
+
+395
+00:42:12.820 --> 00:42:15.790
+Asela Illayapparachchi: Right, that is where that,
+
+396
+00:42:17.290 --> 00:42:19.330
+Asela Illayapparachchi: That this idea comes from.
+
+397
+00:42:21.360 --> 00:42:25.700
+Asela Illayapparachchi: So, if we come… Back to…
+
+398
+00:42:26.580 --> 00:42:28.719
+Ameen A: I have a question, actually, so if…
+
+399
+00:42:29.130 --> 00:42:36.670
+Ameen A: We had a couple of meetings, isn't it? So, we can combine our… transcripts.
+
+400
+00:42:37.290 --> 00:42:39.589
+Ameen A: And to develop,
+
+401
+00:42:40.060 --> 00:42:48.879
+Ameen A: like, with Cloud or whatever tool out there, Gemini, propose a solution that can handle this,
+
+402
+00:42:49.190 --> 00:42:52.529
+Ameen A: Ingest the knowledge and then handle the conflicts.
+
+403
+00:42:53.570 --> 00:42:54.160
+Asela Illayapparachchi: Yes.
+
+404
+00:42:54.850 --> 00:43:00.349
+Asela Illayapparachchi: Yeah, yeah, I mean, that is what should happen, right? What we should… what we should do is,
+
+405
+00:43:00.640 --> 00:43:07.989
+Asela Illayapparachchi: bring out, like, in a mechanism, like, how these, conflicts in the tacit knowledge can be handled.
+
+406
+00:43:08.980 --> 00:43:09.790
+Ameen A: Alright.
+
+407
+00:43:10.040 --> 00:43:12.960
+Asela Illayapparachchi: This is like a… I mean, through the conversations.
+
+408
+00:43:13.920 --> 00:43:16.949
+Ameen A: Like, whatever we are speaking now as well, so…
+
+409
+00:43:16.950 --> 00:43:17.510
+Asela Illayapparachchi: Yeah.
+
+410
+00:43:19.070 --> 00:43:25.600
+Asela Illayapparachchi: And as well as, like, while I was explaining this, maybe I may have incorrectly articulated certain ideas.
+
+411
+00:43:25.890 --> 00:43:39.019
+Asela Illayapparachchi: Right? So those could be, like, later, if we have a kind of another system who will go through these materials and flag me that what… whenever… when you say this, like, it was not correct.
+
+412
+00:43:39.360 --> 00:43:46.899
+Asela Illayapparachchi: So then, so then what… what I can do is, like, I can also correct my understanding, right? Next time when I was explaining this, I will be use…
+
+413
+00:43:47.160 --> 00:43:51.390
+Asela Illayapparachchi: correct… I mean, it will be much more accurate than the description I gave to you now.
+
+414
+00:43:53.280 --> 00:43:58.929
+Asela Illayapparachchi: So, I mean, we will converge to a kind of a more… Clear understanding.
+
+415
+00:43:59.110 --> 00:44:06.219
+Asela Illayapparachchi: Over the, like, over the time, using, this kind of a… information capturing.
+
+416
+00:44:07.580 --> 00:44:08.310
+Ameen A: Okay.
+
+417
+00:44:09.990 --> 00:44:17.479
+Asela Illayapparachchi: This was, this I learned, like, in my… one of my previous companies, like, it came for the documentation, like, when you join a project.
+
+418
+00:44:17.700 --> 00:44:22.449
+Asela Illayapparachchi: There was a lot of socialization, and you understand, but you need to document things.
+
+419
+00:44:22.780 --> 00:44:26.649
+Asela Illayapparachchi: So that only, like, it will become organizational knowledge.
+
+420
+00:44:27.180 --> 00:44:30.650
+Asela Illayapparachchi: So that, then organizational knowledge can be, like, a…
+
+421
+00:44:30.900 --> 00:44:43.910
+Asela Illayapparachchi: Then it will be… creating a, like, exist… I mean, an organization can create a process. Like, for example, if you think about agile development, is a… is a idea is tacit, right?
+
+422
+00:44:44.100 --> 00:44:56.370
+Asela Illayapparachchi: So what, what, what the people did was, they went to, like, for a, for a hotel retreat, and create a Gile Manifesto, right? That means, making the tacit knowledge implicit.
+
+423
+00:44:56.580 --> 00:44:57.750
+Ameen A: Explicit.
+
+424
+00:45:00.460 --> 00:45:04.819
+Asela Illayapparachchi: Right, so initially, initially,
+
+425
+00:45:05.830 --> 00:45:09.350
+Asela Illayapparachchi: Done this, and then, then this was read by others.
+
+426
+00:45:09.510 --> 00:45:11.420
+Asela Illayapparachchi: And they understood what is…
+
+427
+00:45:11.580 --> 00:45:22.340
+Asela Illayapparachchi: what is the tacit knowledge on here? And then… then, learn about it, and then socialize and talk in conversation… conversations, and when new joinees come, they will explain them.
+
+428
+00:45:22.470 --> 00:45:30.040
+Asela Illayapparachchi: And then, they talk with other disciplines, like, in, like, let's say, Khan, like, Japanese methods, like Kanban.
+
+429
+00:45:30.210 --> 00:45:32.849
+Asela Illayapparachchi: Or, S5, right?
+
+430
+00:45:33.000 --> 00:45:38.420
+Asela Illayapparachchi: And then, those people, again, then, talked and discussed, and then came up with Scrum.
+
+431
+00:45:39.130 --> 00:45:45.210
+Asela Illayapparachchi: They start practicing Scrum, and then they… then they write out the Scrum. Then there was Scrum books.
+
+432
+00:45:45.950 --> 00:45:46.600
+Ameen A: Okay.
+
+433
+00:45:50.870 --> 00:45:52.199
+Asela Illayapparachchi: Something like that.
+
+434
+00:45:53.600 --> 00:45:56.580
+Asela Illayapparachchi: we go back to…
+
+435
+00:45:57.080 --> 00:45:58.939
+Ameen A: Yeah, just give me a minute, I'll be back.
+
+436
+00:46:02.410 --> 00:46:05.280
+Asela Illayapparachchi: So then, any question, Annabelle?
+
+437
+00:46:07.080 --> 00:46:09.289
+Annabel Tukiman: I'm sorry, I think I do understand the…
+
+438
+00:46:09.450 --> 00:46:14.629
+Annabel Tukiman: model the tacit knowledge and explicit one, but I'm a bit… I'm still trying to…
+
+439
+00:46:15.130 --> 00:46:17.089
+Annabel Tukiman: Understand the link to this?
+
+440
+00:46:17.600 --> 00:46:21.380
+Annabel Tukiman: Oncology, or the second grade portion.
+
+441
+00:46:21.590 --> 00:46:25.389
+Asela Illayapparachchi: No, in the second brand, like, what we do is, like, we… the conversations we have, right?
+
+442
+00:46:25.520 --> 00:46:26.010
+Annabel Tukiman: Yes.
+
+443
+00:46:26.010 --> 00:46:32.060
+Asela Illayapparachchi: So, so this tried to capture that, what we could not explicitly say.
+
+444
+00:46:33.190 --> 00:46:38.050
+Asela Illayapparachchi: Like, sir, there's a knowledge that I have, like, through the conversations we have.
+
+445
+00:46:38.170 --> 00:46:41.010
+Asela Illayapparachchi: It will understand… I mean, it, it is trying to,
+
+446
+00:46:42.180 --> 00:46:52.549
+Asela Illayapparachchi: I mean, we are not, like, journaling, right? Like, for example, when you… if you have been in a place, like, where someone taking meeting minutes, sometimes you understand that it was very useful.
+
+447
+00:46:53.090 --> 00:46:57.219
+Asela Illayapparachchi: Right, because you have a summary of the meeting at the end.
+
+448
+00:46:58.610 --> 00:47:01.770
+Asela Illayapparachchi: But, like, we all have meetings without meeting notes.
+
+449
+00:47:02.970 --> 00:47:05.449
+Asela Illayapparachchi: Right, we sh- still do it, like…
+
+450
+00:47:05.590 --> 00:47:18.379
+Asela Illayapparachchi: But, but when you, when you write out what we speak, it is much more meaningful, right? Like, like, for example, don't you felt like… I mean, I felt quite, intriguing, like, going through these
+
+451
+00:47:19.190 --> 00:47:23.370
+Asela Illayapparachchi: Summaries that it created, based on the conversation we had yesterday.
+
+452
+00:47:24.740 --> 00:47:32.000
+Asela Illayapparachchi: Right? This… this will trigger certain memories and certain ideas, and for me to explore.
+
+453
+00:47:36.830 --> 00:47:41.810
+Ameen A: Essentially, Annabelle is, based on our conversations which you're having, right?
+
+454
+00:47:42.040 --> 00:47:44.199
+Ameen A: There's,
+
+455
+00:47:44.640 --> 00:47:49.939
+Ameen A: what the plan is, and I think, from what I understand, I think this will all be ingested
+
+456
+00:47:50.190 --> 00:48:02.219
+Ameen A: And also to fill in any knowledge gaps. Example, if Asila, has been doing most of the conversations, so you would see, like, if we mention anything incorrectly, then it corrects everything.
+
+457
+00:48:02.380 --> 00:48:07.340
+Ameen A: And based on that, we build the app out.
+
+458
+00:48:07.460 --> 00:48:09.660
+Ameen A: I… that's how I see this.
+
+459
+00:48:10.620 --> 00:48:16.320
+Asela Illayapparachchi: Yeah, yeah. I mean, make it… it is easy to converge the team into a one idea.
+
+460
+00:48:16.450 --> 00:48:17.519
+Asela Illayapparachchi: like,
+
+461
+00:48:17.940 --> 00:48:25.280
+Asela Illayapparachchi: we are… we kind of encourage more note-taking, right? The thing is, like, people not, inherently do note-taking.
+
+462
+00:48:25.920 --> 00:48:29.569
+Asela Illayapparachchi: So, I mean, this was, like, a passive note-taking.
+
+463
+00:48:29.920 --> 00:48:34.689
+Asela Illayapparachchi: And then, finally, like, giving kind of a much more benefit to the user to understand,
+
+464
+00:48:35.180 --> 00:48:38.460
+Asela Illayapparachchi: what they were… What, what they were doing.
+
+465
+00:48:40.390 --> 00:48:41.690
+Annabel Tukiman: Thank you.
+
+466
+00:48:43.150 --> 00:48:45.139
+Ameen A: If that makes sense, kind of bill.
+
+467
+00:48:48.440 --> 00:49:01.090
+Asela Illayapparachchi: So the idea, like, here, what I'm trying to do is, like, now we have an… I mean, here, what I did was, like, a basic ontology, like, we can have things, like, much more things, like, for example, we don't capture risk.
+
+468
+00:49:01.320 --> 00:49:02.000
+Asela Illayapparachchi: Right?
+
+469
+00:49:02.200 --> 00:49:07.509
+Asela Illayapparachchi: Like, risk mitigation, or in the discussions itself, we may talk about certain risk factors.
+
+470
+00:49:07.780 --> 00:49:11.949
+Asela Illayapparachchi: So those could be also captured, here, separately.
+
+471
+00:49:12.120 --> 00:49:19.290
+Asela Illayapparachchi: But based on that… the project security angles, right? So this was very basic ontology based on that… the project description I gave.
+
+472
+00:49:19.640 --> 00:49:30.870
+Asela Illayapparachchi: So then, then what I did was, the second step I did is, now based on ontology, like, I asked to kind of create a revision of, the original LLM wiki.
+
+473
+00:49:31.580 --> 00:49:36.110
+Asela Illayapparachchi: Instead of creating, the basic LLMB key.
+
+474
+00:49:36.250 --> 00:49:41.979
+Asela Illayapparachchi: I want it to create a very, opinionated LLMB key,
+
+475
+00:49:42.520 --> 00:49:47.199
+Asela Illayapparachchi: So that, we can try to run and see, like, where is it?
+
+476
+00:49:49.620 --> 00:49:50.589
+Asela Illayapparachchi: So here, roll.
+
+477
+00:49:50.590 --> 00:49:55.360
+Annabel Tukiman: Sorry, so this is regarding, like, the ontology-based ingestion you mentioned yesterday.
+
+478
+00:49:55.360 --> 00:50:01.900
+Asela Illayapparachchi: Yeah, so previously we had the LLM wiki, just a very basic one. It was summarization-based wik.
+
+479
+00:50:02.150 --> 00:50:10.439
+Asela Illayapparachchi: specific, but this LLMBK is like an ontology specific. We are asking to extract some specific information out of the content.
+
+480
+00:50:11.290 --> 00:50:12.359
+Asela Illayapparachchi: Right,
+
+481
+00:50:14.910 --> 00:50:28.739
+Asela Illayapparachchi: So this is, I mean, here, like, we are not… and as well as, like, this was not a strict ontology, right? We were giving concepts, right, say, that capture the decisions, capture the rationale, capture the alternatives, right?
+
+482
+00:50:30.790 --> 00:50:33.069
+Asela Illayapparachchi: So here, the idea is, like,
+
+483
+00:50:34.200 --> 00:50:39.080
+Asela Illayapparachchi: So we will have, journals, notes, transcripts, docs, and assets, right?
+
+484
+00:50:39.720 --> 00:50:41.569
+Asela Illayapparachchi: Same as the previous wiki.
+
+485
+00:50:42.790 --> 00:50:47.980
+Asela Illayapparachchi: And then the ingestion, right, it tried to go on to that, ontologic part.
+
+486
+00:50:50.860 --> 00:50:55.800
+Asela Illayapparachchi: Right, so the ontology was mentioned at the bottom. I think, this was not, like, properly…
+
+487
+00:50:55.950 --> 00:50:59.570
+Asela Illayapparachchi: complete a date, like, I need to fix things, yeah.
+
+488
+00:51:01.230 --> 00:51:07.970
+Asela Illayapparachchi: And then, same thing, like, we have 3 commands, right? Ingest, query, and linting.
+
+489
+00:51:11.840 --> 00:51:17.619
+Asela Illayapparachchi: And there are a few things that are the other parts, like, so in ontology extraction, right, it should…
+
+490
+00:51:17.860 --> 00:51:22.590
+Asela Illayapparachchi: extract this, these, entities. And there was this other idea, right?
+
+491
+00:51:22.770 --> 00:51:28.440
+Asela Illayapparachchi: When, when capturing concepts, right, it was asked to capture the tacitness.
+
+492
+00:51:29.010 --> 00:51:37.989
+Asela Illayapparachchi: Whether that the idea that we discussed is a very, specifically explicit, or it is just a static. So we can have a metric about that.
+
+493
+00:51:38.500 --> 00:51:42.589
+Asela Illayapparachchi: So this is, like, a measurement about how tacit that knowledge is.
+
+494
+00:51:42.740 --> 00:51:46.180
+Asela Illayapparachchi: So, the register, is it just a vernacular or procedural?
+
+495
+00:51:46.630 --> 00:51:49.210
+Asela Illayapparachchi: Or normative, factual, or narrative.
+
+496
+00:51:50.020 --> 00:51:55.089
+Asela Illayapparachchi: And the stance, like, whether it is a factual, suggested, or uncertain, or contended.
+
+497
+00:51:55.590 --> 00:52:02.279
+Asela Illayapparachchi: And social level. Is it, like, an individual idea, whether it is a group idea, or an organizational level idea?
+
+498
+00:52:04.110 --> 00:52:08.460
+Asela Illayapparachchi: So, in some of this concept derivative, like, we can extract those things out.
+
+499
+00:52:10.580 --> 00:52:15.260
+Asela Illayapparachchi: So these are the same things that we saw earlier, like, it was putting into a LLM prompt.
+
+500
+00:52:16.030 --> 00:52:17.559
+Asela Illayapparachchi: And the relationships.
+
+501
+00:52:19.920 --> 00:52:25.410
+Asela Illayapparachchi: And and some of the axioms, right? Insight can attribute to one person.
+
+502
+00:52:30.850 --> 00:52:36.330
+Asela Illayapparachchi: So here it is saying the provenance is mandatory, like, if someone says something, like, they should be attributed to or captured at.
+
+503
+00:52:36.560 --> 00:52:39.170
+Asela Illayapparachchi: Should be always, attached to someone.
+
+504
+00:52:48.880 --> 00:52:52.180
+Asela Illayapparachchi: So these are the competency questions that are created.
+
+505
+00:52:53.840 --> 00:52:56.950
+Asela Illayapparachchi: 12, 11, 20, we have another call, right?
+
+506
+00:53:03.850 --> 00:53:14.819
+Asela Illayapparachchi: And then… then I thought, like, I mean, I just… this was came… I mean, when I was talking, like I was earlier mentioning, like, what you can do is, like, let's say you can ins… similar to the row folder, right?
+
+507
+00:53:14.940 --> 00:53:17.380
+Asela Illayapparachchi: You can have another folder called peers.
+
+508
+00:53:17.870 --> 00:53:22.339
+Asela Illayapparachchi: Right? In the peers, what you do is, like, you,
+
+509
+00:53:22.640 --> 00:53:26.780
+Asela Illayapparachchi: sync it with the other person's brain in GitHub. I mean, if it is…
+
+510
+00:53:27.310 --> 00:53:29.630
+Asela Illayapparachchi: Possibility, like, it's not, like, a must.
+
+511
+00:53:29.870 --> 00:53:45.340
+Asela Illayapparachchi: So then you can, like, get your peers into your second brain as well, as peers. Familiar to rows. Row data, we can have a peers, and peers' brain. So then you can have a conversation with your peers. It's not a must, like, I mean, just an idea.
+
+512
+00:53:46.140 --> 00:53:46.840
+Ameen A: What?
+
+513
+00:53:48.780 --> 00:53:51.060
+Asela Illayapparachchi: But the thing is, like, I believe, like, this will…
+
+514
+00:53:51.490 --> 00:53:54.750
+Asela Illayapparachchi: Open different angles to think about this project.
+
+515
+00:53:56.910 --> 00:53:57.590
+Ameen A: Alright.
+
+516
+00:53:59.210 --> 00:54:04.670
+Asela Illayapparachchi: Yeah, that is where I am, that I want to, like, create a LLM prompt and create another second brain.
+
+517
+00:54:04.920 --> 00:54:06.320
+Asela Illayapparachchi: Using this prompt.
+
+518
+00:54:09.830 --> 00:54:14.580
+Asela Illayapparachchi: But I think there's some clarity, I mean, some fixes to be done. I'll…
+
+519
+00:54:15.130 --> 00:54:16.770
+Asela Illayapparachchi: Try to do with it,
+
+520
+00:54:17.240 --> 00:54:19.269
+Asela Illayapparachchi: So then we can see that…
+
+521
+00:54:19.460 --> 00:54:25.019
+Asela Illayapparachchi: What is the difference between, like, the basic ingestion and,
+
+522
+00:54:30.300 --> 00:54:37.730
+Asela Illayapparachchi: Where else? This one, right? Basic ingestion, and then, ontological ingestion,
+
+523
+00:54:38.080 --> 00:54:41.180
+Asela Illayapparachchi: Maybe, like, what is the difference between them and that?
+
+524
+00:54:42.350 --> 00:54:42.990
+Annabel Tukiman: Hmm.
+
+525
+00:54:51.870 --> 00:54:53.560
+Asela Illayapparachchi: And, yeah.
+
+526
+00:54:54.210 --> 00:55:01.719
+Annabel Tukiman: Just a question. You mentioned, like, the individual second brings will be its own, like, GitHub representative?
+
+527
+00:55:01.720 --> 00:55:02.820
+Asela Illayapparachchi: Yeah. Yeah.
+
+528
+00:55:03.580 --> 00:55:06.390
+Asela Illayapparachchi: I mean, that is how I see we can do it.
+
+529
+00:55:09.910 --> 00:55:13.220
+Asela Illayapparachchi: Where is it, through this one.
+
+530
+00:55:19.370 --> 00:55:24.490
+Asela Illayapparachchi: So… So these are, like, yeah, wiki pages can be, like, individual repositories.
+
+531
+00:55:30.670 --> 00:55:34.270
+Annabel Tukiman: We do whenever we ingest something, we also have to push it.
+
+532
+00:55:35.630 --> 00:55:36.570
+Annabel Tukiman: Finally.
+
+533
+00:55:36.570 --> 00:55:43.360
+Asela Illayapparachchi: Yeah, we can also ask the… in GitHub, sorry, in Claude also, we have these hooks, right?
+
+534
+00:55:43.780 --> 00:55:47.440
+Asela Illayapparachchi: say that I regularly push the code.
+
+535
+00:55:48.480 --> 00:55:58.130
+Asela Illayapparachchi: Right, so something that, we can have schedules, like, if we are using… but I think in Git, in the cloud also, now they have schedules.
+
+536
+00:55:58.510 --> 00:55:59.959
+Asela Illayapparachchi: I saw somewhere…
+
+537
+00:56:05.400 --> 00:56:06.120
+Asela Illayapparachchi: Yeah.
+
+538
+00:56:07.010 --> 00:56:08.850
+Asela Illayapparachchi: So you can schedule something.
+
+539
+00:56:09.090 --> 00:56:11.989
+Asela Illayapparachchi: So that it will regularly run, like, you can say that.
+
+540
+00:56:12.620 --> 00:56:15.730
+Asela Illayapparachchi: Every hour or end of the day.
+
+541
+00:56:17.140 --> 00:56:17.600
+Ameen A: Gabriel.
+
+542
+00:56:17.600 --> 00:56:18.230
+Annabel Tukiman: Okay.
+
+543
+00:56:18.530 --> 00:56:19.899
+Ameen A: How does the scheduler work?
+
+544
+00:56:21.230 --> 00:56:26.800
+Asela Illayapparachchi: You can say, like, here, I haven't used, like, No, the…
+
+545
+00:56:27.140 --> 00:56:34.020
+Asela Illayapparachchi: The idea is, like, in NanoClow, or that OpenClow, they have these crown jobs.
+
+546
+00:56:34.190 --> 00:56:42.160
+Asela Illayapparachchi: Because it is a separate individual, right? You can set up cron jobs to run on specific intervals, so at specific interval, it will run that agent and run the command.
+
+547
+00:56:43.240 --> 00:56:46.110
+Asela Illayapparachchi: So you can say that at this point, run a git push.
+
+548
+00:56:47.470 --> 00:56:48.550
+Asela Illayapparachchi: Commit and push.
+
+549
+00:56:51.940 --> 00:56:55.309
+Asela Illayapparachchi: Let's see that… but I saw that it was there in the Git now.
+
+550
+00:56:55.900 --> 00:56:59.859
+Asela Illayapparachchi: Sorry, in the cloud now. Yeah, it is also a cron schedule.
+
+551
+00:57:12.190 --> 00:57:14.590
+Annabel Tukiman: Which are the top proposed will be.
+
+552
+00:57:14.780 --> 00:57:18.229
+Annabel Tukiman: private? Or how would that work?
+
+553
+00:57:18.500 --> 00:57:21.109
+Asela Illayapparachchi: Initially, we have to make it public, and then…
+
+554
+00:57:22.880 --> 00:57:26.389
+Asela Illayapparachchi: I mean, we should, we should think about how to make it private as well.
+
+555
+00:57:26.390 --> 00:57:27.150
+Annabel Tukiman: You need it.
+
+556
+00:57:27.280 --> 00:57:34.440
+Annabel Tukiman: Because I feel like, especially in Singapore, with all the public sector projects, if this were to go into, like.
+
+557
+00:57:35.490 --> 00:57:42.340
+Asela Illayapparachchi: Okay, yeah. But even, even I was wondering, like, whether we can use GitHub, like, because we want,
+
+558
+00:57:42.340 --> 00:57:42.809
+Annabel Tukiman: Bye.
+
+559
+00:57:42.810 --> 00:57:47.549
+Asela Illayapparachchi: project… I mean, we want one project to access GitHub and create these repositories, right?
+
+560
+00:57:49.910 --> 00:57:59.170
+Asela Illayapparachchi: I don't think we have that level of access in GitHub, like, automate… I mean, have a kind of a puppet script or something that go and create GitHub repositories.
+
+561
+00:57:59.320 --> 00:58:01.220
+Asela Illayapparachchi: And create pull requests.
+
+562
+00:58:03.880 --> 00:58:04.490
+Annabel Tukiman: Hmm.
+
+563
+00:58:04.690 --> 00:58:10.560
+Asela Illayapparachchi: If that was the case, like, we can run, like, a small, code repository locally.
+
+564
+00:58:11.010 --> 00:58:16.570
+Asela Illayapparachchi: and then work with, like, GitLab or… Bitbucket.
+
+565
+00:58:16.720 --> 00:58:18.999
+Asela Illayapparachchi: I'm not sure how heavy it is.
+
+566
+00:58:19.160 --> 00:58:25.749
+Asela Illayapparachchi: But to host a small project, because, like, this second brain will… is all text files, right? It won't be very large ones.
+
+567
+00:58:27.580 --> 00:58:28.150
+Ameen A: Okay.
+
+568
+00:58:29.350 --> 00:58:34.149
+Asela Illayapparachchi: But if the raw data is large, like, if a lot of research papers are there, all PDFs will be there.
+
+569
+00:58:34.470 --> 00:58:37.010
+Asela Illayapparachchi: So that can kind of increase the size.
+
+570
+00:58:40.960 --> 00:58:45.000
+Asela Illayapparachchi: And I think another component, like, sorry, earlier I was…
+
+571
+00:58:45.170 --> 00:58:50.390
+Asela Illayapparachchi: One thing to write here is that, we should have,
+
+572
+00:58:54.910 --> 00:58:58.319
+Asela Illayapparachchi: That project level as well right there at the core.
+
+573
+00:59:33.190 --> 00:59:34.040
+Asela Illayapparachchi: claims.
+
+574
+00:59:36.150 --> 00:59:40.950
+Asela Illayapparachchi: So there are, like, the claim… by claim, I mean, like, there was these projects, like,
+
+575
+00:59:42.370 --> 00:59:44.989
+Asela Illayapparachchi: It was part of Google Graph.
+
+576
+00:59:45.720 --> 00:59:47.110
+Asela Illayapparachchi: Flammy fire.
+
+577
+00:59:48.020 --> 00:59:49.770
+Asela Illayapparachchi: Sorry, face Microsoft.
+
+578
+01:00:04.250 --> 01:00:10.110
+Asela Illayapparachchi: Because when we are working with human language, it is quite a bit difficult to extract the… I mean.
+
+579
+01:00:10.350 --> 01:00:15.130
+Asela Illayapparachchi: Meaning of, sentences, like, I'd,
+
+580
+01:00:15.310 --> 01:00:21.799
+Asela Illayapparachchi: So what… what… what… I mean, they have not given the publication, I mean, the tools, the… the…
+
+581
+01:00:22.480 --> 01:00:24.989
+Asela Illayapparachchi: The tool they do to extract the claims.
+
+582
+01:00:25.230 --> 01:00:26.320
+Asela Illayapparachchi: like,
+
+583
+01:00:27.160 --> 01:00:35.440
+Asela Illayapparachchi: So, the thing is, like, out of human text, we should extract out claims and verify that the claims are true or not. Like, for example, here.
+
+584
+01:00:35.900 --> 01:00:42.099
+Asela Illayapparachchi: Some claims are not factual statements that can be verified or true or false. Like, for example, in a particular
+
+585
+01:00:42.350 --> 01:00:51.279
+Asela Illayapparachchi: essay, it can say, addressing emerging market challenges will require comprehensive strategies that consider economic stability, food safety, and public health.
+
+586
+01:00:51.620 --> 01:00:56.710
+Asela Illayapparachchi: Right? So if we extract out claims from this sentence, it will be like,
+
+587
+01:00:57.050 --> 01:01:00.989
+Asela Illayapparachchi: Addressing emerging market challenges require comprehensive strategies.
+
+588
+01:01:01.740 --> 01:01:07.089
+Asela Illayapparachchi: But this is not factually correct, right? I mean, we can be factually correct or not.
+
+589
+01:01:07.840 --> 01:01:14.230
+Asela Illayapparachchi: Right? It not only requires comprehensive strategies, but it can have something, like, so maybe have a tactical
+
+590
+01:01:14.470 --> 01:01:16.900
+Asela Illayapparachchi: Things to be done as well, right?
+
+591
+01:01:17.730 --> 01:01:21.480
+Asela Illayapparachchi: And Canberra's comprehensive strategy should consider economic stability.
+
+592
+01:01:21.740 --> 01:01:26.960
+Asela Illayapparachchi: And comprehensive strategy should… I mean, here, what… this is a complex sentence, right? It was…
+
+593
+01:01:27.170 --> 01:01:29.510
+Asela Illayapparachchi: Broken into simple sentences.
+
+594
+01:01:30.170 --> 01:01:35.389
+Asela Illayapparachchi: These are called claims, right? We should be able to verify these claims are individually accurate or not.
+
+595
+01:01:37.940 --> 01:01:41.450
+Asela Illayapparachchi: So some… I mean, here, like, if you can check here, that,
+
+596
+01:01:52.000 --> 01:01:53.749
+Asela Illayapparachchi: And it will show that,
+
+597
+01:01:54.550 --> 01:02:00.350
+Asela Illayapparachchi: I mean, some of the research is there, like, how to do these, claim verifications, right?
+
+598
+01:02:00.470 --> 01:02:06.110
+Asela Illayapparachchi: So that here, that what we can do is, like, based on the user discussions, we can extract out
+
+599
+01:02:06.870 --> 01:02:10.219
+Asela Illayapparachchi: Claims the team is verifying in their conversations.
+
+600
+01:02:10.430 --> 01:02:14.880
+Asela Illayapparachchi: And check whether they are factually, actually based.
+
+601
+01:02:15.390 --> 01:02:19.930
+Asela Illayapparachchi: on the code, right? Because the code is… we have, like, a software code, right, where you do…
+
+602
+01:02:20.300 --> 01:02:22.629
+Asela Illayapparachchi: To hold the actual truth?
+
+603
+01:02:36.330 --> 01:02:37.090
+Ameen A: Okay.
+
+604
+01:02:38.900 --> 01:02:42.060
+Asela Illayapparachchi: I mean, we can have these three components,
+
+605
+01:02:52.490 --> 01:02:59.479
+Asela Illayapparachchi: What is this one? Yeah, this is… this was the research that the project… I don't know why it was created like this.
+
+606
+01:03:00.240 --> 01:03:04.269
+Ameen A: But how does Claimify work when it comes to localized information?
+
+607
+01:03:04.430 --> 01:03:10.959
+Ameen A: Example information that's not to do with complete data example, I'm talking about very project-specific contacts.
+
+608
+01:03:11.250 --> 01:03:11.760
+Asela Illayapparachchi: Yep.
+
+609
+01:03:12.020 --> 01:03:25.309
+Asela Illayapparachchi: What we should do is, like, we are asking, I mean, we need to first do this, when we have these conversations, right? So we can have this, what are, what are the things that utterance, right? Expert claims.
+
+610
+01:03:26.130 --> 01:03:30.050
+Asela Illayapparachchi: So these, we should, like, take as claims.
+
+611
+01:03:30.210 --> 01:03:35.830
+Asela Illayapparachchi: I mean, we don't have to use Clamify, but the idea I'm showing you is that,
+
+612
+01:03:36.320 --> 01:03:39.099
+Asela Illayapparachchi: How the claim… claims are working.
+
+613
+01:03:39.600 --> 01:03:43.689
+Asela Illayapparachchi: How to take out claims, and how to utilize claims.
+
+614
+01:03:44.030 --> 01:03:51.010
+Asela Illayapparachchi: So here, we can take out these expertise claims and utterances, and verify against the… against the code.
+
+615
+01:03:51.440 --> 01:04:00.030
+Asela Illayapparachchi: checked, I mean, using Claude or some AI LLM tool, right? We can say that, verify this claim is true against the code.
+
+616
+01:04:02.570 --> 01:04:05.380
+Asela Illayapparachchi: Let's say that we create a second brain for the code.
+
+617
+01:04:06.040 --> 01:04:08.179
+Asela Illayapparachchi: Right? That is more factually correct.
+
+618
+01:04:08.340 --> 01:04:12.220
+Asela Illayapparachchi: So we should ask that, second brain of the code
+
+619
+01:04:13.100 --> 01:04:18.020
+Asela Illayapparachchi: That whether this claim is correct or not in that particular validation step.
+
+620
+01:04:22.450 --> 01:04:25.540
+Asela Illayapparachchi: There were other… is there any other things, like.
+
+621
+01:04:25.680 --> 01:04:26.210
+Annabel Tukiman: Sweet.
+
+622
+01:04:27.450 --> 01:04:35.720
+Annabel Tukiman: Okay, sorry, I'm confused now, because I think… We mentioned before, like,
+
+623
+01:04:35.980 --> 01:04:39.950
+Annabel Tukiman: We're checking to see if the code correctly reflects…
+
+624
+01:04:40.370 --> 01:04:43.430
+Annabel Tukiman: The… what the team meant to…
+
+625
+01:04:44.600 --> 01:04:47.199
+Asela Illayapparachchi: What team is mentioned in the conversation, yeah.
+
+626
+01:04:47.350 --> 01:04:53.659
+Annabel Tukiman: Yeah, but here you're also mentioning, like, we're taking the code as facts, and…
+
+627
+01:04:54.450 --> 01:05:01.539
+Asela Illayapparachchi: Yeah, code is, like, the written code is factually correct, right? Written code is, is, like, objectively correct.
+
+628
+01:05:02.730 --> 01:05:05.709
+Asela Illayapparachchi: not correct, I mean, objectively, what is happening?
+
+629
+01:05:06.270 --> 01:05:06.890
+Annabel Tukiman: Oh, okay.
+
+630
+01:05:06.890 --> 01:05:11.370
+Asela Illayapparachchi: Code doesn't do anything that is not written, and code doesn't do anything,
+
+631
+01:05:12.180 --> 01:05:15.699
+Asela Illayapparachchi: Court doesn't avoid doing anything that is written.
+
+632
+01:05:17.060 --> 01:05:20.529
+Asela Illayapparachchi: So the code will show what is the actual reality is.
+
+633
+01:05:21.770 --> 01:05:26.300
+Asela Illayapparachchi: Here, this is the perception, right? So there was an idea called, I mean.
+
+634
+01:05:35.460 --> 01:05:43.860
+Asela Illayapparachchi: So it was from Emmanuel Kant, the point is, like, in, the thing is,
+
+635
+01:05:44.990 --> 01:05:49.559
+Asela Illayapparachchi: the physical world, really, I mean, something exists outside, right?
+
+636
+01:05:49.830 --> 01:05:53.819
+Asela Illayapparachchi: But phenomenology is, like, what is a construct that we create in our mind?
+
+637
+01:05:54.940 --> 01:05:59.940
+Asela Illayapparachchi: And there's always a mismatch between, actual phenomenon and phenomenon.
+
+638
+01:06:01.200 --> 01:06:07.999
+Asela Illayapparachchi: Right? So, here, in a way, that what we capture… trying to capture is the code is the nominant, like, code is what actually they are.
+
+639
+01:06:08.160 --> 01:06:13.030
+Asela Illayapparachchi: It is very physical, right? Even you are not present, we are not present. Code can be read by another person.
+
+640
+01:06:13.330 --> 01:06:20.539
+Asela Illayapparachchi: And see what it has been done. But phenomenon is very, personal, it is subjective, it is in your mind.
+
+641
+01:06:22.480 --> 01:06:26.450
+Asela Illayapparachchi: Right? And then my idea is that, pino mi nan.
+
+642
+01:06:27.310 --> 01:06:33.249
+Asela Illayapparachchi: is what is, what is… I mean, in a way that we capture in the tacit knowledge,
+
+643
+01:06:36.860 --> 01:06:43.770
+Asela Illayapparachchi: tacit knowledge, as well as it is, what we call that, the second brain capture in the wiki.
+
+644
+01:07:11.920 --> 01:07:14.379
+Asela Illayapparachchi: Some, some, some idea like that, like,
+
+645
+01:07:15.230 --> 01:07:21.369
+Asela Illayapparachchi: the code is already written, right? It was compiled, it was… it was a machine instruction, and
+
+646
+01:07:21.640 --> 01:07:27.010
+Asela Illayapparachchi: the machine do whatever it says to be… it's, be asked to do. But the thing is, like.
+
+647
+01:07:27.530 --> 01:07:30.940
+Asela Illayapparachchi: what we have is a misalignment. We think machines do this, but…
+
+648
+01:07:31.190 --> 01:07:33.099
+Asela Illayapparachchi: Machine may not actually do that.
+
+649
+01:07:33.100 --> 01:07:33.660
+Annabel Tukiman: Yep.
+
+650
+01:07:34.410 --> 01:07:35.240
+Annabel Tukiman: Okay.
+
+651
+01:07:36.500 --> 01:07:42.269
+Asela Illayapparachchi: Yeah, you guys watch Matrix, Matrix, movie? Triology? No.
+
+652
+01:07:42.490 --> 01:07:47.240
+Ameen A: That's a very… I'm pretty old, yeah.
+
+653
+01:07:47.700 --> 01:07:49.180
+Asela Illayapparachchi: Oh, I mean, have you watched.
+
+654
+01:07:50.570 --> 01:07:51.390
+Ameen A: Yeah, yeah.
+
+655
+01:07:52.800 --> 01:07:55.989
+Asela Illayapparachchi: Did you read about the philosophy behind it?
+
+656
+01:07:56.710 --> 01:07:57.600
+Ameen A: No.
+
+657
+01:07:57.600 --> 01:07:58.640
+Asela Illayapparachchi: Backstories, I mean?
+
+658
+01:07:59.340 --> 01:08:03.859
+Asela Illayapparachchi: I mean, I recently, again, started watching them, right? There was some…
+
+659
+01:08:03.970 --> 01:08:07.939
+Asela Illayapparachchi: But it was quite intriguing, like, how to think about…
+
+660
+01:08:08.130 --> 01:08:10.950
+Asela Illayapparachchi: it's not like AI is present, but… but…
+
+661
+01:08:11.080 --> 01:08:18.289
+Asela Illayapparachchi: Currently, I believe, like, this AI-like thing is there. I mean, another intelligence is there, in the form of LLM.
+
+662
+01:08:18.770 --> 01:08:22.600
+Asela Illayapparachchi: So when working with some of the ideas, they are maybe useful, like,
+
+663
+01:08:25.010 --> 01:08:26.790
+Asela Illayapparachchi: Annabelle, have you watched that? No.
+
+664
+01:08:27.630 --> 01:08:28.290
+Asela Illayapparachchi: No.
+
+665
+01:08:29.410 --> 01:08:31.989
+Asela Illayapparachchi: I mean, yeah, I cannot force, but…
+
+666
+01:08:32.410 --> 01:08:38.410
+Asela Illayapparachchi: But it's a good, good, movie in… perspective of,
+
+667
+01:08:38.899 --> 01:08:43.370
+Asela Illayapparachchi: working with AIs, because it was think very deep about computer software.
+
+668
+01:08:43.609 --> 01:08:45.149
+Asela Illayapparachchi: And how the software works.
+
+669
+01:08:46.120 --> 01:08:46.899
+Annabel Tukiman: Boom.
+
+670
+01:08:49.020 --> 01:08:51.440
+Asela Illayapparachchi: And I, for example, like, there was this… sorry.
+
+671
+01:08:51.800 --> 01:08:52.760
+Asela Illayapparachchi: This one.
+
+672
+01:08:57.500 --> 01:09:00.300
+Asela Illayapparachchi: I think more for, like,
+
+673
+01:09:01.850 --> 01:09:05.500
+Asela Illayapparachchi: Resolved one was this one. The meeting happened with the architect.
+
+674
+01:09:06.439 --> 01:09:12.809
+Asela Illayapparachchi: when the NEO comes to meet the architect, like, it was, a lot of philosophical debates happened, what was told there.
+
+675
+01:09:13.830 --> 01:09:14.550
+Asela Illayapparachchi: Ugh.
+
+676
+01:09:15.580 --> 01:09:22.200
+Asela Illayapparachchi: And that was a good explanation, like, what… I mean, it will be a spoiler, like, if you… if you do this,
+
+677
+01:09:23.290 --> 01:09:26.119
+Asela Illayapparachchi: I mean, if you watch it, like, better watch the movie, and then…
+
+678
+01:09:26.460 --> 01:09:28.599
+Asela Illayapparachchi: See the explanations about the movie.
+
+679
+01:09:29.600 --> 01:09:30.220
+Ameen A: Correct.
+
+680
+01:09:32.300 --> 01:09:33.660
+Annabel Tukiman: Thank you.
+
+681
+01:09:36.590 --> 01:09:40.500
+Asela Illayapparachchi: And there was another, I'm not sure whether you guys watched,
+
+682
+01:09:44.170 --> 01:09:47.339
+Asela Illayapparachchi: There was a BBC series, about,
+
+683
+01:10:09.070 --> 01:10:13.640
+Asela Illayapparachchi: There was a one channel has done, like, a three-part series, like, a one-hour video each.
+
+684
+01:10:14.020 --> 01:10:16.719
+Asela Illayapparachchi: About, how internet came to be.
+
+685
+01:10:18.390 --> 01:10:20.210
+Asela Illayapparachchi: How the things are running,
+
+686
+01:10:20.410 --> 01:10:22.910
+Asela Illayapparachchi: If I find, I'll share that.
+
+687
+01:10:25.300 --> 01:10:28.020
+Asela Illayapparachchi: I think I should watch this video.
+
+688
+01:10:28.460 --> 01:10:29.370
+Asela Illayapparachchi: So buddy.
+
+689
+01:10:30.410 --> 01:10:33.009
+Asela Illayapparachchi: Yeah, if I found it. Like, it was a bit old.
+
+690
+01:10:33.470 --> 01:10:35.399
+Asela Illayapparachchi: But quiet and quite good.
+
+691
+01:10:40.030 --> 01:10:43.059
+Asela Illayapparachchi: Okay, I think we have another call, right, at 11.30.
+
+692
+01:10:43.640 --> 01:10:48.749
+Asela Illayapparachchi: We'll connect after. Are you free, around 2.30 to connect and do something?
+
+693
+01:10:49.820 --> 01:10:55.249
+Ameen A: I need to check on, I need to step out, actually.
+
+694
+01:10:55.590 --> 01:11:01.220
+Ameen A: Okay. No, I don't think I would be free. I think… I think it's a bit tough for me.
+
+695
+01:11:01.810 --> 01:11:02.400
+Asela Illayapparachchi: Okay.
+
+696
+01:11:02.810 --> 01:11:03.960
+Asela Illayapparachchi: So…
+
+697
+01:11:03.960 --> 01:11:04.660
+Annabel Tukiman: Hold on.
+
+698
+01:11:06.120 --> 01:11:07.640
+Asela Illayapparachchi: Yeah, what about Annabelle?
+
+699
+01:11:09.340 --> 01:11:16.140
+Annabel Tukiman: Oh, I have something to work on, like, for one of the projects, there was a security issue I have to fix.
+
+700
+01:11:16.300 --> 01:11:17.000
+Asela Illayapparachchi: Okay.
+
+701
+01:11:18.460 --> 01:11:19.850
+Asela Illayapparachchi: So, I mean,
+
+702
+01:11:20.060 --> 01:11:29.060
+Asela Illayapparachchi: what I will… yeah, I mean, play with the second brain, right? I will try to create, like, a LLM wiki that we can use to create a very specific second brain.
+
+703
+01:11:29.570 --> 01:11:36.300
+Asela Illayapparachchi: And then, I was thinking about, like, creating this website Brain Sense Planner.
+
+704
+01:11:36.900 --> 01:11:38.560
+Asela Illayapparachchi: So that you can,
+
+705
+01:11:39.120 --> 01:11:45.789
+Asela Illayapparachchi: So we can kind of, define our project and the team members, and then we can create those team brains.
+
+706
+01:11:46.670 --> 01:11:50.669
+Asela Illayapparachchi: And then, individually, they can kind of download and start working.
+
+707
+01:11:50.790 --> 01:11:53.680
+Asela Illayapparachchi: What I will do is, I will try to create a spec for it.
+
+708
+01:11:53.860 --> 01:12:02.629
+Asela Illayapparachchi: So that, once we… all three are here, like, we can try to initiate the development. I mean, nothing is done by hand, all done by LLM.
+
+709
+01:12:02.800 --> 01:12:03.580
+Asela Illayapparachchi: Lord.
+
+710
+01:12:03.800 --> 01:12:06.170
+Asela Illayapparachchi: Just instruction and waiting to see.
+
+711
+01:12:06.560 --> 01:12:08.809
+Asela Illayapparachchi: Are you guys using Superpower?
+
+712
+01:12:09.620 --> 01:12:11.340
+Ameen A: Boom.
+
+713
+01:12:12.080 --> 01:12:12.559
+Asela Illayapparachchi: Yeah, there was.
+
+714
+01:12:13.820 --> 01:12:18.330
+Ameen A: Of a session, right? Just to understand all the tools we've been using.
+
+715
+01:12:19.440 --> 01:12:22.279
+Asela Illayapparachchi: Yeah, there was this, I mean…
+
+716
+01:12:22.630 --> 01:12:25.230
+Ameen A: Do you read a lot of psychology books in general?
+
+717
+01:12:26.530 --> 01:12:33.509
+Asela Illayapparachchi: Not… not a lot, like, but I watch a lot of psychological podcasts and things.
+
+718
+01:12:33.510 --> 01:12:34.160
+Ameen A: I assume.
+
+719
+01:12:35.760 --> 01:12:38.999
+Ameen A: Because, yeah, most of the times it's something I'm unfamiliar with.
+
+720
+01:12:39.810 --> 01:12:40.170
+Ameen A: Yeah.
+
+721
+01:12:40.700 --> 01:12:44.430
+Asela Illayapparachchi: My point is, like, I try to avoid, but my point is, like,
+
+722
+01:12:44.900 --> 01:12:51.499
+Asela Illayapparachchi: I want to make sure that the journey we are going is, like, making sense, like, there's some grounding
+
+723
+01:12:52.460 --> 01:12:55.900
+Asela Illayapparachchi: in the path, I mean, it's not, like, a very… No.
+
+724
+01:12:56.260 --> 01:13:03.640
+Ameen A: It's interesting, because a lot of this concept, like, second brain is in it, it comes from the psychological aspect. They try to…
+
+725
+01:13:03.830 --> 01:13:11.170
+Ameen A: Digitalize the whole… concept of it, so it's quite fun to think about it, because a lot of.
+
+726
+01:13:11.170 --> 01:13:11.720
+Asela Illayapparachchi: Yeah.
+
+727
+01:13:11.720 --> 01:13:16.059
+Ameen A: Yeah, so… Yeah, I know, like, going…
+
+728
+01:13:17.580 --> 01:13:21.879
+Asela Illayapparachchi: This idea is there, like, digital twin also, like, a very old idea.
+
+729
+01:13:22.090 --> 01:13:22.500
+Ameen A: Right.
+
+730
+01:13:22.640 --> 01:13:26.040
+Asela Illayapparachchi: Now, it is only now it is getting materialized, like…
+
+731
+01:13:26.320 --> 01:13:28.409
+Asela Illayapparachchi: Using the second brain kind of a thing.
+
+732
+01:13:41.680 --> 01:13:48.660
+Asela Illayapparachchi: Yeah, you were saying, should we… should we join that, meeting, or…
+
+733
+01:13:49.120 --> 01:13:50.219
+Asela Illayapparachchi: That was another bit.
+
+734
+01:13:51.630 --> 01:13:53.379
+Asela Illayapparachchi: AI website webinar.
+
+735
+01:13:55.890 --> 01:14:02.690
+Asela Illayapparachchi: If you guys have, like, some time today afternoon, or tomorrow morning, the same time, will it be fine?
+
+736
+01:14:04.960 --> 01:14:06.100
+Asela Illayapparachchi: I don't know, tomorrow morning,
+
+737
+01:14:06.500 --> 01:14:07.709
+Ameen A: Tomorrow morning is fine.
+
+738
+01:14:08.150 --> 01:14:15.340
+Asela Illayapparachchi: I don't know, tomorrow morning, I have a training, What about around… 3.30?
+
+739
+01:14:16.110 --> 01:14:17.470
+Ameen A: That sounds good.
+
+740
+01:14:17.640 --> 01:14:18.599
+Annabel Tukiman: Works for a moment.
+
+741
+01:14:18.910 --> 01:14:20.890
+Asela Illayapparachchi: Yeah, I'll set up a meeting, 3.30.
+
+742
+01:14:20.890 --> 01:14:22.790
+Ameen A: What is this? Okay, fine, should be fine.
+
+743
+01:14:22.790 --> 01:14:29.350
+Asela Illayapparachchi: I'll create different reports, and I'll share those reports with you guys.
+
+744
+01:14:29.640 --> 01:14:30.290
+Ameen A: Okay.
+
+745
+01:14:31.620 --> 01:14:36.970
+Asela Illayapparachchi: And, in Claude, there was another thing, not Claude, like, there was another tool called Playwright.
+
+746
+01:14:38.080 --> 01:14:38.465
+Asela Illayapparachchi: Oh.
+
+747
+01:14:41.180 --> 01:14:55.229
+Asela Illayapparachchi: Right, what it does is, like, it will animate… I mean, it will do, like, a UI testing kind of a tool, but with Claude, it has now a new idea, like, for example, since it can spawn a browser, so what you can do is record what Playwright do.
+
+748
+01:14:55.470 --> 01:15:03.140
+Asela Illayapparachchi: So you can create videos about certain navigations. So what I will do is, like, I will… if I create a UI, I will do a playwright video.
+
+749
+01:15:03.290 --> 01:15:07.939
+Asela Illayapparachchi: And share with you, so that when you run it in your local machines, like, you can see.
+
+750
+01:15:08.160 --> 01:15:09.859
+Asela Illayapparachchi: How, how it is getting done.
+
+751
+01:15:12.660 --> 01:15:19.740
+Asela Illayapparachchi: I mean, my HTX work didn't, like, went through, like, but I can show what what I did there.
+
+752
+01:15:23.340 --> 01:15:25.019
+Annabel Tukiman: Oh, they already got back to you about the…
+
+753
+01:15:25.220 --> 01:15:29.990
+Asela Illayapparachchi: Yeah, I think I did, I mean, they said that they didn't select me.
+
+754
+01:15:30.120 --> 01:15:33.540
+Asela Illayapparachchi: But I believe, like, I went tangent on the…
+
+755
+01:15:33.890 --> 01:15:38.350
+Asela Illayapparachchi: requirement. That is my, that is my, my, my, feeling, is that.
+
+756
+01:15:39.230 --> 01:15:40.859
+Ameen A: They didn't select you because of?
+
+757
+01:15:41.240 --> 01:15:45.029
+Asela Illayapparachchi: They have not tell me the reason, but I believe, like,
+
+758
+01:15:45.170 --> 01:15:54.790
+Asela Illayapparachchi: I may have done a little bit more than what they ask. I mean, then it will convolute the validation, like, because I think whatever I do should be able to validate, right?
+
+759
+01:15:55.080 --> 01:15:55.710
+Ameen A: Right.
+
+760
+01:15:56.020 --> 01:15:58.470
+Asela Illayapparachchi: If I do something not validatable, then…
+
+761
+01:15:59.330 --> 01:16:05.830
+Asela Illayapparachchi: then that's a kind of… I believe, like, that may be the reason, but, give me a moment. Let me…
+
+762
+01:16:06.960 --> 01:16:08.970
+Asela Illayapparachchi: Find that playwright video.
+
+763
+01:16:23.210 --> 01:16:27.759
+Asela Illayapparachchi: So it is a web mem. So this was… this whole video was created by Play, Playwright.
+
+764
+01:16:28.800 --> 01:16:32.460
+Asela Illayapparachchi: I mean, I have not edited anything, like, it will do all the navigation.
+
+765
+01:16:33.010 --> 01:16:34.180
+Asela Illayapparachchi: I'd,
+
+766
+01:16:41.600 --> 01:16:50.710
+Asela Illayapparachchi: I haven't done anything like all the playwright. So what I will do is I will create such WebM file, if I done a UI, and share it with you, because I'll be on leave from 4th.
+
+767
+01:16:50.820 --> 01:16:56.940
+Asela Illayapparachchi: But I will… I can join… I will… I'll share with… when I can join, like, whether we see we can…
+
+768
+01:16:57.610 --> 01:17:02.949
+Asela Illayapparachchi: connect, because 11th, we need to publish this, right? Give the video or something.
+
+769
+01:17:03.980 --> 01:17:10.819
+Asela Illayapparachchi: So I'll come next… I'll connect next week, to have a, like… But Annabelle is also on leave, right?
+
+770
+01:17:11.480 --> 01:17:16.410
+Annabel Tukiman: Well, yeah, I'll be flying on the 11th morning.
+
+771
+01:17:17.090 --> 01:17:19.560
+Asela Illayapparachchi: Okay. So here, you will be not here.
+
+772
+01:17:19.690 --> 01:17:20.770
+Annabel Tukiman: Yeah.
+
+773
+01:17:20.770 --> 01:17:23.500
+Asela Illayapparachchi: This is also the last, last day to publish the video.
+
+774
+01:17:23.500 --> 01:17:25.449
+Annabel Tukiman: Last day is 12th June.
+
+775
+01:17:25.930 --> 01:17:26.770
+Asela Illayapparachchi: 12th June.
+
+776
+01:17:27.750 --> 01:17:32.139
+Asela Illayapparachchi: Okay, so then we should be hurried on creating some artifacts.
+
+777
+01:17:36.080 --> 01:17:36.760
+Asela Illayapparachchi: Yeah.
+
+778
+01:17:37.910 --> 01:17:41.059
+Annabel Tukiman: Yeah, I'm thinking… I guess it would be good to have a…
+
+779
+01:17:41.210 --> 01:17:47.219
+Annabel Tukiman: POC or of some sort, and then we could also get feedback from the mentor, if needed.
+
+780
+01:17:48.570 --> 01:17:49.250
+Asela Illayapparachchi: Yup.
+
+781
+01:17:49.350 --> 01:17:55.610
+Asela Illayapparachchi: So, I mean, let me try… because based on the conversation, what I'm also doing is I'm asking Claude to do it.
+
+782
+01:17:55.840 --> 01:18:00.760
+Asela Illayapparachchi: I'll instruct Claude to do this, work, and let's see something to build up.
+
+783
+01:18:01.320 --> 01:18:12.789
+Asela Illayapparachchi: Right, so then we have at least something, to… something factual we can think on top of, as well as, like, at least we can fall… fall down and, like, use that test for the video.
+
+784
+01:18:13.710 --> 01:18:14.300
+Annabel Tukiman: Hmm.
+
+785
+01:18:15.360 --> 01:18:16.309
+Ameen A: That makes sense.
+
+786
+01:18:17.400 --> 01:18:24.440
+Asela Illayapparachchi: This idea is also fine, right? Like, we should have these three components, right? I think it will be much make sense, because this is where
+
+787
+01:18:24.710 --> 01:18:26.379
+Asela Illayapparachchi: AI works comes.
+
+788
+01:18:27.850 --> 01:18:32.160
+Asela Illayapparachchi: Right, what we do is, like, code analyzer is whatever the AI is doing.
+
+789
+01:18:32.690 --> 01:18:33.300
+Ameen A: Right.
+
+790
+01:18:37.030 --> 01:18:37.640
+Asela Illayapparachchi: Okay.
+
+791
+01:18:38.230 --> 01:18:38.870
+Ameen A: Alright.
+
+792
+01:18:39.250 --> 01:18:41.559
+Asela Illayapparachchi: Okay, let's, let's connect tomorrow, then.
+
+793
+01:18:42.080 --> 01:18:42.690
+Ameen A: No kidding.
+
+794
+01:18:42.690 --> 01:18:43.230
+Annabel Tukiman: G.
+
+795
+01:18:44.130 --> 01:18:45.799
+Ameen A: Thank you. Bye-bye.
+

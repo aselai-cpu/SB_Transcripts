@@ -38,8 +38,21 @@ reciprocal-comparison / CIS skill).
 - A fundamental description voiced: *"basically, it is merging wikis"* — like a
   Venn diagram, focus on what differs.
 
+## Divergence confirmed (dogfooding, 2026-06-03)
+Independent ingests of the *same* transcript genuinely diverge: with the basic
+prompt, [[annabel-tukiman]]'s run filed people directly under `entities/` while
+[[asela-illayapparachchi]]'s used `entities/people/` — driven by model randomness
+and setup options (e.g. whether plan mode was used). This is the raw material the
+merge must reconcile.
+
+## PII guardrail
+Ingestion faithfully captures off-topic/personal chat. At merge, a
+[[pii-guardrail-at-merge|PII guardrail]] should keep personally identifiable
+information out of the shared team brain.
+
 ## Open questions
 - New-info conflict scope: check against teammates only, or the whole team KB?
 - Where/how alerts are delivered.
+- Repo privacy (public vs private) — see [[brain-sense]].
 
-## Related → [[brain-sense]], [[meta-ethnography-and-cis]], [[ingestion-archetypes-ontologies]], [[future-directions]]
+## Related → [[brain-sense]], [[meta-ethnography-and-cis]], [[ingestion-archetypes-ontologies]], [[pii-guardrail-at-merge]], [[team-brain-value-propositions]], [[future-directions]]

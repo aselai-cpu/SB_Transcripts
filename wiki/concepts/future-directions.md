@@ -8,8 +8,13 @@ status: speculative
 
 # Brain Sense — Future Directions
 
-Speculative / value-added ideas raised in the design discussion, beyond the
+Speculative / value-added ideas raised in the design discussions, beyond the
 core [[team-brain-merging|merge]]. Captured as candidates, not commitments.
+
+> Update (2026-06-03): several of these became concrete. **Onboarding** and
+> **claim verification** are now active product framing — see
+> [[team-brain-value-propositions]]. The **psychological layer** has its own page
+> now — see [[team-psychology-and-intersubjectivity]].
 
 ## Value-added analytics (via [[meta-ethnography-and-cis|CIS]])
 - **Team phase / identity**: coin a common noun describing the team's current

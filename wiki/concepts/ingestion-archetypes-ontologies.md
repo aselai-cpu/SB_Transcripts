@@ -32,4 +32,32 @@ genuinely different material to reconcile.
 The aim is to capture **what is not in the code** — what's in the conversation
 and "in the mind of the people doing the work."
 
-## Related → [[second-brain-vs-rag]], [[team-brain-merging]], [[future-directions]]
+## Building the ontology (concrete method, 2026-06-03)
+1. **Research first** — auto-download + ingest relevant papers into a research
+   brain (ontology alignment, context engineering survey, CIS, meta-ethnography,
+   storytelling/organizational practices, end-to-end ontology learning).
+2. **Competency questions (CQs)** — generate questions the brain must answer
+   (e.g. "what domains/technology does the developer have expertise in?"); each
+   reveals entities to capture (domain, technology…).
+3. **Derive classes** from the CQs, export a **TTL (Turtle)** file (reference
+   only) and a **visual graph** (built in Claude Playground).
+
+### Ontology classes & relations (draft)
+- **Person → Developer** (subclass); has **Expertise** on a **Domain**/**Technology**;
+  has **ExpertiseClaim**s (about a domain or another person).
+- **Project → Task → Component**; **Decision** about a component, with
+  **Alternatives** + **Rationale** (incl. why alternatives were dropped).
+- **Conversation** has **Utterance**s, involves **Person**, yields **Insight**s.
+- **Insight** = heuristic / gotcha / **Story** (a story involves a person).
+- **TacitKnowledge** (see [[tacit-knowledge]]); **provenance mandatory** — every
+  statement attributed to someone.
+
+### Tacitness metrics (captured per concept)
+- **Register**: vernacular / procedural / normative / factual / narrative
+- **Stance**: factual / suggested / uncertain / contended
+- **Social level**: individual / group / organizational
+
+This is a *non-strict* ontology — it supplies concepts to capture, not rigid
+schema enforcement. See [[adopt-ontology-based-ingestion]].
+
+## Related → [[second-brain-vs-rag]], [[team-brain-merging]], [[tacit-knowledge]], [[code-as-ground-truth]], [[adopt-ontology-based-ingestion]], [[future-directions]]

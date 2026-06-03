@@ -19,15 +19,21 @@ Team member on [[brain-sense]].
 - Suggested keeping the dogfood scope to a **specific focus area** so the merged
   brains don't diverge too widely.
 
+- Proposed combining the meetings' transcripts and having an LLM propose a
+  solution that ingests the knowledge and handles conflicts.
+- Pressed on **claim verification for localized/project-specific** info (vs
+  general data) — see [[code-as-ground-truth]]. Observed that second brain "comes
+  from the psychological aspect," digitalized.
+
 ## Context
 - Had a Sri Lankan university professor (Owen Newton Fernando) and former
   colleague (Tilani Fernando).
 - Doing the Anthropic Claude API course — on module 2 (the long one, ~8–9h).
 - Has not yet created a second brain.
 
-## Action items (as of [[2026-06-02-brain-sense-design-discussion]])
-- Create his own second brain and ingest this transcript.
+## Action items (as of [[2026-06-03-brain-sense-ontology-deep-dive]])
+- Continue building his own second brain; ingest the transcripts.
 - Continue the Anthropic Claude API course.
 
 ## Projects → [[brain-sense]]
-## Meetings → [[2026-06-02-brain-sense-design-discussion]]
+## Meetings → [[2026-06-02-brain-sense-design-discussion]], [[2026-06-03-brain-sense-ontology-deep-dive]]

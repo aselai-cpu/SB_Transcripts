@@ -19,29 +19,46 @@ Each team member maintains a personal second brain (git repo + Obsidian + Claude
 Code) with three operations — ingest, query, lint ([[second-brain-vs-rag]]).
 Members ingest the same sources independently; because of model randomness and
 different [[ingestion-archetypes-ontologies|archetypes/ontologies]], their wikis
-diverge. A central **Merger** reconciles them into a team brain, surfacing
-alignment and contradictions ([[team-brain-merging]]), grounded in
-[[meta-ethnography-and-cis]].
+diverge (confirmed in dogfooding). A central **Merger** reconciles them into a
+team brain, surfacing alignment and contradictions ([[team-brain-merging]]),
+grounded in [[meta-ethnography-and-cis]]. What it's *for*:
+[[team-brain-value-propositions]].
 
-## Architecture (as discussed)
-1. **Individual second brain** (per person) — Obsidian + Claude Code, git repo.
-2. **Merger** — central app, scheduled or triggered; reads the individual repos,
-   merges into the team brain, raises misalignment/conflict notifications.
-   Considered "the main application."
-3. **Setup wizard / website** — describe project, add members, members pick
-   archetypes → creates GitHub team + individual repos + initial scaffolding.
-4. **Value-added analytics** — see [[future-directions]].
+## Architecture — three components
+1. **Second brain / ingestion** (per person) — Obsidian + Claude Code, git repo;
+   basic or [[ingestion-archetypes-ontologies|ontology-based]] ingestion.
+2. **Merger / conflict handler** — central app, scheduled or triggered; reads the
+   individual repos, merges into the team brain, raises misalignment/conflict
+   notifications (with a [[pii-guardrail-at-merge|PII guardrail]]). "The main
+   application."
+3. **Code analyzer** — verifies conversational claims against the codebase as
+   ground truth ([[code-as-ground-truth]]). "Where AI works comes in."
+
+Plus a **Setup wizard / "Brain Sense Planner" website** — describe project, add
+members, members pick archetypes → creates GitHub team + individual repos +
+initial scaffolding. (Asela to spec + build via Claude/Superpowers.)
+
+## Repo & sync notes
+- Individual brains = own GitHub repos (text files, small; PDFs grow size).
+- Auto-sync via Claude **hooks** or **cron** (commit/push on a schedule).
+- **Privacy TBD**: public first; private needed for Singapore public-sector work.
+  GitLab/Bitbucket fallback if GitHub auto-repo/PR creation is blocked.
+- Optional **`peers/` folder** — sync peers' brains in (like `raw/`) to "converse
+  with your peers."
 
 ## Tech stack
 - Storage: GitHub. Local-first on **Docker**; deploy containers to GCP/AWS.
 - Cloud: GCP first ([[start-with-gcp]]); AWS beach account as a fallback.
-- Built on the Karpathy LLM-wiki pattern ([[build-on-karpathy-llm-wiki]]).
+- Built on the Karpathy LLM-wiki pattern ([[build-on-karpathy-llm-wiki]]);
+  ontology variant per [[adopt-ontology-based-ingestion]].
 - Merge logic implemented as Claude **skills** (e.g. reciprocal-comparison/CIS).
+- Tools in use: Whisper (voice), Claude Playground (ontology viz), Playwright
+  (records WebM UI demos).
 
 ## Milestones
 - **Round 1: video demo**, due ~June 11–12 (Pacific). Top 5 per region advance.
 - Dogfood first: [[dogfood-individual-brains-then-merge]].
 
 ## Team → [[asela-illayapparachchi]], [[ameen-a]], [[annabel-tukiman]]
-## Meetings → [[2026-06-02-brain-sense-design-discussion]]
-## Decisions → [[build-on-karpathy-llm-wiki]], [[core-novelty-brain-merging]], [[start-with-gcp]], [[dogfood-individual-brains-then-merge]]
+## Meetings → [[2026-06-02-brain-sense-design-discussion]], [[2026-06-03-brain-sense-ontology-deep-dive]]
+## Decisions → [[build-on-karpathy-llm-wiki]], [[core-novelty-brain-merging]], [[start-with-gcp]], [[dogfood-individual-brains-then-merge]], [[adopt-ontology-based-ingestion]], [[pii-guardrail-at-merge]]

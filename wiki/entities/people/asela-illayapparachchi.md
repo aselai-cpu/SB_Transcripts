@@ -21,14 +21,32 @@ hands-on with second brains so far.
   synthesis** ([[meta-ethnography-and-cis]]) via guided learning with Gemini.
 - Demoed second-brain creation + ingestion live in the meeting.
 
+- Built the **ontology-based ingestion** approach (research → competency
+  questions → ontology → TTL + visual graph); drafted the opinionated LLM-wiki
+  prompt with tacitness metrics ([[adopt-ontology-based-ingestion]],
+  [[ingestion-archetypes-ontologies]]).
+- Brings the conceptual grounding: [[tacit-knowledge]], [[code-as-ground-truth]],
+  [[team-psychology-and-intersubjectivity]]. Watches psychology podcasts; wants
+  the work to have grounding, not be arbitrary.
+
 ## Context
 - Catholic; from Sri Lanka. Full name includes "Anton … Fernando."
 - Doing the Anthropic certification (Claude API course) but paused for ~a week.
+- Uses Whisper for voice input; builds via Claude + Superpowers.
 
-## Action items (as of [[2026-06-02-brain-sense-design-discussion]])
-- Share the meeting recording/transcript.
-- Prototype a reciprocal-comparison / CIS Claude skill.
-- Check GCP setup.
+> ⚠️ Contradiction: leave start given as "from 11 June" (per
+> [[2026-06-02-brain-sense-design-discussion]]) vs "on leave from the 4th" (per
+> [[2026-06-03-brain-sense-ontology-deep-dive]]). Needs confirming.
+
+## Lesson noted
+His **HTX** submission was not selected; he believes he **over-engineered / went
+off the requirement**, making the work harder to validate. Takeaway: keep
+deliverables within scope and **validatable**.
+
+## Action items (as of [[2026-06-03-brain-sense-ontology-deep-dive]])
+- Finalize the ontology-based LLM-wiki prompt (needs fixes).
+- Spec + build the **Brain Sense Planner** website via Claude.
+- Share **Playwright** WebM demos of any UI; produce a POC/artifacts before 12 June.
 
 ## Projects → [[brain-sense]]
-## Meetings → [[2026-06-02-brain-sense-design-discussion]]
+## Meetings → [[2026-06-02-brain-sense-design-discussion]], [[2026-06-03-brain-sense-ontology-deep-dive]]

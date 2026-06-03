@@ -19,14 +19,22 @@ Team member on [[brain-sense]]; owns cloud/infra setup.
 - Driving cloud setup: knows the **NEO** request flow for GCP; flagged the AWS
   beach account's weekly resource wipe.
 
+- Her independent ingest **diverged** (people under `entities/` not
+  `entities/people/`; skipped plan mode) — useful evidence for
+  [[team-brain-merging]].
+- Raised **repo privacy** for Singapore public-sector work → motivates
+  [[pii-guardrail-at-merge]] and the public-vs-private question on [[brain-sense]].
+- Kept anchoring the discussion to *what the team brain is for* — see
+  [[team-brain-value-propositions]] (onboarding, code2spec/spec2code).
+
 ## Context
 - Has a personal second brain already; ingesting YouTube videos.
 - Doing the Anthropic agent-skills course (first module).
-- On leave from 11 June (flying early that day) but available later.
+- On leave from 11 June (flying that morning) but available later.
 
-## Action items (as of [[2026-06-02-brain-sense-design-discussion]])
-- Request a GCP project via NEO; create a 3-person team (Asela as contact email).
-- Review GCP services for fit; continue agent-skills course.
+## Action items (as of [[2026-06-03-brain-sense-ontology-deep-dive]])
+- Continue infra (GCP via NEO); a separate-project security fix to handle.
+- Continue agent-skills course.
 
 ## Projects → [[brain-sense]]
-## Meetings → [[2026-06-02-brain-sense-design-discussion]]
+## Meetings → [[2026-06-02-brain-sense-design-discussion]], [[2026-06-03-brain-sense-ontology-deep-dive]]
