@@ -49,7 +49,11 @@ once and conflicts are guaranteed on camera.
    [[brain-templates-two-flavors]]).
 2. **~20–30s — Obsidian peer brain**: "the de facto UI for the second brain,"
    true to the Karpathy lineage; show the team's own dogfooded Brain Sense
-   brain and the ontology at a glance.
+   brain and the ontology at a glance. **Plus PII protection**: personal stays
+   personal — sensitive data (emails, phone numbers, cards, IPs) is
+   automatically scrubbed at three pipeline points before anything leaves the
+   peer brain, so nothing private ever reaches the team brain, the database,
+   or a published report ([[pii-guardrail-at-merge]]).
 3. **~40s — Stand-up sync**: scheduled sync queries each peer brain
    (yesterday/today/blockers) → assertions extracted → **a conflict surfaces**
    ([[assertions-and-tensions]]).
@@ -70,9 +74,9 @@ once and conflicts are guaranteed on camera.
 - That grounding is the **implicit hallucination answer** (deliberate decision:
   no dedicated hallucination slide); claims are *supported / contradicted /
   not covered* against the code.
-- One sentence on guardrails: PII scrubbed at three pipeline points before
-  anything leaves the individual brain ([[pii-guardrail-at-merge]]) — judges
-  will probe exactly this (Ameen).
+- Guardrails: one-line callback to the PII scrubbing already shown in the demo
+  (step 2) — "and as you saw, nothing private ever leaves the individual
+  brain" — judges will probe exactly this (Ameen).
 
 ## 4:15–5:00 — Future vision + close
 - Three fast bets ([[future-directions]]): simulate the team before reality
