@@ -22,4 +22,11 @@ ontology brain comes later). Keep dogfood scope project-focused (per
 [[ameen-a]]'s suggestion) rather than ingesting random material, so divergence
 stays meaningful.
 
-## Related → [[brain-sense]], [[team-brain-merging]], [[build-on-karpathy-llm-wiki]]
+> Update (2026-06-04): real dogfooding data accumulated too slowly (Ameen and
+> Annabel hadn't used their brains yet), so it was **supplemented** by
+> AI-generated fictional team data ([[simulated-team-data-for-merging]]).
+> Update (2026-06-09): dogfooding returned as the demo strategy — Brain Sense
+> runs on itself (team brain from the team's own conversation logs; code brain
+> from the Brain Sense codebase) — [[2026-06-09-brain-sense-morning-sync]].
+
+## Related → [[brain-sense]], [[team-brain-merging]], [[build-on-karpathy-llm-wiki]], [[simulated-team-data-for-merging]]

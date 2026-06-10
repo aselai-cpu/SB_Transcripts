@@ -46,3 +46,31 @@ repo privacy). Awaiting user go-ahead on fixes.
 (4) Tightened deadline to 12 June on [[apec-ai-hackathon]] + [[brain-sense]].
 New: created [[brain-sense-planner]] stub; wired into hub, Asela, future-directions, index.
 Re-checked: no orphans, no broken wikilinks.
+
+## [2026-06-10] ingest | Batch: 6 transcripts (2026-05-19 → 2026-06-09)
+Sources: `GMT20260519-095452`, `GMT20260520-070818`, `GMT20260604-070058`,
+`GMT20260608-022955 (1)`, `GMT20260609-022759`, `GMT20260609-070157` (.vtt).
+Read via 6 parallel agents, integrated in one pass.
+**New (15 pages):** 6 meetings ([[2026-05-19-brain-sense-ideation]],
+[[2026-05-20-brain-sense-naming-and-submission]],
+[[2026-06-04-brain-sense-merging-strategies]],
+[[2026-06-08-brain-sense-prototype-walkthrough]],
+[[2026-06-09-brain-sense-morning-sync]],
+[[2026-06-09-brain-sense-pitch-review]]); 6 decisions
+([[zoom-transcripts-primary-source]], [[scope-poc-single-team]],
+[[simulated-team-data-for-merging]], [[use-local-gitea]],
+[[record-conflicts-dont-auto-resolve]], [[brain-templates-two-flavors]]);
+3 concepts ([[brain-hierarchy]], [[assertions-and-tensions]],
+[[knowledge-drift]]).
+**Updated (14):** [[brain-sense]] (3-brain architecture, stack, deadline),
+[[brain-sense-planner]] (built; evolution log), [[apec-ai-hackathon]]
+(deadline 06-12 22:59 PT, 5-min demo format, mentor), all 3 people pages,
+[[team-brain-merging]], [[second-brain-vs-rag]], [[future-directions]],
+[[code-as-ground-truth]], [[meta-ethnography-and-cis]],
+[[pii-guardrail-at-merge]], [[adopt-ontology-based-ingestion]] (⚠️ softened to
+flavor choice), [[start-with-gcp]] (⚠️ superseded for Round 1),
+[[core-novelty-brain-merging]] (provenance → 05-19),
+[[dogfood-individual-brains-then-merge]]. Updated `index.md`.
+Notable: origin meetings predate prior ingests — provenance corrected, no
+contradictions; Asela works through his leave (nuance recorded); demo format
+"no slides" supersedes earlier assumptions.

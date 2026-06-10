@@ -1,0 +1,1562 @@
+WEBVTT
+
+1
+00:00:02.500 --> 00:00:06.709
+Asela Illayapparachchi: Okay, so that we can capture this transcript, and then kind of ingest into the show.
+
+2
+00:00:08.090 --> 00:00:12.620
+Asela Illayapparachchi: And, and then my point is, like.
+
+3
+00:00:12.740 --> 00:00:26.490
+Asela Illayapparachchi: like, for example, this, the project that I currently involve, like, here we explore into geopolitics and things, like, we had discussions in an… maybe in a very nervous way. Let's say that this project is now over, and the budget is done.
+
+4
+00:00:26.590 --> 00:00:29.860
+Asela Illayapparachchi: So they are going to start this project again after one year's time.
+
+5
+00:00:30.000 --> 00:00:39.630
+Asela Illayapparachchi: So all the conversations we had is lost, like, many of the things may be documented, but it may be, like, 20-30% of the whole knowledge that we had in our
+
+6
+00:00:39.840 --> 00:00:41.100
+Asela Illayapparachchi: discussions.
+
+7
+00:00:41.210 --> 00:00:52.800
+Asela Illayapparachchi: So, but, like, all these meetings were recorded, and the conversations were captured. So that could be, like, another wiki that is, like, a shadow of this project, so that this can, like,
+
+8
+00:00:53.170 --> 00:00:56.649
+Asela Illayapparachchi: Progress through the project as a separate repository.
+
+9
+00:00:57.380 --> 00:01:00.910
+Asela Illayapparachchi: And as well as, like, in another way, like, once we have this wiki.
+
+10
+00:01:01.080 --> 00:01:02.689
+Asela Illayapparachchi: What we can do is,
+
+11
+00:01:03.380 --> 00:01:05.730
+Asela Illayapparachchi: let's say, I mean, hypothetical situation, like.
+
+12
+00:01:06.030 --> 00:01:14.570
+Asela Illayapparachchi: We can plug it to, I mean, for our department, so multiple projects, and combine, like, what is the department.
+
+13
+00:01:14.890 --> 00:01:20.230
+Asela Illayapparachchi: inter… intersubjectivity means, right? And then the organizational intersubjectivity means.
+
+14
+00:01:21.200 --> 00:01:27.080
+Asela Illayapparachchi: And then, like, because this is also a line in some aspects, like, have you seen the pathways?
+
+15
+00:01:29.800 --> 00:01:30.650
+Ameen A: Okay.
+
+16
+00:01:31.780 --> 00:01:37.990
+Asela Illayapparachchi: Right? In the pathways, you may have noticed they use a peculiar, like, archetypes, right?
+
+17
+00:01:38.220 --> 00:01:45.849
+Asela Illayapparachchi: I mean, I have never come… I mean, I have never come across this term in this context, like, career development side.
+
+18
+00:01:46.080 --> 00:01:51.409
+Asela Illayapparachchi: Right, but because archetype is also a concept coming from Carl Jung.
+
+19
+00:01:51.650 --> 00:01:56.210
+Asela Illayapparachchi: the archetypical self, like, there are… I mean, he was discussing in psychology.
+
+20
+00:01:56.840 --> 00:02:00.819
+Asela Illayapparachchi: So what can be done is, like, we can create,
+
+21
+00:02:01.870 --> 00:02:07.099
+Asela Illayapparachchi: Like, an archetype of a software engineer, archetype of a lead engineer.
+
+22
+00:02:07.270 --> 00:02:13.460
+Asela Illayapparachchi: So then, like, even though… I mean, those could be contributing to the team as an archetypical self, like,
+
+23
+00:02:14.200 --> 00:02:21.749
+Asela Illayapparachchi: I mean, if we capture enough information from multiple software engineers, we can build a generic software engineer persona.
+
+24
+00:02:21.950 --> 00:02:28.089
+Asela Illayapparachchi: And then that can be an agent that can kind of contribute to different project teams.
+
+25
+00:02:28.740 --> 00:02:35.060
+Asela Illayapparachchi: And the second circle is, like, when we capture all these shadows, sometimes we can use to microfish
+
+26
+00:02:35.170 --> 00:02:44.969
+Asela Illayapparachchi: And do simulations, like, what happens if a new joine comes to the team? What happened a new, someone onboarding? What the dynamic would be like in this particular team?
+
+27
+00:02:45.240 --> 00:02:51.159
+Asela Illayapparachchi: Right? How we can assist them more. So such questions can be played out and kind of simulate and,
+
+28
+00:02:51.540 --> 00:02:59.619
+Asela Illayapparachchi: get to know, I mean, as a far-fetched solution. But, I mean, as a first step, what we can do is, like, if you can build a team shadow.
+
+29
+00:02:59.940 --> 00:03:06.419
+Asela Illayapparachchi: Currently, we have, individual shadow, right? Andre Karapati's prompt is there.
+
+30
+00:03:06.630 --> 00:03:10.280
+Asela Illayapparachchi: So, that is fine, like, then we have, like, let's say that
+
+31
+00:03:10.400 --> 00:03:14.540
+Asela Illayapparachchi: In this team, like, 3 of us has our own personal second brains.
+
+32
+00:03:14.680 --> 00:03:17.900
+Asela Illayapparachchi: Now, how can we build our team second brain?
+
+33
+00:03:19.380 --> 00:03:25.169
+Asela Illayapparachchi: Right, so that's the question. I mean, if you're doing this project and, doing a delivery.
+
+34
+00:03:25.300 --> 00:03:26.730
+Asela Illayapparachchi: That we can target for.
+
+35
+00:03:27.640 --> 00:03:30.180
+Asela Illayapparachchi: So we can build a harness, that,
+
+36
+00:03:30.740 --> 00:03:38.170
+Asela Illayapparachchi: connect to all these 3 wikis, right? Extract certain commonalities, and then,
+
+37
+00:03:38.870 --> 00:03:51.140
+Asela Illayapparachchi: I mean, we can rely on Git, right? We can say, like, create a Git pull request, like, from 3 people, like, what are the common concepts? So then we can build that into the team,
+
+38
+00:03:51.760 --> 00:03:54.200
+Asela Illayapparachchi: Team, team Wiki.
+
+39
+00:03:54.590 --> 00:04:00.059
+Asela Illayapparachchi: And then also, like, it can understand, like, based on the existing wiki, what are the most…
+
+40
+00:04:00.470 --> 00:04:05.330
+Asela Illayapparachchi: So, I mean, most clause, other concepts that these individuals has.
+
+41
+00:04:05.620 --> 00:04:11.699
+Asela Illayapparachchi: And then ask the team to elect, I mean, promote those concepts from individual second brains.
+
+42
+00:04:11.900 --> 00:04:13.909
+Asela Illayapparachchi: To the team second brain.
+
+43
+00:04:15.540 --> 00:04:19.020
+Asela Illayapparachchi: Such kind of… I mean, that was… that my idea is about.
+
+44
+00:04:21.540 --> 00:04:22.010
+Ameen A: Okay.
+
+45
+00:04:22.019 --> 00:04:23.779
+Asela Illayapparachchi: Sorry, I was speaking… speaking a lot there.
+
+46
+00:04:24.530 --> 00:04:27.050
+Ameen A: No, no, that's alright, that's alright,
+
+47
+00:04:27.780 --> 00:04:31.539
+Ameen A: So the… yeah, I think…
+
+48
+00:04:31.680 --> 00:04:34.630
+Ameen A: the second brain is a great idea, I mean,
+
+49
+00:04:36.030 --> 00:04:43.750
+Ameen A: Great track to look at. I think it's quite fun, quite intriguing, from my perspective. I was looking at if we could
+
+50
+00:04:43.910 --> 00:04:48.260
+Ameen A: Perhaps just look at, a second brain from…
+
+51
+00:04:48.550 --> 00:05:05.640
+Ameen A: like, just a team perspective, isn't it? Like, for example, hypothetically, you have 4 or 5 team members in a so-called team. And the thing about Hyperspelled, if you looked at the demo, I'm not sure whether it's Hyperspelled or someone else, they mentioned in the demo that whenever a wiki page is created.
+
+52
+00:05:05.640 --> 00:05:09.739
+Ameen A: That is fully up-to-date when it was created.
+
+53
+00:05:09.910 --> 00:05:29.329
+Ameen A: Like, after a certain period of, like, after a few days, then there's this thing… there's a decay of information, probably, and no one would have bothered to, to update it. So perhaps what could be, done, like, from a small-scale level, which is like trying to replicate what they did, but, is, like, ingesting
+
+54
+00:05:29.330 --> 00:05:43.189
+Ameen A: the emails, like, as part of me being a team member, isn't it, for a signed project, what is it that I… how do I, communicate with people, relating to the project? So it's through emails.
+
+55
+00:05:43.190 --> 00:05:59.659
+Ameen A: through my Slack, through my, other platforms, and probably whatever the Teams workspace. And if you could ingest that, and, and put it into, like, a second brain, and eventually there'd be, like.
+
+56
+00:05:59.780 --> 00:06:14.160
+Ameen A: If you have many small brains, like what you mentioned, we can kind of, like, combine it to find the commonality, just within the team level, and also it could help from the use case perspective, in the sense that, hey, can you come up with a…
+
+57
+00:06:14.550 --> 00:06:18.889
+Ameen A: You know, updated team documentation based on whatever conversations have happened.
+
+58
+00:06:18.920 --> 00:06:39.310
+Ameen A: So, software engineering, you know, sequence diagrams or whatever, but whatever has been talked verbally, like Zoom transcripts, this and that, everything gets done in the team level. So if we can achieve that, then probably that'd be great from a POC standpoint, and then after we can say that, hey, this could potentially be expanded, to a company level. But it's just much more of, like.
+
+59
+00:06:39.310 --> 00:06:45.690
+Ameen A: whatever we are doing on a daily basis, like, if I'm chatting with your seller or enabled privately, all that information.
+
+60
+00:06:45.690 --> 00:06:58.559
+Ameen A: gets ingested, and emails as well. Like, even the emails say, like, all right, fine, let's follow up on this, but, you know, where is this being kept track? Like, they could have, like, a centralized document. I mean, this is my… this is what I'm thinking.
+
+61
+00:06:58.730 --> 00:06:59.380
+Ameen A: Yep.
+
+62
+00:06:59.380 --> 00:06:59.949
+Asela Illayapparachchi: And another.
+
+63
+00:06:59.950 --> 00:07:00.270
+Annabel Tukiman: a computer.
+
+64
+00:07:00.270 --> 00:07:18.150
+Asela Illayapparachchi: idea is this glean, right? Like, we have. It is like an enterprise search engine, so it can have, like, team-level documentations and, I mean, personal documentation, but the differentiator for this is that this doesn't synthesize anything, like, it doesn't create
+
+65
+00:07:18.260 --> 00:07:20.530
+Asela Illayapparachchi: Content out of the existing context.
+
+66
+00:07:20.970 --> 00:07:27.300
+Asela Illayapparachchi: Right, but a second brain is like a synthesizer, like, it will collect some of the information and do a kind of a…
+
+67
+00:07:27.550 --> 00:07:28.880
+Asela Illayapparachchi: Create something new.
+
+68
+00:07:29.030 --> 00:07:45.960
+Asela Illayapparachchi: So that is the… that is where that, updating Wiki and things come. But, but, the reason I mentioned that it was a subjective wiki is that, let's say that we have a conversation now, right? Let's say we are… we are… we are… we are… we three are new joining. We have a conversation.
+
+69
+00:07:46.130 --> 00:07:50.109
+Asela Illayapparachchi: But our understanding is incorrect, fundamentally, about the software.
+
+70
+00:07:51.370 --> 00:07:56.520
+Asela Illayapparachchi: So then, if our conversation ingested into, like, as a standard wiki.
+
+71
+00:07:56.700 --> 00:08:00.889
+Asela Illayapparachchi: So then it is, like, it become, factually incorrect.
+
+72
+00:08:01.440 --> 00:08:10.409
+Asela Illayapparachchi: Right, so that is why I want to have this as a separate wiki, not as the documentation of the exact code.
+
+73
+00:08:10.890 --> 00:08:17.060
+Asela Illayapparachchi: But the thing is, like, the documentation of the… the… the exact code.
+
+74
+00:08:17.250 --> 00:08:30.739
+Asela Illayapparachchi: is more meaningful when we want to, like, actually fix things and to understand. But as well as, like, for a human to get involved into the project, I think that human dynamic is required. Like, when you have this kind of a subjective wiki.
+
+75
+00:08:31.130 --> 00:08:34.849
+Asela Illayapparachchi: I mean, it can be misleading as well, but it will be a fast
+
+76
+00:08:35.100 --> 00:08:39.859
+Asela Illayapparachchi: Is, like, it gives kind of a acceleration for a human to…
+
+77
+00:08:40.080 --> 00:08:44.200
+Asela Illayapparachchi: Kind of join the workforce, or, like, join the project.
+
+78
+00:08:44.450 --> 00:08:45.709
+Asela Illayapparachchi: That is what I thought.
+
+79
+00:08:45.880 --> 00:09:03.619
+Ameen A: Right, because this is what I feel as well. Like, what you mentioned, that's a valid point. For example, you… we have a wrong understanding of a certain aspect, but I feel like with information, with the data being continuous over a period of time.
+
+80
+00:09:03.620 --> 00:09:11.840
+Ameen A: And that itself will be corrected, because how long is it… are we going to have that… that wrong understanding of a certain software production?
+
+81
+00:09:12.280 --> 00:09:24.989
+Asela Illayapparachchi: I mean, finally, I mean, what we can do is, like, once we have this confirmation, I mean, discussions, we… I mean, it doesn't have to be in this way, like, ideas, like, make a pull request to the team knowledge.
+
+82
+00:09:25.740 --> 00:09:32.629
+Asela Illayapparachchi: Right? So that… that someone… so then the team can agree that this update should happen to the… the team wiki.
+
+83
+00:09:32.800 --> 00:09:35.350
+Asela Illayapparachchi: So then it is much more curated than…
+
+84
+00:09:35.540 --> 00:09:42.040
+Asela Illayapparachchi: than random stuff going into that wiki. And as well as, like, in this discussion, let's say that we talk something is actually incorrect.
+
+85
+00:09:42.240 --> 00:09:51.200
+Asela Illayapparachchi: So that the second brain… I mean, we can run a kind of a job, like, I mean, we capture this conversation as a summary in individual second brains.
+
+86
+00:09:51.320 --> 00:10:02.790
+Asela Illayapparachchi: But, it is also be possible, like, this can be fact-checked, and give us a report that tomorrow morning that, in an email, that you discuss these points, these are factually incorrect against the code.
+
+87
+00:10:03.260 --> 00:10:07.710
+Asela Illayapparachchi: Right, so such possibilities are there, like,
+
+88
+00:10:08.020 --> 00:10:18.270
+Asela Illayapparachchi: And another possibility, I will also say, like, I want to present an idea to you, right? So instead of, like, wasting your time, what I can do is, like, if you have your second brain, I can converse with that.
+
+89
+00:10:19.110 --> 00:10:22.650
+Asela Illayapparachchi: Right? So if it captures some understanding that you have.
+
+90
+00:10:22.770 --> 00:10:27.639
+Asela Illayapparachchi: So that I can kind of, make it clear before I presenting that idea to you.
+
+91
+00:10:29.450 --> 00:10:32.769
+Asela Illayapparachchi: So that, that, that also another angle, like, instead of…
+
+92
+00:10:32.880 --> 00:10:51.309
+Asela Illayapparachchi: reach… before reaching you to first. Because sometimes we do that, right? Like, before… let's say that in a big… I mean, a very hierarchical company, right? Before presenting to the big boss, like, we will present to an immediate manager and kind of validated that whether this is going to be happened. But if you know the second brain of that person, like,
+
+93
+00:10:51.690 --> 00:11:04.089
+Asela Illayapparachchi: That can be done. I mean, there are a lot of use cases, but I think the challenges will be, like, how we going to capture all this information from an individual user, because they have to voluntarily give
+
+94
+00:11:04.460 --> 00:11:09.050
+Asela Illayapparachchi: Or they have to be very, journalistic, like, I mean, journal everything.
+
+95
+00:11:09.310 --> 00:11:13.860
+Asela Illayapparachchi: Or else, like, we should passively capture through a mobile phone app or something.
+
+96
+00:11:14.090 --> 00:11:17.830
+Asela Illayapparachchi: Something should be there, like, for them.
+
+97
+00:11:18.350 --> 00:11:22.950
+Asela Illayapparachchi: To do this, work, because there was some effort from individuals to have it.
+
+98
+00:11:23.530 --> 00:11:27.280
+Asela Illayapparachchi: So once it is happened, then only we can start the next steps.
+
+99
+00:11:27.970 --> 00:11:33.529
+Asela Illayapparachchi: I thought the initial step will be like this, integrating Zoom.
+
+100
+00:11:33.770 --> 00:11:43.150
+Asela Illayapparachchi: two second… individual second brains, like, I mean, three of us joined this call, right? Right. So this Zoom meeting should, ingest into our individual second brains.
+
+101
+00:11:43.440 --> 00:11:45.229
+Asela Illayapparachchi: So that should be the first job.
+
+102
+00:11:46.270 --> 00:11:49.500
+Asela Illayapparachchi: And then, that should be synced to the…
+
+103
+00:11:49.680 --> 00:11:58.579
+Asela Illayapparachchi: common job. Like, initially, we can do the happy path, like ingesting to the individual, and individual… individuals are getting… individual second brains getting connected to the team brain.
+
+104
+00:11:58.980 --> 00:12:00.310
+Ameen A: Right, right.
+
+105
+00:12:01.640 --> 00:12:03.770
+Ameen A: Yeah, that makes sense.
+
+106
+00:12:04.070 --> 00:12:12.500
+Ameen A: That makes sense, actually. Yeah, for a start, I think we can keep it simple, because second brain is a very deep concept.
+
+107
+00:12:12.850 --> 00:12:15.289
+Ameen A: For now, we can just go with…
+
+108
+00:12:16.880 --> 00:12:22.009
+Ameen A: where likely we're gonna get consent from. For example, you can get it from Zoom.
+
+109
+00:12:22.110 --> 00:12:25.840
+Ameen A: Zoom is like a common platform. If you attend a meeting, it's like so-called.
+
+110
+00:12:26.300 --> 00:12:26.660
+Asela Illayapparachchi: Yeah, baby.
+
+111
+00:12:26.660 --> 00:12:44.340
+Ameen A: Same thing, isn't it? And that, too, it has this practice example, you're saying you're going to record this meeting. You know, I can say it, no, don't record, or this and that, so everything is kind of recorded, is recorded in the transcript itself, so that could be… yeah.
+
+112
+00:12:44.340 --> 00:12:48.449
+Asela Illayapparachchi: Yeah, even I was these days thinking about getting this Whisper or TrueSense.
+
+113
+00:12:48.820 --> 00:12:54.299
+Asela Illayapparachchi: Because I was, I mean, sometimes, like, it is hard to, I mean…
+
+114
+00:12:54.750 --> 00:13:00.339
+Asela Illayapparachchi: Like, what I did was, like, last couple of days, sometimes, like, instead of typing my whole conversations, like.
+
+115
+00:13:00.620 --> 00:13:04.130
+Asela Illayapparachchi: I mean, I record them, right? And then,
+
+116
+00:13:04.390 --> 00:13:06.220
+Asela Illayapparachchi: Take the transcript out of here.
+
+117
+00:13:07.030 --> 00:13:15.190
+Asela Illayapparachchi: Right, instead of typing everything. But, but the one that the minister was using called Whisper, right?
+
+118
+00:13:17.180 --> 00:13:17.960
+Ameen A: Yeah.
+
+119
+00:13:18.210 --> 00:13:20.230
+Asela Illayapparachchi: Speech for text.
+
+120
+00:13:22.960 --> 00:13:23.650
+Asela Illayapparachchi: Yep.
+
+121
+00:13:25.280 --> 00:13:28.639
+Asela Illayapparachchi: And there was a one called TrueSense or something like that,
+
+122
+00:13:28.880 --> 00:13:31.540
+Asela Illayapparachchi: Because I think this is,
+
+123
+00:13:39.660 --> 00:13:40.740
+Asela Illayapparachchi: Is it,
+
+124
+00:13:49.350 --> 00:13:54.800
+Asela Illayapparachchi: Okay, maybe double. Because previously, like, that, this open claw founder, like,
+
+125
+00:14:01.120 --> 00:14:05.629
+Asela Illayapparachchi: So, I think one of these interviews, he was mentioning that when he developed OpenClow.
+
+126
+00:14:05.790 --> 00:14:10.110
+Asela Illayapparachchi: He has not put any, any, any, any… he didn't use the keyboard.
+
+127
+00:14:10.390 --> 00:14:13.930
+Asela Illayapparachchi: He all… every instruction to Claude was given through the speech.
+
+128
+00:14:15.350 --> 00:14:20.530
+Asela Illayapparachchi: Alright, so, I think, like, the same thing that the doctor
+
+129
+00:14:20.630 --> 00:14:26.190
+Asela Illayapparachchi: Vivian Bharakishan also suggested, like, I mean, that become natural, like, Text-to-speech.
+
+130
+00:14:26.310 --> 00:14:31.329
+Asela Illayapparachchi: I think we should kind of, like, I suggested a tool, like, if we can find an open source one.
+
+131
+00:14:31.560 --> 00:14:34.819
+Asela Illayapparachchi: That, we can passively record ourselves.
+
+132
+00:14:34.990 --> 00:14:37.439
+Asela Illayapparachchi: And then ingest it into our second brain.
+
+133
+00:14:37.600 --> 00:14:39.499
+Asela Illayapparachchi: So then, there's a, like, a…
+
+134
+00:14:40.320 --> 00:14:44.670
+Asela Illayapparachchi: The effort is a bit less, like, for people to, like, journal it.
+
+135
+00:14:45.720 --> 00:14:49.249
+Ameen A: But what kind of information, will people…
+
+136
+00:14:50.040 --> 00:14:57.010
+Asela Illayapparachchi: Oh, let's say they go to a meeting, right? So instead of, like, a physical meeting, there's no Zoom conversation.
+
+137
+00:14:57.110 --> 00:15:02.539
+Asela Illayapparachchi: Right? They can… what they can do is they turn the voice record… I mean, they can do it with the, like, the…
+
+138
+00:15:02.690 --> 00:15:08.680
+Asela Illayapparachchi: The voice memo. But they can turn on this app, like, that automatically, like, it will publish.
+
+139
+00:15:09.090 --> 00:15:11.789
+Asela Illayapparachchi: to their second grade. It will be safe.
+
+140
+00:15:11.890 --> 00:15:13.250
+Asela Illayapparachchi: It will be personal.
+
+141
+00:15:14.530 --> 00:15:17.279
+Asela Illayapparachchi: Right, like, for example, here itself, right?
+
+142
+00:15:17.980 --> 00:15:21.269
+Asela Illayapparachchi: let's say that I… here, I have turned on these,
+
+143
+00:15:21.950 --> 00:15:27.140
+Asela Illayapparachchi: voice on, right? So all my conversation will be captured, and then published to second brain.
+
+144
+00:15:27.850 --> 00:15:30.709
+Asela Illayapparachchi: like, something like that. A small app.
+
+145
+00:15:30.910 --> 00:15:32.020
+Asela Illayapparachchi: on mobile.
+
+146
+00:15:32.620 --> 00:15:38.169
+Asela Illayapparachchi: That they can tap and record, and then it goes to the second brain, and then it will be in their second brain.
+
+147
+00:15:42.800 --> 00:15:48.629
+Asela Illayapparachchi: But it will not capture the other part. I mean, if it is a Zoom meeting, it doesn't capture other participants' conversation.
+
+148
+00:15:49.090 --> 00:15:53.589
+Asela Illayapparachchi: But, but that's another suggestion of capturing the information.
+
+149
+00:15:54.430 --> 00:16:00.009
+Asela Illayapparachchi: And remember, like, this is an invasion of privacy as well in certain angles, like, if you mandate it.
+
+150
+00:16:00.490 --> 00:16:01.090
+Annabel Tukiman: Yeah.
+
+151
+00:16:03.960 --> 00:16:11.660
+Ameen A: Yeah, so I think, yeah, privacy is a bit of an issue, you know, because if I decide to say something, that my manager's crunk.
+
+152
+00:16:13.140 --> 00:16:13.890
+Ameen A: And I guess.
+
+153
+00:16:13.890 --> 00:16:29.420
+Asela Illayapparachchi: We can say that. I mean, in my… I mean, I use a second brain for my personal journaling. So there, I mentioned, like, not to record my… I mean, not to put to the wiki that my, like, other, like, problems that I discuss, right?
+
+154
+00:16:29.570 --> 00:16:36.320
+Asela Illayapparachchi: I mean, if I type, like, not appropriate ones, not in the wiki. They will be on the raw format, not in the wiki.
+
+155
+00:16:36.550 --> 00:16:48.619
+Asela Illayapparachchi: So that, that will do it, like, it will say that, let's say that, while in the conversation you mentioned something, like, say, that, that's not appropriate to the wider audience. Those should be filtered out.
+
+156
+00:16:49.270 --> 00:16:56.490
+Asela Illayapparachchi: Right, and then, so such… such rules, I mean, those will be the guardrails, right, in the conversation, like, when we capture, like,
+
+157
+00:16:57.040 --> 00:17:03.639
+Asela Illayapparachchi: The second… I mean, we can put certain level… I mean, we can have a guardrail for the second VIN, as well as a guardrail for the
+
+158
+00:17:03.840 --> 00:17:08.300
+Asela Illayapparachchi: For the, the team brain, so where we can filter out certain…
+
+159
+00:17:09.690 --> 00:17:13.179
+Asela Illayapparachchi: Certain biases or certain things that are not appropriate.
+
+160
+00:17:16.829 --> 00:17:17.579
+Ameen A: Okay.
+
+161
+00:17:18.700 --> 00:17:25.220
+Asela Illayapparachchi: I think if possible, like, I'm not sure, like, if we can find out more about this product.
+
+162
+00:17:25.609 --> 00:17:27.589
+Asela Illayapparachchi: That you shared, what is it.
+
+163
+00:17:27.880 --> 00:17:28.590
+Ameen A: Are you able to spell.
+
+164
+00:17:28.960 --> 00:17:29.450
+Asela Illayapparachchi: Yeah.
+
+165
+00:17:29.800 --> 00:17:30.900
+Asela Illayapparachchi: I misspell.
+
+166
+00:17:31.780 --> 00:17:34.730
+Asela Illayapparachchi: What, what, what is the exact thing they have?
+
+167
+00:17:35.970 --> 00:17:43.129
+Asela Illayapparachchi: Right, because they may… based on this, like, what I understand is it was, like, more agentic skills and agentic things.
+
+168
+00:17:43.310 --> 00:17:46.019
+Asela Illayapparachchi: Not like this second brain, like a mouse.
+
+169
+00:17:46.360 --> 00:17:53.240
+Asela Illayapparachchi: Sochio… I mean, this is more socio… sociological aspect, right? We are trying to capture
+
+170
+00:17:53.840 --> 00:17:56.409
+Asela Illayapparachchi: The whole conversation that the people is having.
+
+171
+00:17:58.450 --> 00:18:00.220
+Ameen A: Alright,
+
+172
+00:18:00.610 --> 00:18:12.280
+Ameen A: Yeah, I need to do a bit of research, but yeah, they didn't mention much in the demo. It was just much more, because the demo itself is, like, just… well, it was not in the demo, it's just going through the product for 10 minutes.
+
+173
+00:18:13.420 --> 00:18:22.190
+Asela Illayapparachchi: And I bounce back this ideal, I mean, without, like, revealing a lot, like, with few of the, like, colleagues of mine, like, they see some potential here.
+
+174
+00:18:22.690 --> 00:18:28.230
+Asela Illayapparachchi: Because now the second… I mean, this idea is still new, like, people were trying it out.
+
+175
+00:18:28.380 --> 00:18:34.059
+Asela Illayapparachchi: If you can extend, I mean, it would be good.
+
+176
+00:18:34.330 --> 00:18:41.630
+Asela Illayapparachchi: But I think, like, better, like, individually, we also try this out. I mean, I try to share the transcript of this meeting.
+
+177
+00:18:42.270 --> 00:18:43.839
+Asela Illayapparachchi: After it, like,
+
+178
+00:18:44.030 --> 00:18:48.620
+Asela Illayapparachchi: If you can set up the second grain and ingest this, then I think it will be helpful, like,
+
+179
+00:18:49.400 --> 00:18:51.750
+Asela Illayapparachchi: I can share, like, a one…
+
+180
+00:18:56.130 --> 00:19:02.410
+Asela Illayapparachchi: Yeah, this was… this is my second brain, but what I did was, this was, like… I mean, this… I have a few second brains, like…
+
+181
+00:19:03.010 --> 00:19:07.399
+Asela Illayapparachchi: Here, what I did was, I had, like, taken multiple,
+
+182
+00:19:08.580 --> 00:19:13.850
+Asela Illayapparachchi: other obsidian, second brains, and keep, like, integrated into here.
+
+183
+00:19:14.560 --> 00:19:19.889
+Asela Illayapparachchi: Right, so this is where that, the question I ask, about what is the…
+
+184
+00:19:20.950 --> 00:19:26.689
+Asela Illayapparachchi: The most, so, what is the rack that I will recommend?
+
+185
+00:19:26.810 --> 00:19:31.879
+Asela Illayapparachchi: So the easiest part is, like, the recommendation is, like, if you have not tried it,
+
+186
+00:19:33.170 --> 00:19:36.179
+Asela Illayapparachchi: It's like, let's say that I read this documentation, right?
+
+187
+00:19:36.510 --> 00:19:39.929
+Asela Illayapparachchi: So now I want to ingest into my, second brain.
+
+188
+00:19:40.180 --> 00:19:43.410
+Asela Illayapparachchi: So, it is only, like, clicking here, and Obsidian Clipper.
+
+189
+00:19:43.880 --> 00:19:45.850
+Asela Illayapparachchi: So the whole documenta… I mean…
+
+190
+00:19:46.390 --> 00:19:48.060
+Asela Illayapparachchi: This is a small one, isn't it?
+
+191
+00:19:51.940 --> 00:19:53.560
+Asela Illayapparachchi: There's nothing much here.
+
+192
+00:19:57.040 --> 00:19:59.879
+Asela Illayapparachchi: Okay, let me, let me go to a new one, right?
+
+193
+00:20:01.440 --> 00:20:04.140
+Asela Illayapparachchi: Okay, here, this one, I want to,
+
+194
+00:20:05.090 --> 00:20:08.149
+Asela Illayapparachchi: this Wikipedia page I want Jest, right?
+
+195
+00:20:08.550 --> 00:20:11.140
+Asela Illayapparachchi: So here, that, I take it in.
+
+196
+00:20:11.250 --> 00:20:13.119
+Asela Illayapparachchi: And then I can add to Obsidian.
+
+197
+00:20:13.680 --> 00:20:16.209
+Asela Illayapparachchi: So now it is here, and then I can ingest.
+
+198
+00:20:16.460 --> 00:20:23.300
+Asela Illayapparachchi: So then it will be part of my, My second breath.
+
+199
+00:20:29.020 --> 00:20:29.630
+Ameen A: Hmm.
+
+200
+00:20:35.290 --> 00:20:43.730
+Asela Illayapparachchi: So, are we good with this idea? Like, I think that what Annabelle earlier shared also, like, aligned with this, that, right? That is what we discussed earlier.
+
+201
+00:20:44.060 --> 00:20:47.750
+Asela Illayapparachchi: That, that is…
+
+202
+00:20:47.750 --> 00:20:49.100
+Annabel Tukiman: learning loop.
+
+203
+00:20:55.620 --> 00:20:57.000
+Asela Illayapparachchi: This one, right?
+
+204
+00:20:58.460 --> 00:21:03.040
+Annabel Tukiman: I think it's mainly for… Finding common mistakes, too.
+
+205
+00:21:03.350 --> 00:21:07.810
+Annabel Tukiman: Which, I guess, would be… Related to knowledge sharing?
+
+206
+00:21:07.810 --> 00:21:11.819
+Asela Illayapparachchi: Yeah, I mean, if we have this proper second brain, like, yeah, it will be…
+
+207
+00:21:13.800 --> 00:21:20.690
+Asela Illayapparachchi: What is it, said, yeah, the agent failures, corrections, and
+
+208
+00:21:22.660 --> 00:21:31.320
+Asela Illayapparachchi: So it was a kind of the same thing, like, if we have a second brain, it will first come to the… come to your second… first… your personal second brain, it go to the team's second brain, and then…
+
+209
+00:21:31.570 --> 00:21:32.990
+Asela Illayapparachchi: Organizational second brain.
+
+210
+00:21:33.980 --> 00:21:43.089
+Annabel Tukiman: But I think, in this case, the source of data, instead of, like, Zoom transcripts or, like, Gchat interactions, it would be the code, like.
+
+211
+00:21:43.280 --> 00:21:47.010
+Annabel Tukiman: What you type in the terminal to fix something, or stuff like that.
+
+212
+00:21:47.010 --> 00:21:47.750
+Asela Illayapparachchi: Yeah.
+
+213
+00:21:48.040 --> 00:21:53.489
+Asela Illayapparachchi: But usually, like, in a production case, it's always a Zoom meeting, like, in a production bug.
+
+214
+00:21:53.770 --> 00:22:00.029
+Asela Illayapparachchi: You start a conversation, and the call will last until the bug is resolved.
+
+215
+00:22:00.520 --> 00:22:01.360
+Annabel Tukiman: Okay.
+
+216
+00:22:01.830 --> 00:22:03.840
+Asela Illayapparachchi: So then, we have that,
+
+217
+00:22:05.630 --> 00:22:11.659
+Asela Illayapparachchi: The whole conversation, and the post-mortem will be done later by a couple of engineers.
+
+218
+00:22:12.210 --> 00:22:15.659
+Asela Illayapparachchi: So, but if there's a documentation, that can be ingested as well.
+
+219
+00:22:21.930 --> 00:22:26.710
+Ameen A: Okay, so if… first of all, do we agree on the second green idea? I mean, I'm fine with it.
+
+220
+00:22:27.070 --> 00:22:35.940
+Ameen A: I just want to get, Annabelle, you're fine, Arcella, if you're okay with that. So, how do we keep it, focused? So, we are looking at…
+
+221
+00:22:35.940 --> 00:22:50.369
+Ameen A: The second brain itself can be done individually, like, for each team member. I think it's not too hard, I guess. There are plenty of tutorials out there. It just ingests, whatever information. Now, the thing is, like.
+
+222
+00:22:50.370 --> 00:22:50.860
+Asela Illayapparachchi: -Oh.
+
+223
+00:22:50.860 --> 00:22:52.200
+Ameen A: I'm sorry?
+
+224
+00:22:52.670 --> 00:22:54.880
+Asela Illayapparachchi: No, yeah, the thing is, like, yeah, you continue here.
+
+225
+00:22:55.090 --> 00:23:05.700
+Ameen A: Yeah, so the thing is that if you're looking at a second brain, developing a second, like, there's three of us here, there's going to be three second brains, but now we need to look at what are the sources that are coming from. So,
+
+226
+00:23:05.980 --> 00:23:24.609
+Ameen A: from a POC standpoint, because the Hackathon itself is a POC, isn't it? So what works, well, are we looking at emails, company… company chats, and then as well as, Zoom? Are we looking at these three, or do you want to… Yeah.
+
+227
+00:23:24.610 --> 00:23:35.179
+Asela Illayapparachchi: Initially, like, we can say that, the Zoom, and then any website, like, I mean, we can, like, be opinionated about to use Obsidian as well.
+
+228
+00:23:35.540 --> 00:23:38.029
+Asela Illayapparachchi: So that, they can kind of,
+
+229
+00:23:38.710 --> 00:23:43.519
+Asela Illayapparachchi: Like, I mean, better, I think we, latched into Zoom.
+
+230
+00:23:43.660 --> 00:23:48.740
+Asela Illayapparachchi: If they want, they can use Obsidian, right? Or whatever the Zoom meetings they consume.
+
+231
+00:23:48.980 --> 00:23:54.619
+Asela Illayapparachchi: or emails, like, I think another thing that, then we can kind of, say that,
+
+232
+00:23:54.950 --> 00:23:58.140
+Asela Illayapparachchi: Consume into second brain kind of a functionality.
+
+233
+00:23:58.390 --> 00:24:00.819
+Asela Illayapparachchi: So then it will be ingested into the second brain.
+
+234
+00:24:02.460 --> 00:24:07.969
+Asela Illayapparachchi: All right. And then, I think what we need is, like, the initial step is that the team second break.
+
+235
+00:24:10.980 --> 00:24:18.019
+Ameen A: The team's second brain, okay. The… so that's the first aspect, our own second brain, and then the team's second brain.
+
+236
+00:24:18.070 --> 00:24:33.970
+Ameen A: And the team's second brain is where, like, you know, if I say things on emails, like, I probably want, you know, this to go to the team's brain. So forget… if it does something like creating, like, a so-called… it's just, like, a PR, isn't it? They're just trying to figuratively explain.
+
+237
+00:24:34.280 --> 00:24:34.940
+Asela Illayapparachchi: Yeah.
+
+238
+00:24:34.940 --> 00:24:43.340
+Ameen A: Saying that maybe you review it at the… maybe every day to see that, hey, do you want… do you agree to upload this set of information?
+
+239
+00:24:43.480 --> 00:24:46.639
+Ameen A: I mean, that's still a bit of a manual still, but it's still…
+
+240
+00:24:47.000 --> 00:24:47.400
+Asela Illayapparachchi: Yep.
+
+241
+00:24:47.400 --> 00:24:47.910
+Ameen A: consult.
+
+242
+00:24:47.910 --> 00:24:49.070
+Asela Illayapparachchi: We can overcome that, yeah.
+
+243
+00:24:49.180 --> 00:24:51.419
+Asela Illayapparachchi: But the workflow is like that, yeah?
+
+244
+00:24:52.400 --> 00:24:57.189
+Ameen A: The workflow is that. So the workflow is more of, I should be able to redact information.
+
+245
+00:24:57.520 --> 00:25:10.269
+Ameen A: of what's out there, to say, remove this, remove that, because, again, it's a privacy issue, isn't it? So, okay, sounds good. And then you have your team, centralized brain.
+
+246
+00:25:10.380 --> 00:25:14.659
+Ameen A: Which… which can be used to kind of query, anyone could query.
+
+247
+00:25:14.910 --> 00:25:30.199
+Ameen A: But obviously with access and blah blah blah, rollback, RBAC access, whatever it is. So anyone can query, and understand without having to reach out to the person. Example, think that, hey, where's the documentation, and what's the status about,
+
+248
+00:25:30.970 --> 00:25:42.289
+Ameen A: some supposed project where we at, and, any plans for Q4, what's the plan for Q4 in context of certain projects? So, I…
+
+249
+00:25:42.560 --> 00:25:44.660
+Ameen A: Sounds good. I am…
+
+250
+00:25:44.660 --> 00:25:53.829
+Asela Illayapparachchi: And as well as, like, while you're talking, like, I realized is, like, if we can, since we have the… I mean, since we were, like, aligning into that AI works.
+
+251
+00:25:53.940 --> 00:25:59.339
+Asela Illayapparachchi: Right? So AIworks has, like, a, let's say, code generation, and then there's a…
+
+252
+00:25:59.500 --> 00:26:07.419
+Asela Illayapparachchi: documentation about the code, right? So what we can do is, like, that can, I mean, we can have one job.
+
+253
+00:26:07.660 --> 00:26:09.969
+Asela Illayapparachchi: Which will run and create a, like, a…
+
+254
+00:26:10.250 --> 00:26:13.399
+Asela Illayapparachchi: objective wiki out of as it is in the code.
+
+255
+00:26:13.680 --> 00:26:17.890
+Asela Illayapparachchi: So then it will do a diff between the actual and the team.
+
+256
+00:26:18.060 --> 00:26:20.220
+Asela Illayapparachchi: And point out the mismatches.
+
+257
+00:26:21.400 --> 00:26:24.190
+Asela Illayapparachchi: I mean, that was an icon. Maybe not in the initial step.
+
+258
+00:26:24.580 --> 00:26:31.910
+Asela Illayapparachchi: I believe, like, if we can relate this product into AI work, I think there was a bigger chance of this getting some kind of attraction.
+
+259
+00:26:32.350 --> 00:26:37.650
+Asela Illayapparachchi: That means, like, let's say that in this discussion, we talk about, like, implementing a new feature.
+
+260
+00:26:37.810 --> 00:26:43.029
+Asela Illayapparachchi: Like, for a… let's say, for a mobile applique… let's say that a…
+
+261
+00:26:43.440 --> 00:26:50.010
+Asela Illayapparachchi: We are building a chatbot, and we were thinking about building a certain feature, like, show some emojis or something.
+
+262
+00:26:50.330 --> 00:26:57.330
+Asela Illayapparachchi: But let's say that in the actual codebase, that function was, like, disabled because of some security risk.
+
+263
+00:26:58.040 --> 00:27:05.889
+Asela Illayapparachchi: But we were not aware, right? So we have this discussion, it will… I mean, this discussion will be consumed into the… our individual second brain.
+
+264
+00:27:06.120 --> 00:27:15.060
+Asela Illayapparachchi: And then, when the individual second brain do a validation of this idea, Against the objective, code.
+
+265
+00:27:15.540 --> 00:27:24.660
+Asela Illayapparachchi: I mean, this may be a connector or something like that. And then give a report that, what we discussed has these inaccuracies or these inconsistencies with the reality.
+
+266
+00:27:25.670 --> 00:27:41.079
+Asela Illayapparachchi: So then we are… we individually get aware that, there is something is… some issue is there, as well as, like, all this discussion, like, a team kind of have a conversation may not be actually what is in the code. So then the team also, like, even consume into that… the team brain.
+
+267
+00:27:42.480 --> 00:27:50.069
+Asela Illayapparachchi: But the team brain also get an alert that, whatever you have in this wiki is not aligned with the actual reality of the code.
+
+268
+00:27:50.440 --> 00:27:57.649
+Asela Illayapparachchi: Correct. So such a thing… such a thing can be the next step that we can point out how it is related to AI work.
+
+269
+00:27:58.240 --> 00:27:59.230
+Ameen A: -
+
+270
+00:28:00.760 --> 00:28:05.980
+Ameen A: How is that related to your books? Which is…
+
+271
+00:28:06.090 --> 00:28:09.150
+Ameen A: most objective, again, for AI books? I know they have a few.
+
+272
+00:28:09.700 --> 00:28:18.200
+Asela Illayapparachchi: AI work has only two, like, code to, spec to… sorry, code to spec. That means going through, it is modernization.
+
+273
+00:28:18.350 --> 00:28:21.809
+Asela Illayapparachchi: Going through that old codebase and create a specification for it.
+
+274
+00:28:23.000 --> 00:28:27.549
+Asela Illayapparachchi: And the second thing is spec-to-code, like, take a spec and write the whole code.
+
+275
+00:28:28.450 --> 00:28:29.979
+Ameen A: Right, okay, fine.
+
+276
+00:28:30.430 --> 00:28:38.929
+Ameen A: Right, I think what… yeah, I think I see where you're getting at. Yeah, it could probably cover, at least fulfill one of the
+
+277
+00:28:39.220 --> 00:28:51.500
+Ameen A: goals, which is, like, Spectacore, based on information, like Zoom meetings is, and grooming meetings and whatnot, and emails having, saying that this is what we have that could be ingested into from Spectacore.
+
+278
+00:28:51.500 --> 00:29:03.829
+Ameen A: Yeah, code to spec can be done, but that's more like… like a Phase 2 kind of thing. It's much more… it's on the team's PRs, and based on these contacts, you try to do the other way, which creates, like, a complete loop.
+
+279
+00:29:04.010 --> 00:29:04.910
+Ameen A: Yeah.
+
+280
+00:29:04.910 --> 00:29:08.060
+Asela Illayapparachchi: and align human to the AI in a way, like…
+
+281
+00:29:09.190 --> 00:29:12.849
+Asela Illayapparachchi: Because of that spectacode and all are driven by AI, right?
+
+282
+00:29:12.850 --> 00:29:13.430
+Ameen A: Yeah.
+
+283
+00:29:13.430 --> 00:29:21.359
+Asela Illayapparachchi: But human understanding is in somewhere else. Like, we are kind of try to… Patch the gap.
+
+284
+00:29:22.100 --> 00:29:35.019
+Ameen A: Yeah, that makes sense, actually, that makes sense. No, that's… that's a good way to tie back to AI books, really. But yeah, that… I would say that it can be done up till the spec version for the hackathons, but the other one, I think, is much more of,
+
+285
+00:29:35.200 --> 00:29:47.500
+Ameen A: you know, just explaining the extendability, the extensibility of what it is, like, saying that, hey, we have done POC, but it can be extended to this, just to… so for them to understand the magnitude.
+
+286
+00:29:48.260 --> 00:29:52.949
+Asela Illayapparachchi: When I… I mean, another thing, another aspect is, like, the ThoughtWorks is very… I mean.
+
+287
+00:29:53.200 --> 00:29:58.920
+Asela Illayapparachchi: The one I mentioned that, I'm not sure, like, whether you have joined,
+
+288
+00:29:59.250 --> 00:30:05.769
+Asela Illayapparachchi: One of the, in the induction, one of the… I mean, ThoughtWorks is quite open, right?
+
+289
+00:30:05.950 --> 00:30:13.990
+Asela Illayapparachchi: They… the Grok is from, like, Elon Musk, right, has a… page on ThoughtWorks.
+
+290
+00:30:14.240 --> 00:30:14.950
+Ameen A: Alright.
+
+291
+00:30:17.290 --> 00:30:19.420
+Asela Illayapparachchi: And, just have a look.
+
+292
+00:30:19.560 --> 00:30:24.190
+Asela Illayapparachchi: Of it, like, grokopedia.
+
+293
+00:30:30.650 --> 00:30:39.469
+Asela Illayapparachchi: it was criticizing ThoughtWorks, like, as a… as an activist organization, but… but it will kind of give you a notion of why… what is ThoughtWorks is.
+
+294
+00:30:39.930 --> 00:30:40.880
+Ameen A: Alright.
+
+295
+00:30:40.880 --> 00:30:42.750
+Asela Illayapparachchi: In a conservative mindset.
+
+296
+00:30:43.120 --> 00:30:46.510
+Asela Illayapparachchi: May not be, like, why it is not loading, is it deleted?
+
+297
+00:30:52.020 --> 00:30:55.449
+Asela Illayapparachchi: Another angle is, like, so this, since,
+
+298
+00:31:14.670 --> 00:31:17.280
+Asela Illayapparachchi: There was a set of Wikipedia pages,
+
+299
+00:31:40.500 --> 00:31:45.250
+Asela Illayapparachchi: Okay, like, if you see that about, like, I mean, since we are capturing the wiki.
+
+300
+00:31:45.560 --> 00:31:49.500
+Asela Illayapparachchi: They have a lot of ideas around what is… personal needs.
+
+301
+00:31:49.630 --> 00:31:54.659
+Asela Illayapparachchi: Like, what is self-awareness? What is self-assessment? What is self-consciousness? What is self-control?
+
+302
+00:31:54.840 --> 00:32:00.990
+Asela Illayapparachchi: Like, I mean, before, before ThoughtWorks, cultural interview.
+
+303
+00:32:01.330 --> 00:32:05.960
+Asela Illayapparachchi: I mean, for understanding certain thought work concepts, I went through many of them.
+
+304
+00:32:06.740 --> 00:32:11.360
+Asela Illayapparachchi: It will be helpful understanding what, I mean, what we should capture in the shadow.
+
+305
+00:32:12.790 --> 00:32:19.070
+Asela Illayapparachchi: Like, what is the, like, what… I mean, what we should capture about a person to kind of have a…
+
+306
+00:32:19.590 --> 00:32:27.169
+Asela Illayapparachchi: a second brain of him, like, because we can instruct Claude to capture certain things, Nuances in conversations, right?
+
+307
+00:32:27.350 --> 00:32:30.290
+Asela Illayapparachchi: So that instructions can be kind of,
+
+308
+00:32:30.610 --> 00:32:35.819
+Asela Illayapparachchi: I mean, you can get an idea about it, like, I mean, we can ingest this into the second brain as well, I'll share this.
+
+309
+00:32:35.950 --> 00:32:39.829
+Asela Illayapparachchi: But… Like, go through them, like, it will give you an idea, like,
+
+310
+00:32:40.140 --> 00:32:43.610
+Asela Illayapparachchi: What is meant to be capturing someone's shadow means?
+
+311
+00:32:48.660 --> 00:32:55.470
+Asela Illayapparachchi: I mean, all this work, I mean, what we need is, as Dr. Vivian Bhagishman said, like, we need to understand not to, like.
+
+312
+00:32:55.610 --> 00:32:59.569
+Asela Illayapparachchi: fully do everything, because we can have Claude to do many things.
+
+313
+00:33:01.330 --> 00:33:02.790
+Ameen A: We need to understand.
+
+314
+00:33:02.790 --> 00:33:04.099
+Asela Illayapparachchi: No, we need to understand.
+
+315
+00:33:04.220 --> 00:33:07.669
+Asela Illayapparachchi: I mean, we do need to understand what is internally happening.
+
+316
+00:33:07.830 --> 00:33:11.580
+Asela Illayapparachchi: Not the nitty-gritty of how it is work, I mean, getting done.
+
+317
+00:33:11.990 --> 00:33:16.360
+Asela Illayapparachchi: As long as you're understanding, you know how to make it work, and you can be accountable.
+
+318
+00:33:16.660 --> 00:33:18.119
+Asela Illayapparachchi: What it is coming out.
+
+319
+00:33:19.220 --> 00:33:20.470
+Ameen A: Oh, right, okay.
+
+320
+00:33:20.600 --> 00:33:21.350
+Ameen A: Fair enough.
+
+321
+00:33:21.540 --> 00:33:24.480
+Ameen A: I think this is a great conversation.
+
+322
+00:33:24.720 --> 00:33:29.180
+Ameen A: So second brain, it is, like, multiple second brains converging into one.
+
+323
+00:33:29.360 --> 00:33:36.770
+Ameen A: And then, aligning it with our goal of, you know, AI works off, spec 2 code.
+
+324
+00:33:36.810 --> 00:33:45.319
+Ameen A: And future NARM films will be, code to spec as well. So, that's all it is. I think we just have to…
+
+325
+00:33:45.320 --> 00:34:00.350
+Ameen A: probably figure out, what are the exact tools which are going to get connected. Like, Zoom you mentioned, is there anything else you're extending out to, or POC, just keep it simple with Zoom, or just in Google Meet, something of that sort, just to, like, a POC, just to get things out, and then refining it can be done
+
+326
+00:34:00.690 --> 00:34:03.969
+Ameen A: With other connectors, isn't it? It's just, like, another connector.
+
+327
+00:34:04.290 --> 00:34:09.770
+Ameen A: Then if that is what it is, then I think I'm happy with that.
+
+328
+00:34:09.949 --> 00:34:12.500
+Ameen A: Then we can stop looking
+
+329
+00:34:12.969 --> 00:34:30.659
+Ameen A: just focusing on that, maybe in just some free time to see… look at how things, work, how the second brain works, and just focus on that team. Just multiple brains, converging multiple brains, like, developing each brain, converging into one. That's all.
+
+330
+00:34:30.880 --> 00:34:31.870
+Asela Illayapparachchi: Yeah, yeah.
+
+331
+00:34:32.469 --> 00:34:34.370
+Ameen A: And I believe… yeah.
+
+332
+00:34:34.530 --> 00:34:35.380
+Ameen A: If anything.
+
+333
+00:34:37.179 --> 00:34:40.619
+Annabel Tukiman: I think the idea sounds good, I'm just…
+
+334
+00:34:41.800 --> 00:34:45.900
+Annabel Tukiman: you're still thinking about the data privacy issues. Yeah, I mean…
+
+335
+00:34:45.909 --> 00:34:54.419
+Asela Illayapparachchi: Yeah, that's what I'm… I found certain things, like, initially when I was doing it. Yeah, better keep an eye on, like, how the privacy comes to be.
+
+336
+00:34:54.639 --> 00:34:57.349
+Asela Illayapparachchi: Because I think that will be a bigger challenge.
+
+337
+00:34:58.239 --> 00:35:07.999
+Asela Illayapparachchi: I think I had some ideas, like, captured. I'll share that. What are the privacy concerns, and what are the, I mean, high-level things that we can do about it?
+
+338
+00:35:08.699 --> 00:35:11.279
+Asela Illayapparachchi: But I think what? Yeah.
+
+339
+00:35:11.910 --> 00:35:17.879
+Ameen A: And I think one thing that could be done is perhaps, right, like, you know, if we are able to…
+
+340
+00:35:18.660 --> 00:35:36.019
+Ameen A: example, if you keep our focus to Zoom, and Google Meets is in it, you have the participants inside, so each has their own way of, it's like you have three different voices in this room, for example. Now, what could be done is, like, you know, your transcripts will say who said what.
+
+341
+00:35:36.230 --> 00:35:43.799
+Ameen A: And the thing is, what could possibly be done is, at the end of the day, this is… if it's my own second brain, because the context
+
+342
+00:35:43.900 --> 00:35:57.720
+Ameen A: was shared to me, so I'm authorized to… to… to listen to the information, but it's much more of a consensual when it comes to a team level. So perhaps what could be done is, like, you know, like, some sort of call of, like, raising PR,
+
+343
+00:35:57.730 --> 00:36:04.659
+Ameen A: it tags those people to review what they're saying. So, example, if you have 5 people involved in the conversation, it needs to get 5 approvals.
+
+344
+00:36:04.880 --> 00:36:17.580
+Ameen A: And if, kind of think to… for it to… I mean, 5 approvals for your part. So if someone doesn't give the approval, then that means that piece of information will be… will not be going to the team's brain.
+
+345
+00:36:20.400 --> 00:36:23.179
+Asela Illayapparachchi: And as much, like, these are capturing from,
+
+346
+00:36:23.560 --> 00:36:26.789
+Asela Illayapparachchi: Zoom is already there, like, this ThoughtWorks has these,
+
+347
+00:36:27.200 --> 00:36:36.230
+Asela Illayapparachchi: like, when you are doing interviews, you get a companion, like, if you, if you remember your ThoughtWorks interview, it had another entity, right, listening to it.
+
+348
+00:36:36.390 --> 00:36:42.759
+Asela Illayapparachchi: So what it does is it will listen to the conversation, and get a transcript, and fill this scorecard for you.
+
+349
+00:36:43.860 --> 00:36:45.770
+Asela Illayapparachchi: I mean, you don't have to fill them.
+
+350
+00:36:47.570 --> 00:36:52.810
+Asela Illayapparachchi: So the interview process is a bit easy in ThoughtWorks, like, I mean, not easy, like.
+
+351
+00:36:53.100 --> 00:36:55.950
+Asela Illayapparachchi: That you don't have to make meeting notes on the interview.
+
+352
+00:36:56.210 --> 00:36:56.750
+Ameen A: Right.
+
+353
+00:36:56.750 --> 00:37:08.649
+Asela Illayapparachchi: So the tech keys there, like, it was from Zoom to, like, taking out a transcript. I think we can have an agent in Zoom that who will capture it, and then kind of put it into… I mean, get the transcript out.
+
+354
+00:37:09.040 --> 00:37:11.970
+Asela Illayapparachchi: I think that is what this good greenhouse has done.
+
+355
+00:37:12.120 --> 00:37:15.000
+Asela Illayapparachchi: Just check, like, I think that will be helpful.
+
+356
+00:37:15.520 --> 00:37:17.470
+Asela Illayapparachchi: What is the tech in the greenhouse?
+
+357
+00:37:32.000 --> 00:37:37.170
+Asela Illayapparachchi: And another thing is, like, we may need to know, do a little bit harness engineering, like, when we do these,
+
+358
+00:37:37.710 --> 00:37:43.679
+Asela Illayapparachchi: create… let's say that let's… we are going to create the PR, right, out of all three, second grades.
+
+359
+00:37:44.130 --> 00:37:52.350
+Asela Illayapparachchi: So how we kind of capture information, how we validate, and how we create the PR. So there, we need… we may use harness engineering, like,
+
+360
+00:37:52.650 --> 00:37:57.739
+Asela Illayapparachchi: What is the… what is the sequence of actions, the workflow of creating the PR?
+
+361
+00:37:59.150 --> 00:38:05.760
+Asela Illayapparachchi: So, I mean, those ideas, like, you can explore a bit more. I think we have another 11 days for it, right?
+
+362
+00:38:06.940 --> 00:38:24.869
+Ameen A: Yeah, I get it. It's much more of a… because the second bit can be done on an individual basis, but it's just much more how do we effectively create, like, a workflow that's… that has guardrails and covers the privacy aspect.
+
+363
+00:38:26.160 --> 00:38:28.680
+Ameen A: Okay, sounds good, and then, yeah, okay.
+
+364
+00:38:31.810 --> 00:38:33.850
+Asela Illayapparachchi: Okay, so we can explore a bit more.
+
+365
+00:38:34.140 --> 00:38:40.250
+Asela Illayapparachchi: I mean, if you want, like, I can, like, I can work with you to set up the second drain, like, with Obsidian.
+
+366
+00:38:40.740 --> 00:38:41.140
+Ameen A: Okay.
+
+367
+00:38:41.140 --> 00:38:45.949
+Asela Illayapparachchi: I think, like, if I… if I… I mean, if you do with me, like, I mean, you can save, like, one or two hours' time, because…
+
+368
+00:38:46.050 --> 00:38:48.489
+Asela Illayapparachchi: Now I have done, like, a couple of second brain setups.
+
+369
+00:38:48.890 --> 00:38:51.680
+Asela Illayapparachchi: With a couple of colleagues.
+
+370
+00:38:51.980 --> 00:38:55.969
+Asela Illayapparachchi: Like, if you have time, like, tomorrow, we can set it up.
+
+371
+00:38:56.290 --> 00:38:56.929
+Ameen A: Okay, fine.
+
+372
+00:38:56.930 --> 00:39:09.110
+Asela Illayapparachchi: So then it will save some time, and then I… we can explore together, like, what we can do, and then I'll try to, like, try… try with Claude, like, to create an architecture for this. Let's create some architecture diagrams and some entity diagrams.
+
+373
+00:39:09.280 --> 00:39:16.410
+Asela Illayapparachchi: And nowadays, like, I follow some… I mean, in my past project, like, creating ontology using Claude first.
+
+374
+00:39:16.760 --> 00:39:23.610
+Asela Illayapparachchi: So that, like, it ease… ease our thing. Like, I try… I will try those things, and let's meet on Thursday,
+
+375
+00:39:24.220 --> 00:39:27.929
+Asela Illayapparachchi: to discuss the next steps.
+
+376
+00:39:28.770 --> 00:39:32.379
+Asela Illayapparachchi: So maybe tomorrow? I think we can meet tomorrow, right? I'm also quite free.
+
+377
+00:39:32.780 --> 00:39:34.280
+Asela Illayapparachchi: Are you guys free?
+
+378
+00:39:37.340 --> 00:39:43.090
+Ameen A: tomorrow's Wednesday, right? I… I shouldn't have anything, yeah, I should be free.
+
+379
+00:39:43.400 --> 00:39:44.090
+Ameen A: Okay.
+
+380
+00:39:45.310 --> 00:39:48.469
+Asela Illayapparachchi: We can have early… earlier time, like, after lunch.
+
+381
+00:39:48.790 --> 00:39:49.500
+Ameen A: Alright.
+
+382
+00:39:51.450 --> 00:39:52.839
+Asela Illayapparachchi: Okay, so around 2PM?
+
+383
+00:39:53.920 --> 00:39:54.600
+Ameen A: Yeah.
+
+384
+00:39:54.720 --> 00:39:55.520
+Annabel Tukiman: That's okay.
+
+385
+00:39:55.520 --> 00:39:56.959
+Asela Illayapparachchi: I'll set up… I'll set up a meeting.
+
+386
+00:39:57.770 --> 00:39:58.440
+Ameen A: Clipper.
+
+387
+00:39:58.700 --> 00:39:59.420
+Annabel Tukiman: Thank you.
+
+388
+00:39:59.580 --> 00:40:00.160
+Asela Illayapparachchi: Thank you.
+
+389
+00:40:00.630 --> 00:40:02.330
+Ameen A: Okay, thank you. Bye-bye.
+
+390
+00:40:02.690 --> 00:40:03.270
+Annabel Tukiman: Goodbye.
+

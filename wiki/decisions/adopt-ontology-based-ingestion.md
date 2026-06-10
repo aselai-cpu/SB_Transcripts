@@ -26,4 +26,10 @@ supplies concepts to capture. Details on [[ingestion-archetypes-ontologies]].
 **Status.** Prompt drafted; needs fixes/clarity. Goal: demo basic vs ontological
 ingestion side by side.
 
-## Related → [[ingestion-archetypes-ontologies]], [[tacit-knowledge]], [[brain-sense]]
+> ⚠️ Updated 2026-06-09: softened from "the variant we build" to **one of two
+> user-selectable flavors** — the wizard offers summarization vs ontology at
+> team-creation time, with template repos for both
+> ([[brain-templates-two-flavors]], per
+> [[2026-06-09-brain-sense-morning-sync]]).
+
+## Related → [[ingestion-archetypes-ontologies]], [[brain-templates-two-flavors]], [[tacit-knowledge]], [[brain-sense]]

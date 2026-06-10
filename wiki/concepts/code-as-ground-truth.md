@@ -33,4 +33,14 @@ This is the third of the [[brain-sense]] **three components**: ingestion →
 merger → **code analyzer**. "Code analyzer is whatever the AI is doing" — the
 spot where AI-written code is checked against what the team believes it does.
 
-## Related → [[tacit-knowledge]], [[team-brain-value-propositions]], [[brain-sense]]
+## Realized as the Code Brain (2026-06-08/09)
+The code analyzer is now the **Code Brain**: the code repo is cloned into the
+brain's `raw/` folder and ingested — with an explicit instruction to be
+**factual, not creative** — into human-friendly, **Diátaxis**-structured wiki
+documentation ("like a code RAG, but more human-friendly"). Rationale (Asela):
+the team brain "can divert from the reality"; the code brain is "the actual
+reality." In the pitch this is the objective pole of [[knowledge-drift]].
+The idea traces back to 2026-05-19's "subjective vs objective wiki" and the
+fact-check-against-code job ([[2026-05-19-brain-sense-ideation]]).
+
+## Related → [[tacit-knowledge]], [[knowledge-drift]], [[team-brain-value-propositions]], [[brain-sense]]

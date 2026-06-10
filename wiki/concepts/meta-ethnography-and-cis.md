@@ -9,7 +9,10 @@ source: "[[2026-06-02-brain-sense-design-discussion]]"
 
 The theoretical grounding [[asela-illayapparachchi]] connected to
 [[team-brain-merging]] (learned via guided study with Gemini; origin in
-qualitative research synthesis, e.g. communal medicine).
+qualitative research synthesis, e.g. communal medicine). First presented on
+[[2026-05-20-brain-sense-naming-and-submission|2026-05-20]] — "team dynamics is
+social science, not natural science" — with the translation example of mapping
+a Sri Lankan news article into the Singapore context to surface differences.
 
 ## Meta-ethnography — steps (as applied to merging)
 1. **Get started.**

@@ -1,0 +1,2930 @@
+WEBVTT
+
+1
+00:00:37.940 --> 00:00:38.730
+Asela Illayapparachchi: Blue.
+
+2
+00:00:41.930 --> 00:00:42.710
+Annabel Tukiman: Hello.
+
+3
+00:00:52.270 --> 00:00:55.009
+Annabel Tukiman: Oh, you're in Sri Lanka right now?
+
+4
+00:00:55.640 --> 00:00:56.489
+Asela Illayapparachchi: Oh, yeah.
+
+5
+00:01:31.610 --> 00:01:32.819
+Asela Illayapparachchi: Give me a moment.
+
+6
+00:02:18.700 --> 00:02:19.680
+Annabel Tukiman: Mom.
+
+7
+00:02:22.390 --> 00:02:23.159
+Ameen A: Well, I mean…
+
+8
+00:02:27.850 --> 00:02:28.500
+Asela Illayapparachchi: Hello.
+
+9
+00:02:29.350 --> 00:02:30.390
+Ameen A: Yes, hello.
+
+10
+00:02:30.570 --> 00:02:31.130
+Asela Illayapparachchi: Bye.
+
+11
+00:02:32.260 --> 00:02:34.020
+Asela Illayapparachchi: Wow, did I have helped me?
+
+12
+00:02:45.770 --> 00:02:55.540
+Asela Illayapparachchi: I listened to that, the session on Friday, I could not participate, Yeah, I miscalculated.
+
+13
+00:02:57.500 --> 00:02:58.140
+Asela Illayapparachchi: Oh, God.
+
+14
+00:02:59.510 --> 00:03:00.760
+Ameen A: Are you overseas now?
+
+15
+00:03:01.090 --> 00:03:01.730
+Asela Illayapparachchi: Oh, yeah.
+
+16
+00:03:02.340 --> 00:03:03.200
+Ameen A: Okay.
+
+17
+00:03:06.620 --> 00:03:14.130
+Asela Illayapparachchi: So, so, in the weekend, I was trying to, like, play with it a bit more.
+
+18
+00:03:15.810 --> 00:03:22.670
+Asela Illayapparachchi: So Annabelle, you are looking into that, GitHub access, right?
+
+19
+00:03:22.910 --> 00:03:23.470
+Annabel Tukiman: Yep.
+
+20
+00:03:24.910 --> 00:03:31.420
+Annabel Tukiman: Well, I think it's similar to what you have in your, like, system context diagram, like.
+
+21
+00:03:32.140 --> 00:03:36.630
+Annabel Tukiman: Git plus rest per project PAT, the personal access token.
+
+22
+00:03:40.950 --> 00:03:48.469
+Annabel Tukiman: So, in the docs, I linked to steps on how to create a personal access token, but if you want, I can also show
+
+23
+00:03:48.720 --> 00:03:51.060
+Annabel Tukiman: Right now, how to create one, or…
+
+24
+00:03:52.220 --> 00:03:53.819
+Annabel Tukiman: I'm not sure if that's true.
+
+25
+00:03:54.100 --> 00:04:00.199
+Asela Illayapparachchi: Yeah, what I did was I was asked Sir Claude to, like, go through that.
+
+26
+00:04:00.450 --> 00:04:02.930
+Asela Illayapparachchi: So then what, it's… I mean,
+
+27
+00:04:03.080 --> 00:04:07.790
+Asela Illayapparachchi: as a solution, what we locally hosted Git.
+
+28
+00:04:08.300 --> 00:04:12.270
+Asela Illayapparachchi: Then there was a thing called GitT.
+
+29
+00:04:13.000 --> 00:04:16.540
+Asela Illayapparachchi: Which can be run in a Docker container.
+
+30
+00:04:17.860 --> 00:04:21.019
+Asela Illayapparachchi: So that, we… Git tea.
+
+31
+00:04:27.640 --> 00:04:29.560
+Annabel Tukiman: So how do you spell that? I don't get it.
+
+32
+00:04:29.560 --> 00:04:31.519
+Asela Illayapparachchi: Tea, like, like, coffee tea, like.
+
+33
+00:04:32.040 --> 00:04:32.950
+Asela Illayapparachchi: Yeah.
+
+34
+00:04:49.090 --> 00:04:54.380
+Asela Illayapparachchi: I think yesterday, someone com… that day, someone complained that the time he's not… Enough.
+
+35
+00:04:55.340 --> 00:04:56.300
+Annabel Tukiman: Oh, yeah.
+
+36
+00:04:56.440 --> 00:05:01.370
+Asela Illayapparachchi: We were working as a… Yeah, I also feel like,
+
+37
+00:05:01.720 --> 00:05:05.380
+Asela Illayapparachchi: without a weekend, I mean, since we start somewhat a little early.
+
+38
+00:05:05.600 --> 00:05:10.059
+Asela Illayapparachchi: I think we… I mean, I also feel it's less time.
+
+39
+00:05:14.250 --> 00:05:16.999
+Ameen A: And that turned Friday, I was reached out by,
+
+40
+00:05:17.800 --> 00:05:21.760
+Ameen A: They don't want to assign me to another project, they asked me to prepare for coding tests.
+
+41
+00:05:22.230 --> 00:05:23.059
+Ameen A: In the week of…
+
+42
+00:05:24.300 --> 00:05:24.700
+Asela Illayapparachchi: Is it?
+
+43
+00:05:24.700 --> 00:05:26.699
+Annabel Tukiman: What happened to the IMDA one?
+
+44
+00:05:26.930 --> 00:05:33.370
+Ameen A: They said they will release me from that, because it's taking a long time. They put me under government, another…
+
+45
+00:05:33.470 --> 00:05:37.200
+Ameen A: Not virtue, but… but it's gonna take…
+
+46
+00:05:37.530 --> 00:05:46.739
+Ameen A: I don't know what the staffing team is doing, but I told them, don't put me in something which requires more clearance, put me in private. She said yes, and then she assigned me ESG.
+
+47
+00:05:47.470 --> 00:05:48.090
+Asela Illayapparachchi: Nope.
+
+48
+00:05:51.070 --> 00:05:52.320
+Ameen A: Yeah, it's on.
+
+49
+00:05:54.780 --> 00:05:59.669
+Ameen A: But, yeah, did you, did you guys take a look at the transcripts which were generated?
+
+50
+00:05:59.670 --> 00:06:00.220
+Asela Illayapparachchi: Yep.
+
+51
+00:06:00.470 --> 00:06:07.770
+Asela Illayapparachchi: Yeah, I go through them, like, they were created as JSON, and since I could not open in, Obsidian.
+
+52
+00:06:07.920 --> 00:06:14.129
+Asela Illayapparachchi: But, but it has a kind of a history of activities, like, I see some scenarios were played.
+
+53
+00:06:14.440 --> 00:06:14.850
+Ameen A: Yeah.
+
+54
+00:06:14.850 --> 00:06:18.300
+Asela Illayapparachchi: how, how it has been, progressed.
+
+55
+00:06:19.940 --> 00:06:39.520
+Ameen A: Yeah. So, because it has a mix, the transcripts is like you have a team, they're trying to work on a project, and like what you mentioned, SLA wanted from day one to day 30, and each also injects a bit of noise as well, saying that, hey, this is… are you gonna have some coffee later, or do you watch the Arsenal football game?
+
+56
+00:06:40.070 --> 00:06:49.289
+Ameen A: So just to give it a bit more realistic in saying that not all data which you get is going to be clean, then it's up to us to filter it down.
+
+57
+00:06:49.480 --> 00:06:51.520
+Ameen A: Actually. Yeah.
+
+58
+00:06:54.330 --> 00:06:58.670
+Asela Illayapparachchi: I think now, like, for me, like, what I did was, I tried to,
+
+59
+00:06:59.010 --> 00:07:03.559
+Asela Illayapparachchi: Play out like that, the implementation, how it would… should be looked like,
+
+60
+00:07:04.110 --> 00:07:11.599
+Asela Illayapparachchi: once, I mean, how we should, like, handle that, the second branch, once committed.
+
+61
+00:07:11.970 --> 00:07:21.670
+Asela Illayapparachchi: Right? How handle the individual second brains, and then how to construct the team brain. So our first idea is using the stand-up, right? Asking three questions.
+
+62
+00:07:21.960 --> 00:07:25.240
+Asela Illayapparachchi: And based on the three questions, we populate the team brain.
+
+63
+00:07:25.630 --> 00:07:36.140
+Asela Illayapparachchi: I think it may be the most simplest way to kind of populate the team brain. I think we can think of, like, more questions, different questions. I think that will be, like, some
+
+64
+00:07:36.810 --> 00:07:41.440
+Asela Illayapparachchi: Experimentation required, what will be the correct questions to ask?
+
+65
+00:07:41.820 --> 00:07:49.389
+Asela Illayapparachchi: So that, So that the team… that the team brain can be constructed properly.
+
+66
+00:07:51.380 --> 00:08:00.370
+Asela Illayapparachchi: It should be, like, some psychological questions should be there, like, in future, but currently, like, I think we can work on all the technical aspects with these three questions.
+
+67
+00:08:02.800 --> 00:08:08.119
+Asela Illayapparachchi: the merging and everything. So, I mean, I mostly let Claude to implement stuff.
+
+68
+00:08:08.750 --> 00:08:10.509
+Asela Illayapparachchi: Let me shout like that.
+
+69
+00:08:13.340 --> 00:08:14.640
+Asela Illayapparachchi: So then.
+
+70
+00:08:17.830 --> 00:08:20.300
+Ameen A: What time is it for your seller?
+
+71
+00:08:20.990 --> 00:08:22.350
+Asela Illayapparachchi: Now 8 AM.
+
+72
+00:08:22.350 --> 00:08:24.960
+Ameen A: 18, okay, good, right, right.
+
+73
+00:08:25.280 --> 00:08:27.310
+Ameen A: Okay, yeah, sorry, Ashley, you were saying.
+
+74
+00:08:27.310 --> 00:08:27.830
+Asela Illayapparachchi: Yeah.
+
+75
+00:08:28.030 --> 00:08:33.270
+Asela Illayapparachchi: Yeah, let me share, like, what the clots so far, I mean, we've done together.
+
+76
+00:08:40.179 --> 00:08:43.939
+Asela Illayapparachchi: So currently, like, how it is deployed is,
+
+77
+00:08:44.650 --> 00:08:50.030
+Asela Illayapparachchi: under the Braintree, BrainSense, we have front-end, back-end.
+
+78
+00:08:50.440 --> 00:08:54.599
+Asela Illayapparachchi: And GitT is this, the self-hosted Git.
+
+79
+00:08:55.240 --> 00:09:01.510
+Asela Illayapparachchi: repository. So it's all… I mean, it has some functionalities that we already know.
+
+80
+00:09:02.220 --> 00:09:09.310
+Asela Illayapparachchi: That here, that we can create repositories. I mean, this was not created by me, like, it was playwright testing.
+
+81
+00:09:09.620 --> 00:09:10.970
+Asela Illayapparachchi: It was created.
+
+82
+00:09:13.190 --> 00:09:20.960
+Asela Illayapparachchi: I'll try to create a, like… I mean, we can… when we can play… we can play some scenarios with Playwright and let it create things here.
+
+83
+00:09:22.020 --> 00:09:28.659
+Asela Illayapparachchi: And then, now, application looked like this,
+
+84
+00:09:34.080 --> 00:09:37.279
+Asela Illayapparachchi: So here it has… these are all end-to-end testing.
+
+85
+00:09:37.700 --> 00:09:39.580
+Asela Illayapparachchi: Scenarios created.
+
+86
+00:09:39.930 --> 00:09:41.270
+Asela Illayapparachchi: So let's go here.
+
+87
+00:09:42.230 --> 00:09:50.599
+Asela Illayapparachchi: So then, what we are doing is we are adding two members, and what they can do is download… this brain CP is, like, not exactly the second brain.
+
+88
+00:09:51.090 --> 00:09:57.180
+Asela Illayapparachchi: So they can download, and then they can say that what is their Git repository URLs.
+
+89
+00:09:59.380 --> 00:10:03.049
+Asela Illayapparachchi: And then, then this is the team brain.
+
+90
+00:10:05.140 --> 00:10:15.739
+Asela Illayapparachchi: Right, and then, in Teambrain, like, it will automatically ask a question, but it will, I mean, it will give this option, where you can select a person and ask questions, right?
+
+91
+00:10:16.670 --> 00:10:18.300
+Asela Illayapparachchi: Like, let's say that I don't know.
+
+92
+00:10:18.640 --> 00:10:21.320
+Asela Illayapparachchi: I mean, I have not tested properly only.
+
+93
+00:10:23.500 --> 00:10:25.449
+Asela Illayapparachchi: What is a question mark to learn about?
+
+94
+00:10:40.980 --> 00:10:45.169
+Asela Illayapparachchi: So then what it does is, they were used,
+
+95
+00:10:45.370 --> 00:10:48.950
+Asela Illayapparachchi: for the Git management, there was a Python library using,
+
+96
+00:10:49.120 --> 00:10:51.769
+Asela Illayapparachchi: Specifically handling the pull request and everything.
+
+97
+00:10:53.850 --> 00:10:56.659
+Asela Illayapparachchi: Okay, so, so the second brain has activated.
+
+98
+00:10:57.030 --> 00:11:02.480
+Asela Illayapparachchi: And then, but the thing is, like, it doesn't find anything for that particular user.
+
+99
+00:11:04.720 --> 00:11:10.750
+Asela Illayapparachchi: The thing is, like, it is not connecting to the person's second brain in the computer, like, his personal computer.
+
+100
+00:11:10.930 --> 00:11:17.370
+Asela Illayapparachchi: Once we commit, it is a separate repository. That repository was born, In a different,
+
+101
+00:11:18.030 --> 00:11:21.580
+Asela Illayapparachchi: Like, within the server.
+
+102
+00:11:21.710 --> 00:11:27.410
+Asela Illayapparachchi: And let it be accessed through an API. I'll show you the sequence diagram in a bit.
+
+103
+00:11:28.330 --> 00:11:33.260
+Asela Illayapparachchi: So the… this has this UI that we independently can connect with second brain.
+
+104
+00:11:33.920 --> 00:11:36.559
+Asela Illayapparachchi: And this is the code brain, that,
+
+105
+00:11:37.780 --> 00:11:41.340
+Asela Illayapparachchi: One suggestion is, like, I felt,
+
+106
+00:11:41.450 --> 00:11:45.630
+Asela Illayapparachchi: Calling it team brain will be a little bit easy at this moment.
+
+107
+00:11:45.890 --> 00:11:50.660
+Asela Illayapparachchi: Because, it gives the meaning Much easily.
+
+108
+00:11:51.160 --> 00:11:58.779
+Asela Illayapparachchi: And then there's the code brain. I mean, I was playing with the names as well, then, I mean, what I got from the Claude also, like.
+
+109
+00:11:59.300 --> 00:12:02.110
+Asela Illayapparachchi: This will be much more straightforward names, like…
+
+110
+00:12:02.730 --> 00:12:06.890
+Asela Illayapparachchi: Second brains of individuals, and team brain and the court brain.
+
+111
+00:12:09.680 --> 00:12:10.650
+Asela Illayapparachchi: Aww.
+
+112
+00:12:11.720 --> 00:12:18.689
+Asela Illayapparachchi: And in the codebase, like, you can check, I asked to create… I mean, I create a lot of documentation using,
+
+113
+00:12:19.280 --> 00:12:25.010
+Asela Illayapparachchi: The diataxis… Dia… sorry, diurexis form.
+
+114
+00:12:25.440 --> 00:12:30.220
+Asela Illayapparachchi: Like, here, I also created, I mean, from the playwright, it created all these, videos.
+
+115
+00:12:30.950 --> 00:12:32.519
+Asela Illayapparachchi: We should… I mean,
+
+116
+00:12:33.390 --> 00:12:40.389
+Asela Illayapparachchi: Here, that the user scenarios are, like, tested using… I mean, tested by Playwright, and then recorded.
+
+117
+00:12:41.380 --> 00:12:43.299
+Asela Illayapparachchi: So this is a user creation.
+
+118
+00:12:44.910 --> 00:12:48.189
+Asela Illayapparachchi: And then this is, ask from the peer.
+
+119
+00:12:59.390 --> 00:13:04.729
+Asela Illayapparachchi: I think these tests are not fully working, like, those were the things, like, we have to fix.
+
+120
+00:13:12.390 --> 00:13:16.779
+Asela Illayapparachchi: This is a 5-minute video, but there's nothing in it, like, only…
+
+121
+00:13:25.100 --> 00:13:28.709
+Asela Illayapparachchi: Okay, here, here, in this scenario, I saw what… what I saw is that
+
+122
+00:13:29.120 --> 00:13:33.530
+Asela Illayapparachchi: See that the conflicts were figured out through the…
+
+123
+00:13:33.930 --> 00:13:39.019
+Asela Illayapparachchi: Competency… sorry, through these, daily stand-up questions.
+
+124
+00:13:39.240 --> 00:13:43.120
+Asela Illayapparachchi: Based on two individuals giving two contradictory facts.
+
+125
+00:13:43.340 --> 00:13:47.529
+Asela Illayapparachchi: And based on that, like, it has identified these assertions.
+
+126
+00:13:47.930 --> 00:13:53.119
+Asela Illayapparachchi: the scenario is, like, now cleaned, but I think I need to ask Playwright to not to…
+
+127
+00:13:53.300 --> 00:13:57.649
+Asela Illayapparachchi: reset the database, after running the Playwright, script.
+
+128
+00:13:57.760 --> 00:14:00.470
+Asela Illayapparachchi: So that we can investigate them a bit more.
+
+129
+00:14:01.420 --> 00:14:07.540
+Asela Illayapparachchi: Because I think, like, we were doing quick development, like, I need to, like, also understand, how the functionality…
+
+130
+00:14:07.920 --> 00:14:09.200
+Asela Illayapparachchi: is implemented.
+
+131
+00:14:13.960 --> 00:14:16.619
+Asela Illayapparachchi: Okay, this is a git token part, yeah.
+
+132
+00:14:18.070 --> 00:14:24.259
+Asela Illayapparachchi: And apart from that, apart from yesterday, I shared that, the C4 diagrams.
+
+133
+00:14:24.530 --> 00:14:25.010
+Ameen A: Yeah.
+
+134
+00:14:25.300 --> 00:14:30.930
+Asela Illayapparachchi: And there were some sequence diagrams it created, like, I think that will also give some understanding about the…
+
+135
+00:14:34.610 --> 00:14:39.160
+Asela Illayapparachchi: Here, under reference, there are diagrams, and then these are the sequence diagrams.
+
+136
+00:14:42.090 --> 00:14:45.859
+Asela Illayapparachchi: Okay, so this is the ask from Pier 1, right?
+
+137
+00:14:49.570 --> 00:14:54.150
+Asela Illayapparachchi: So, we have an endpoint called peer, and then the peer's ID,
+
+138
+00:14:54.370 --> 00:14:57.290
+Asela Illayapparachchi: And then ask question. That was the endpoint.
+
+139
+00:14:57.760 --> 00:15:07.859
+Asela Illayapparachchi: And what it does is, it will… I mean, when the team brain is not loaded, like, what it goes is go to Postgres and access the URL and API key.
+
+140
+00:15:08.060 --> 00:15:12.049
+Asela Illayapparachchi: And then they clone the repository, and it can be in the cache as well.
+
+141
+00:15:12.570 --> 00:15:16.200
+Asela Illayapparachchi: Right? And, clone the repository.
+
+142
+00:15:16.340 --> 00:15:22.750
+Asela Illayapparachchi: And then, that spawning, that, Spawning the agent.
+
+143
+00:15:22.850 --> 00:15:27.229
+Asela Illayapparachchi: So then we, we come from, like, ask question, then the code path and question.
+
+144
+00:15:27.690 --> 00:15:33.239
+Asela Illayapparachchi: So it will, create a second brain in the… in the…
+
+145
+00:15:33.540 --> 00:15:40.400
+Asela Illayapparachchi: In the server memory. I think, like, we have to think about how it should be kind of extensible, if it is working like this.
+
+146
+00:15:41.520 --> 00:15:47.119
+Asela Illayapparachchi: And then, load the second brain, and then, ask the question.
+
+147
+00:15:47.570 --> 00:15:51.049
+Asela Illayapparachchi: And then get the results, and sending back to the user.
+
+148
+00:15:51.950 --> 00:15:55.460
+Asela Illayapparachchi: That was the… Ask the question, flow.
+
+149
+00:15:56.150 --> 00:15:58.860
+Asela Illayapparachchi: And this is download second brain user flow.
+
+150
+00:16:00.360 --> 00:16:03.489
+Asela Illayapparachchi: So it was, like, just straightforward downloading the file.
+
+151
+00:16:05.380 --> 00:16:09.889
+Asela Illayapparachchi: And this is, sinking… the second branch.
+
+152
+00:16:10.310 --> 00:16:11.860
+Asela Illayapparachchi: the team drain creation.
+
+153
+00:16:22.410 --> 00:16:23.020
+Ameen A: Okay.
+
+154
+00:16:25.430 --> 00:16:29.959
+Ameen A: How does it resolve, when it takes, like,
+
+155
+00:16:30.360 --> 00:16:35.119
+Ameen A: individual team members' brain is in it. If there are conflicts, how does it resolve?
+
+156
+00:16:36.690 --> 00:16:40.659
+Asela Illayapparachchi: It doesn't resolve it just, like, record, everything.
+
+157
+00:16:42.150 --> 00:16:44.300
+Ameen A: Records everything, so it just merges.
+
+158
+00:16:44.760 --> 00:16:47.829
+Asela Illayapparachchi: Yeah, merge everything, there's no resolution at the moment.
+
+159
+00:16:49.050 --> 00:16:53.410
+Ameen A: Oh, resolution at the moment. Okay, do we have to look into that as well, or…
+
+160
+00:16:53.410 --> 00:17:05.740
+Asela Illayapparachchi: Yeah, we can think of, like, some, even if we record the tension, that is fine, because we can later take the action of the tension, right? What was the conflict?
+
+161
+00:17:08.730 --> 00:17:09.250
+Ameen A: Okay.
+
+162
+00:17:09.990 --> 00:17:13.300
+Asela Illayapparachchi: Because what we can do is, like, we can record the conflicts.
+
+163
+00:17:13.589 --> 00:17:17.020
+Asela Illayapparachchi: And then, trigger the notification on conflicts.
+
+164
+00:17:18.109 --> 00:17:19.079
+Ameen A: Okay.
+
+165
+00:17:22.109 --> 00:17:29.749
+Asela Illayapparachchi: So, yeah, that's another flow, right? How notification done, and how the conflict will be resolved in the team.
+
+166
+00:17:32.220 --> 00:17:35.499
+Annabel Tukiman: Right now, do you think the notifications will be done, like.
+
+167
+00:17:35.790 --> 00:17:42.930
+Annabel Tukiman: just in the web app itself, or, like, does it need Gchat integration, or stuff like that?
+
+168
+00:17:52.240 --> 00:17:59.470
+Asela Illayapparachchi: We can't… if we do an integration, we need to spend some time on, like, the integration work, right? How the API.
+
+169
+00:17:59.470 --> 00:18:00.010
+Annabel Tukiman: keys out.
+
+170
+00:18:01.250 --> 00:18:08.489
+Asela Illayapparachchi: what we can do is, like, here in the UI itself, have, like, a team member login.
+
+171
+00:18:08.790 --> 00:18:13.480
+Asela Illayapparachchi: And then the team members can see their individual, notifications.
+
+172
+00:18:14.790 --> 00:18:20.669
+Asela Illayapparachchi: That will be, like, much… because in the demo, also, that they were focusing about the idea, right?
+
+173
+00:18:21.350 --> 00:18:24.590
+Asela Illayapparachchi: So we can focus on that, showing the notification.
+
+174
+00:18:24.850 --> 00:18:25.600
+Asela Illayapparachchi: What?
+
+175
+00:18:40.250 --> 00:18:43.119
+Annabel Tukiman: Okay, sorry, just to clarify,
+
+176
+00:18:43.580 --> 00:18:48.670
+Annabel Tukiman: At the configuration page where you put in the team members.
+
+177
+00:18:50.000 --> 00:19:05.150
+Annabel Tukiman: Yo… Automatically, like, gitHub repo with the… with the initial brain will be… Spawned for the… Edit members.
+
+178
+00:19:06.100 --> 00:19:09.430
+Asela Illayapparachchi: Sorry, so here…
+
+179
+00:19:09.430 --> 00:19:11.280
+Annabel Tukiman: In their 18 numbers.
+
+180
+00:19:11.930 --> 00:19:16.960
+Asela Illayapparachchi: Yeah, when we're adding a team member, like, we have the name, and the repository URL.
+
+181
+00:19:18.130 --> 00:19:19.680
+Annabel Tukiman: repository URL.
+
+182
+00:19:23.070 --> 00:19:26.399
+Annabel Tukiman: So the URL will have to be created by the member first.
+
+183
+00:19:26.770 --> 00:19:28.850
+Annabel Tukiman: Hmm, yes. Okay.
+
+184
+00:19:28.850 --> 00:19:34.360
+Asela Illayapparachchi: Yeah, and I mean, initially we created that. Now, since we are using GitT,
+
+185
+00:19:34.540 --> 00:19:38.750
+Asela Illayapparachchi: We can… we can create by ourselves as well, like, through programmatically.
+
+186
+00:19:39.510 --> 00:19:40.270
+Annabel Tukiman: Okay.
+
+187
+00:19:41.200 --> 00:19:45.879
+Asela Illayapparachchi: We can, since… I mean, I felt GitTh seems a very decent enough tool.
+
+188
+00:19:46.220 --> 00:19:52.159
+Asela Illayapparachchi: Like, I saw a few videos on Giti, like, it is less memory consuming.
+
+189
+00:19:52.750 --> 00:19:56.709
+Asela Illayapparachchi: So we can look into, like, how these,
+
+190
+00:19:57.100 --> 00:20:02.910
+Asela Illayapparachchi: codes are getting… I mean, this creation, yeah, I mean, if we can make it happen in the Git T itself.
+
+191
+00:20:03.130 --> 00:20:13.290
+Asela Illayapparachchi: then I think that this can be simplified a bit more. So we can just add user, and then there will be an independent repository with the brain itself, so no need to, like, download the brain.
+
+192
+00:20:21.710 --> 00:20:27.070
+Asela Illayapparachchi: Yeah, I think that, I'll take a note, like, so that's the one task.
+
+193
+00:20:27.540 --> 00:20:33.210
+Asela Illayapparachchi: Yeah, let's kind of think about some tasks that we need to do, so then we can distribute and work.
+
+194
+00:20:37.270 --> 00:20:42.939
+Asela Illayapparachchi: I think we don't need that perfect working, like, we need, like, four functionalities to be have.
+
+195
+00:20:43.130 --> 00:20:45.360
+Asela Illayapparachchi: So that we can demo it.
+
+196
+00:20:46.870 --> 00:20:50.050
+Asela Illayapparachchi: the… conflict.
+
+197
+00:20:53.220 --> 00:20:55.680
+Asela Illayapparachchi: Resolution part has to think through.
+
+198
+00:20:56.130 --> 00:20:59.130
+Asela Illayapparachchi: And then there's a… Git handling.
+
+199
+00:21:05.290 --> 00:21:06.999
+Ameen A: conflict resolution, and…
+
+200
+00:21:07.820 --> 00:21:10.279
+Asela Illayapparachchi: And we also need to create this brain,
+
+201
+00:21:10.840 --> 00:21:13.740
+Asela Illayapparachchi: Because currently, this was just a set of folders.
+
+202
+00:21:14.360 --> 00:21:17.360
+Asela Illayapparachchi: We have to have that, that,
+
+203
+00:21:17.940 --> 00:21:23.150
+Asela Illayapparachchi: The default summarizing brain, and that ontology-based extraction brain.
+
+204
+00:21:23.740 --> 00:21:28.920
+Asela Illayapparachchi: So we should have that option and, have the user can select them.
+
+205
+00:21:32.570 --> 00:21:42.310
+Asela Illayapparachchi: Yeah, and as well as, like, another thing is, like, in the brain, to kind of… I think we need to, like, think of another LLM prompt.
+
+206
+00:21:42.510 --> 00:21:46.890
+Asela Illayapparachchi: sorry, LLM wiki prompt, similar to, like, the summarizing wiki.
+
+207
+00:21:47.140 --> 00:21:54.979
+Asela Illayapparachchi: And, the ontology wiki, and then as well as a team prompting… team brain also has to be created using such a prompt.
+
+208
+00:21:55.360 --> 00:22:02.959
+Asela Illayapparachchi: So that we can have some organized way of team. I mean, all three will be in this similar structure, and as well as for the code brain.
+
+209
+00:22:04.340 --> 00:22:07.249
+Asela Illayapparachchi: So that has to be, kind of, looked into.
+
+210
+00:22:10.210 --> 00:22:13.509
+Asela Illayapparachchi: Annabel, you're asking a question about…
+
+211
+00:22:13.740 --> 00:22:16.179
+Asela Illayapparachchi: how to set up Writer? This is… that's the question.
+
+212
+00:22:20.220 --> 00:22:21.139
+Annabel Tukiman: Yeah, thank you.
+
+213
+00:22:23.520 --> 00:22:25.920
+Asela Illayapparachchi: So then, the team brain,
+
+214
+00:22:30.940 --> 00:22:36.379
+Annabel Tukiman: Wait, sorry, the codebearing, that means you'll have to, like, ingest a repository.
+
+215
+00:22:36.550 --> 00:22:41.230
+Annabel Tukiman: Read, and come up with… Specs for…
+
+216
+00:22:42.760 --> 00:22:52.999
+Asela Illayapparachchi: CodeBrain is, like, we should… we should prompt, like, I believe, like, with an ontology, to read the code and do a kind of a documentation about the code.
+
+217
+00:22:53.530 --> 00:22:54.260
+Annabel Tukiman: Okay.
+
+218
+00:22:54.260 --> 00:23:03.970
+Asela Illayapparachchi: it will be like a wiki of the code. But, I mean, that is something that I want to explore, that… because if you ask a default summarizing brain to ingest a code.
+
+219
+00:23:04.110 --> 00:23:07.620
+Asela Illayapparachchi: It doesn't ingest much, it just ingests, like,
+
+220
+00:23:08.010 --> 00:23:12.199
+Asela Illayapparachchi: the documentation of it doesn't read the code much.
+
+221
+00:23:12.460 --> 00:23:16.870
+Asela Illayapparachchi: So we should, like, instruct, like, go through the code and understand what is the language.
+
+222
+00:23:17.070 --> 00:23:27.949
+Asela Illayapparachchi: that programmatic language, and understand the logic, and create a documentation, and that documentation should be ingested as a wiki to the, to the wiki, so that it can ask
+
+223
+00:23:28.090 --> 00:23:30.039
+Asela Illayapparachchi: Questions about the codebase?
+
+224
+00:23:31.670 --> 00:23:36.189
+Asela Illayapparachchi: Right, so it was, like, a code rack, something like that.
+
+225
+00:23:36.530 --> 00:23:41.800
+Asela Illayapparachchi: But it will be a bit more about, like, a human-friendly documentation form.
+
+226
+00:23:42.640 --> 00:23:50.700
+Asela Illayapparachchi: So that we need these, ontologies, like, so LLM wiki prompts, for these individuals, right? Peers.
+
+227
+00:23:50.700 --> 00:23:51.600
+Annabel Tukiman: Yep.
+
+228
+00:23:51.600 --> 00:23:53.929
+Asela Illayapparachchi: Peer, team, and code.
+
+229
+00:23:59.690 --> 00:24:10.640
+Asela Illayapparachchi: Okay, so I was just looking into it, like, I was just instructing and see how it was working. So here, in this case, like, one tension was understood in the review. So this is how it has happened, right?
+
+230
+00:24:11.020 --> 00:24:11.950
+Asela Illayapparachchi: So…
+
+231
+00:24:13.950 --> 00:24:20.289
+Asela Illayapparachchi: So these are the questions asked. What were completed most recently? So, here it is not formatted, we can make it format.
+
+232
+00:24:20.470 --> 00:24:25.189
+Asela Illayapparachchi: So this is the entry from the second brain, from that user, through the prompt.
+
+233
+00:24:30.190 --> 00:24:32.499
+Ameen A: Where it's not formatted as a conflict.
+
+234
+00:24:33.240 --> 00:24:36.390
+Ameen A: And that needs to be reviewed. Okay.
+
+235
+00:24:37.790 --> 00:24:41.600
+Ameen A: But how is this conflict, how does it know this is a conflict?
+
+236
+00:24:43.280 --> 00:24:45.409
+Asela Illayapparachchi: We can check where is the conflict.
+
+237
+00:24:47.360 --> 00:24:48.959
+Asela Illayapparachchi: Okay, here this one, right?
+
+238
+00:24:50.190 --> 00:24:54.149
+Asela Illayapparachchi: So, it is about these assertions, okay. So, these are the…
+
+239
+00:24:54.430 --> 00:24:56.849
+Asela Illayapparachchi: Things that it was comparing, right?
+
+240
+00:24:58.760 --> 00:24:59.420
+Ameen A: Hmm.
+
+241
+00:25:00.530 --> 00:25:03.039
+Asela Illayapparachchi: These are the assertions. Assertion 84…
+
+242
+00:25:04.350 --> 00:25:05.700
+Annabel Tukiman: The assertions longer.
+
+243
+00:25:12.230 --> 00:25:21.870
+Asela Illayapparachchi: Okay, so ingestion is, like, here it says assertion 85 states that, source has already been ingested into the wiki, and then accession 87 says that
+
+244
+00:25:22.130 --> 00:25:26.340
+Asela Illayapparachchi: No source or notes or transactions have been ingested beyond initial setup.
+
+245
+00:25:36.010 --> 00:25:39.750
+Asela Illayapparachchi: So, it is a conflict within the Bob's claim itself.
+
+246
+00:25:42.470 --> 00:25:44.589
+Asela Illayapparachchi: Okay, here we can resolve it.
+
+247
+00:25:45.840 --> 00:25:47.739
+Ameen A: If we click on Resolve, what happens?
+
+248
+00:25:48.020 --> 00:25:49.630
+Asela Illayapparachchi: Yeah, I have not.
+
+249
+00:25:51.080 --> 00:25:57.090
+Ameen A: This is a bit, hmm… Resolution.
+
+250
+00:25:57.880 --> 00:26:00.710
+Asela Illayapparachchi: Okay, so the tensions can be independently resolved.
+
+251
+00:26:01.400 --> 00:26:05.030
+Asela Illayapparachchi: Yeah, I mean, I need to see, like, the whole workflows again.
+
+252
+00:26:07.680 --> 00:26:10.899
+Asela Illayapparachchi: I let, like, the Claude that designed everything.
+
+253
+00:26:15.330 --> 00:26:19.390
+Annabel Tukiman: Okay, sorry. So right now, resolution is just…
+
+254
+00:26:20.510 --> 00:26:27.340
+Annabel Tukiman: If there's a conflict, it'll trigger a notification, then the team can add a note on
+
+255
+00:26:27.980 --> 00:26:29.959
+Annabel Tukiman: What the resolution is.
+
+256
+00:26:30.090 --> 00:26:33.009
+Annabel Tukiman: But after that, then you'll have to update the wiki.
+
+257
+00:26:33.570 --> 00:26:34.900
+Annabel Tukiman: Based on that.
+
+258
+00:26:35.420 --> 00:26:36.150
+Annabel Tukiman: Yeah.
+
+259
+00:26:39.320 --> 00:26:42.400
+Asela Illayapparachchi: it will update… it should update the team wiki.
+
+260
+00:26:45.980 --> 00:26:52.630
+Annabel Tukiman: But if, let's say, the conflict is just within Bob's own wiki, then… Will that…
+
+261
+00:26:53.120 --> 00:26:54.920
+Annabel Tukiman: There shouldn't have been a…
+
+262
+00:26:56.550 --> 00:27:01.769
+Annabel Tukiman: push to the team brain yet, if there's already a conflict in the peer… in the individual brain.
+
+263
+00:27:02.370 --> 00:27:07.489
+Asela Illayapparachchi: Yeah, so in this case, like, what happened is, like, the Bob has contradictory claims.
+
+264
+00:27:07.690 --> 00:27:16.340
+Asela Illayapparachchi: Right? And then, yeah, I mean, here that the resolution was, like, going directly to the wiki, and then say that it is okay, or something like that.
+
+265
+00:27:16.730 --> 00:27:21.130
+Asela Illayapparachchi: But, but in real time, like, what it should happen is,
+
+266
+00:27:21.760 --> 00:27:26.520
+Asela Illayapparachchi: When the tension was identified, we should, notify the,
+
+267
+00:27:27.730 --> 00:27:35.549
+Asela Illayapparachchi: notify the Bobby in this case, right? The tension is contradictory claims, because we could not… the team brain could not understand what Bob is saying.
+
+268
+00:27:36.180 --> 00:27:39.599
+Asela Illayapparachchi: Right, if there are two individuals has an issue.
+
+269
+00:27:39.750 --> 00:27:45.439
+Asela Illayapparachchi: Then it should inform that two, that both, the two individuals.
+
+270
+00:27:49.690 --> 00:27:54.210
+Asela Illayapparachchi: But then, like, here we don't have the profile management, right?
+
+271
+00:27:54.680 --> 00:27:57.450
+Asela Illayapparachchi: So that, if a user logged in.
+
+272
+00:27:57.570 --> 00:28:03.450
+Asela Illayapparachchi: There's no weave for the user to see the contradic… The notifications for him.
+
+273
+00:28:07.790 --> 00:28:10.819
+Asela Illayapparachchi: So that has to be, I think added.
+
+274
+00:28:13.250 --> 00:28:17.309
+Ameen A: And the residue… It has to be done by whom, actually.
+
+275
+00:28:19.120 --> 00:28:25.609
+Asela Illayapparachchi: Yeah, here the idea is, like, that we have a team lead, and then the team,
+
+276
+00:28:26.260 --> 00:28:30.660
+Asela Illayapparachchi: team member, right? The team lead who has done the second brain creation.
+
+277
+00:28:30.950 --> 00:28:36.159
+Asela Illayapparachchi: So at this moment, we can say that a team lead has to resolve these conflicts.
+
+278
+00:28:38.130 --> 00:28:38.790
+Ameen A: Hmm.
+
+279
+00:28:40.730 --> 00:28:41.530
+Ameen A: Okay.
+
+280
+00:28:45.180 --> 00:28:50.430
+Annabel Tukiman: Team lead has to resolve the… Teambrain conflicts.
+
+281
+00:28:50.730 --> 00:28:52.319
+Asela Illayapparachchi: Yes, conflicts in the team brain.
+
+282
+00:28:52.320 --> 00:28:53.000
+Annabel Tukiman: to me.
+
+283
+00:28:53.630 --> 00:28:54.279
+Asela Illayapparachchi: that…
+
+284
+00:29:08.350 --> 00:29:12.359
+Asela Illayapparachchi: Since now we have the Claude API key access.
+
+285
+00:29:13.020 --> 00:29:22.009
+Asela Illayapparachchi: I have committed all the things here, like, you can give, like, an open… I mean, like, take this and ask Claude to run this locally.
+
+286
+00:29:22.630 --> 00:29:28.500
+Asela Illayapparachchi: It can run on… The Docker desktop.
+
+287
+00:29:29.120 --> 00:29:35.840
+Asela Illayapparachchi: And then, you can also, like, play around and see, like, the Playwright and Playwright integration, and
+
+288
+00:29:36.040 --> 00:29:39.769
+Asela Illayapparachchi: It is already there, so we can play around, like, asking
+
+289
+00:29:39.930 --> 00:29:45.279
+Asela Illayapparachchi: Playwright to itself to play different scenarios and, record them and see, verify that.
+
+290
+00:29:45.520 --> 00:29:46.900
+Asela Illayapparachchi: How things are happening.
+
+291
+00:29:50.240 --> 00:29:50.940
+Ameen A: Okay.
+
+292
+00:29:51.330 --> 00:29:55.949
+Ameen A: You know, because I… yeah, I haven't checked with the API key.
+
+293
+00:29:56.270 --> 00:30:00.770
+Ameen A: Yeah, I tried it on Friday, but they blocked it.
+
+294
+00:30:00.770 --> 00:30:01.380
+Asela Illayapparachchi: Yeah.
+
+295
+00:30:05.070 --> 00:30:05.990
+Asela Illayapparachchi: Yeah, even I am.
+
+296
+00:30:06.370 --> 00:30:16.849
+Asela Illayapparachchi: Yeah, I also had to need to have an API key, because programmatically accessing… because when this application run, it asks that question, when you're asking questions from the second brain.
+
+297
+00:30:17.020 --> 00:30:20.100
+Asela Illayapparachchi: It needs an API key for systems to have.
+
+298
+00:30:20.430 --> 00:30:27.550
+Asela Illayapparachchi: So then I reused, like, one of the keys for that CSID, because other keys didn't work out.
+
+299
+00:30:27.810 --> 00:30:32.089
+Asela Illayapparachchi: Because I need an API key to, like.
+
+300
+00:30:33.840 --> 00:30:34.350
+Ameen A: Okay.
+
+301
+00:30:34.350 --> 00:30:38.159
+Annabel Tukiman: Actually, the API key is only…
+
+302
+00:30:39.530 --> 00:30:42.989
+Annabel Tukiman: We can only access it starting June 8th.
+
+303
+00:30:42.990 --> 00:30:43.740
+Asela Illayapparachchi: through the…
+
+304
+00:30:45.460 --> 00:30:46.380
+Annabel Tukiman: Sorry.
+
+305
+00:30:48.910 --> 00:30:50.839
+Asela Illayapparachchi: Yeah, today itself we can start, right?
+
+306
+00:30:50.840 --> 00:30:53.110
+Annabel Tukiman: I think it says 12…
+
+307
+00:30:53.110 --> 00:30:53.720
+Asela Illayapparachchi: can try.
+
+308
+00:30:53.720 --> 00:30:55.800
+Annabel Tukiman: AM Pacific time.
+
+309
+00:30:57.280 --> 00:31:03.700
+Annabel Tukiman: So… We still have 4 more hours before we can access it.
+
+310
+00:31:07.290 --> 00:31:10.430
+Asela Illayapparachchi: So once we have our… Your code.
+
+311
+00:31:10.660 --> 00:31:14.289
+Asela Illayapparachchi: I think it's main sense too, right, in the codebase area.
+
+312
+00:31:19.230 --> 00:31:19.790
+Ameen A: Yep.
+
+313
+00:31:20.720 --> 00:31:21.800
+Ameen A: Fair.
+
+314
+00:31:32.090 --> 00:31:33.029
+Asela Illayapparachchi: I'll come in.
+
+315
+00:31:39.940 --> 00:31:41.059
+Asela Illayapparachchi: And this one.
+
+316
+00:31:44.570 --> 00:31:47.410
+Asela Illayapparachchi: Paging documentation is present here at,
+
+317
+00:31:56.180 --> 00:31:57.869
+Asela Illayapparachchi: Yeah, diagrams are there.
+
+318
+00:32:14.380 --> 00:32:19.449
+Asela Illayapparachchi: So, what else, as a product that they should have.
+
+319
+00:32:30.760 --> 00:32:32.539
+Ameen A: Maybe if,
+
+320
+00:32:33.800 --> 00:32:40.269
+Ameen A: How do we go about querying if… because the team brain means is a consolidation of a lot of information.
+
+321
+00:32:40.390 --> 00:32:48.039
+Ameen A: So, how do we go about, doing, like, quick queries? Like, it's just like an LLM, a notebook LLM.
+
+322
+00:32:48.310 --> 00:32:55.730
+Ameen A: Where, based on a given context, you just, quickly check up, hey, what's this thing about? Because
+
+323
+00:32:56.380 --> 00:33:01.030
+Ameen A: the knowledge was… the knowledge will just get, huge, isn't it? So…
+
+324
+00:33:01.500 --> 00:33:06.200
+Ameen A: We should find a way to… They're just.
+
+325
+00:33:07.000 --> 00:33:07.690
+Ameen A: That's it.
+
+326
+00:33:08.300 --> 00:33:12.970
+Asela Illayapparachchi: Yeah, how this is different from Notebook LLM is,
+
+327
+00:33:13.320 --> 00:33:19.790
+Asela Illayapparachchi: that this synthesized information, right? When you ask questions and, like, you can ingest what your learnings are.
+
+328
+00:33:20.110 --> 00:33:23.050
+Asela Illayapparachchi: In Notebook LLM, like, you can create notes.
+
+329
+00:33:23.380 --> 00:33:30.010
+Asela Illayapparachchi: But, here, like, you can, like, for example, when you ask questions, what are the best possible approaches for something?
+
+330
+00:33:30.330 --> 00:33:32.270
+Asela Illayapparachchi: Right, it will… the…
+
+331
+00:33:32.640 --> 00:33:37.940
+Asela Illayapparachchi: the… Claude will find out what are the best possible actions, like, for example, in this case, like.
+
+332
+00:33:38.110 --> 00:33:45.220
+Asela Illayapparachchi: What… since GitHub is having this API key integration, is there an alternative for this?
+
+333
+00:33:45.360 --> 00:33:48.860
+Asela Illayapparachchi: So then it suggests GitLab and, Git T.
+
+334
+00:33:49.010 --> 00:33:54.629
+Asela Illayapparachchi: And, these things. So this information, this prompt, I can persist in my brain.
+
+335
+00:33:54.860 --> 00:33:56.050
+Asela Illayapparachchi: In the second brain.
+
+336
+00:33:56.620 --> 00:34:04.980
+Asela Illayapparachchi: So it will be, like, so for the next one comes, like, then there will be some rational path, like, why GitT was selected.
+
+337
+00:34:05.610 --> 00:34:06.270
+Ameen A: Right.
+
+338
+00:34:06.980 --> 00:34:11.799
+Asela Illayapparachchi: So that information is… is present, because my question and answer is in the second brain.
+
+339
+00:34:12.100 --> 00:34:17.129
+Asela Illayapparachchi: So, so there was some synthesization of, new knowledge.
+
+340
+00:34:17.650 --> 00:34:24.609
+Asela Illayapparachchi: is within the… within the system, like, in Notebook LLM, it doesn't create any new knowledge.
+
+341
+00:34:24.739 --> 00:34:31.340
+Asela Illayapparachchi: It just creates, keep already, kind of a pre-existing knowledge and answering based on that.
+
+342
+00:34:31.960 --> 00:34:34.419
+Asela Illayapparachchi: So, the second brain can evolve.
+
+343
+00:34:35.770 --> 00:34:36.909
+Annabel Tukiman: Through the…
+
+344
+00:34:37.840 --> 00:34:44.549
+Annabel Tukiman: The querying part will just be, like, graph right on the team brain or peer brain, and then…
+
+345
+00:34:44.889 --> 00:34:53.119
+Annabel Tukiman: Once you get a response, it will trigger… adding a… Source, or,
+
+346
+00:34:53.280 --> 00:34:56.440
+Annabel Tukiman: Or… or something to your own individual being.
+
+347
+00:34:57.270 --> 00:35:03.190
+Asela Illayapparachchi: Yeah, yeah. So, when you ask the question, yes, I think it should be ingested into the individual brain.
+
+348
+00:35:03.820 --> 00:35:11.179
+Asela Illayapparachchi: And then, the team brain gets you updated with… through the syncing, like, every hour or every two hours.
+
+349
+00:35:11.310 --> 00:35:14.359
+Asela Illayapparachchi: We can sync, the things in there.
+
+350
+00:35:14.490 --> 00:35:23.459
+Asela Illayapparachchi: to the second bed. But I think in this case, like, since we have the questions, like, what do you have done today, and what you have done yesterday, and going to do today.
+
+351
+00:35:23.870 --> 00:35:27.769
+Asela Illayapparachchi: And then, what are the blockers? These questions may not capture that.
+
+352
+00:35:27.910 --> 00:35:31.229
+Asela Illayapparachchi: But, we can ask another question, what are your learnings today?
+
+353
+00:35:32.610 --> 00:35:39.140
+Asela Illayapparachchi: Right? So that can be, merged into, I mean, that will create kind of a new knowledge.
+
+354
+00:35:39.600 --> 00:35:40.850
+Asela Illayapparachchi: to the team brain.
+
+355
+00:36:00.870 --> 00:36:02.220
+Ameen A: Okay,
+
+356
+00:36:07.910 --> 00:36:08.770
+Ameen A: Yeah.
+
+357
+00:36:10.020 --> 00:36:12.599
+Ameen A: Let me look at the pool that I was closing.
+
+358
+00:36:12.600 --> 00:36:13.130
+Asela Illayapparachchi: Yes.
+
+359
+00:36:14.110 --> 00:36:14.960
+Ameen A: Correct.
+
+360
+00:36:19.040 --> 00:36:24.209
+Asela Illayapparachchi: And when you are working, like, try to work with a Git. There was an idea called Git Tree.
+
+361
+00:36:24.580 --> 00:36:30.540
+Asela Illayapparachchi: Right, it will create a separate branch, and then start implementing the things. Have you used superpowers?
+
+362
+00:36:30.750 --> 00:36:31.590
+Asela Illayapparachchi: Any of you?
+
+363
+00:36:31.860 --> 00:36:32.710
+Ameen A: No, huh?
+
+364
+00:36:33.780 --> 00:36:42.399
+Asela Illayapparachchi: Okay, so superpowers, it's a spec-driven development tool. There was another one called Spec Kit.
+
+365
+00:36:43.030 --> 00:36:43.760
+Asela Illayapparachchi: Oh.
+
+366
+00:36:46.400 --> 00:36:49.170
+Asela Illayapparachchi: So, you can install Super Bowers,
+
+367
+00:36:58.860 --> 00:37:00.220
+Asela Illayapparachchi: Right from here.
+
+368
+00:37:02.950 --> 00:37:11.059
+Asela Illayapparachchi: So… Here, you can use this, or, like, you can directly install using, is it no longer there?
+
+369
+00:37:11.850 --> 00:37:13.380
+Asela Illayapparachchi: NPX as well.
+
+370
+00:37:14.060 --> 00:37:17.750
+Asela Illayapparachchi: No, here it was asking to use the plugin install.
+
+371
+00:37:19.760 --> 00:37:26.849
+Asela Illayapparachchi: So, you can execute these commands in your Git Cloud terminal, and then it will install superpowers.
+
+372
+00:37:27.200 --> 00:37:31.169
+Asela Illayapparachchi: SuperPowers has, like, a few steps, that it has,
+
+373
+00:37:32.230 --> 00:37:36.349
+Asela Illayapparachchi: brainstorming, like, I think it is, like, you can see here.
+
+374
+00:37:42.850 --> 00:37:49.560
+Asela Illayapparachchi: So this is, like, how my cloud gets used, right? So superpowers has, like, I'm… mostly I have used superpowers.
+
+375
+00:37:49.780 --> 00:37:58.209
+Asela Illayapparachchi: That superpowers is using, using initially the brainstorming. So it will ask you some clarified questions and expand the knowledge.
+
+376
+00:37:58.620 --> 00:38:00.680
+Asela Illayapparachchi: And then it will write a plan.
+
+377
+00:38:01.620 --> 00:38:11.310
+Asela Illayapparachchi: Right, and then, then it starts implementing, and it can use, sub-age and drive to implement it. So yeah, more resources went there.
+
+378
+00:38:11.960 --> 00:38:18.509
+Asela Illayapparachchi: And then using Git work to commit, and then they finished the documentation and other fixes while it found.
+
+379
+00:38:19.910 --> 00:38:22.430
+Ameen A: Right, Super Bones is as skilled as a…
+
+380
+00:38:22.740 --> 00:38:27.730
+Asela Illayapparachchi: It's a skill, but it's a spec-driven development utility, like, it will…
+
+381
+00:38:27.840 --> 00:38:34.010
+Asela Illayapparachchi: navigate you through, creating a spec first. Like, here, you can see that all the superpower
+
+382
+00:38:34.230 --> 00:38:38.079
+Asela Illayapparachchi: things I did like that. Here, in the docs Superpowers folder.
+
+383
+00:38:38.490 --> 00:38:44.580
+Asela Illayapparachchi: Right? These are the specs created, like, based on my different, superfall commands.
+
+384
+00:38:45.420 --> 00:38:46.030
+Ameen A: Right.
+
+385
+00:38:46.270 --> 00:38:50.089
+Asela Illayapparachchi: So this is the first spec it created, like, that is the initial design.
+
+386
+00:38:51.440 --> 00:38:56.469
+Asela Illayapparachchi: Right, he designed the… Code brain, and team brain, and individual brain.
+
+387
+00:38:58.830 --> 00:39:03.699
+Asela Illayapparachchi: So this… so what it does is, like, when we… when I instruct it, we create the first…
+
+388
+00:39:03.820 --> 00:39:04.860
+Asela Illayapparachchi: Create the spec.
+
+389
+00:39:05.090 --> 00:39:09.319
+Asela Illayapparachchi: So there are multiple specs based on the require, the…
+
+390
+00:39:09.990 --> 00:39:13.149
+Asela Illayapparachchi: Based on the request I asked the superpowers to do.
+
+391
+00:39:13.300 --> 00:39:19.199
+Asela Illayapparachchi: Right, this is C4 architecture diagrams, right? End-to-end playwright, video design, and eval honors.
+
+392
+00:39:19.590 --> 00:39:22.810
+Asela Illayapparachchi: Local life cycle design and sequence design.
+
+393
+00:39:24.510 --> 00:39:27.779
+Asela Illayapparachchi: Right, so these are the endpoints that it has created.
+
+394
+00:39:29.170 --> 00:39:31.810
+Asela Illayapparachchi: It, I mean, I'm asking to create for this design.
+
+395
+00:39:32.970 --> 00:39:36.689
+Asela Illayapparachchi: And then, what it does is it will create a plan for that.
+
+396
+00:39:37.730 --> 00:39:38.270
+Ameen A: Yeah.
+
+397
+00:39:38.650 --> 00:39:40.559
+Asela Illayapparachchi: So this is the implementation plan.
+
+398
+00:39:42.750 --> 00:39:45.100
+Asela Illayapparachchi: So what are the files that it's going to do?
+
+399
+00:39:45.970 --> 00:39:51.700
+Asela Illayapparachchi: And then it will create sub-agents to execute. So you can see there's a tick, right?
+
+400
+00:39:52.580 --> 00:39:56.070
+Asela Illayapparachchi: So what it does is, it will try to execute this work.
+
+401
+00:39:56.330 --> 00:39:59.140
+Asela Illayapparachchi: Once it is done, then it will mark it as done.
+
+402
+00:40:00.090 --> 00:40:04.179
+Asela Illayapparachchi: So that is that agentic behavior that, Claude is having.
+
+403
+00:40:05.250 --> 00:40:06.330
+Ameen A: It's like a flat.
+
+404
+00:40:06.930 --> 00:40:08.990
+Asela Illayapparachchi: Yeah, this is the plan to execute.
+
+405
+00:40:09.930 --> 00:40:15.479
+Asela Illayapparachchi: So it will execute one by one. It will take, like, sometimes one hour or one and a half hours to complete.
+
+406
+00:40:20.760 --> 00:40:26.000
+Asela Illayapparachchi: And then, the task too, right? So it is task, and what are the task sub-task?
+
+407
+00:40:26.640 --> 00:40:28.880
+Asela Illayapparachchi: So it will go through and implement everything.
+
+408
+00:40:30.770 --> 00:40:31.310
+Ameen A: Okay.
+
+409
+00:40:33.620 --> 00:40:41.749
+Asela Illayapparachchi: when you're using superpowers, like I just mentioned, like, use GitTree and implement, so then it will create a separate branch, and then do the implementation, so…
+
+410
+00:40:41.870 --> 00:40:45.119
+Asela Illayapparachchi: Two people can parallelly implement something.
+
+411
+00:40:45.370 --> 00:40:49.570
+Asela Illayapparachchi: The first person commit will be going through, then second person has to see
+
+412
+00:40:49.700 --> 00:40:54.619
+Asela Illayapparachchi: How the… how the fixes should be done, to make it work together.
+
+413
+00:40:55.230 --> 00:40:56.010
+Ameen A: Underwriter.
+
+414
+00:41:17.580 --> 00:41:26.010
+Asela Illayapparachchi: So, today at 12, like, we are getting another… Two hours later… the API key access.
+
+415
+00:41:29.520 --> 00:41:31.439
+Annabel Tukiman: 12 a.m. midnight.
+
+416
+00:41:31.730 --> 00:41:33.450
+Annabel Tukiman: Pacific time…
+
+417
+00:41:35.510 --> 00:41:37.249
+Asela Illayapparachchi: You say 4 hours early, right,
+
+418
+00:41:37.610 --> 00:41:38.380
+Annabel Tukiman: Yep.
+
+419
+00:41:38.760 --> 00:41:41.570
+Asela Illayapparachchi: Okay, 4. So, once got it, like,
+
+420
+00:41:42.010 --> 00:41:53.670
+Asela Illayapparachchi: Ask superpowers today, like, what you can do is, like, open a folder, and open Claude, and ask superpowers to get this BrainSense downloaded, give the Git URL using SSH path.
+
+421
+00:41:53.960 --> 00:41:58.240
+Asela Illayapparachchi: And say, using Docker, Docker Desktop, run it.
+
+422
+00:41:59.430 --> 00:42:05.360
+Asela Illayapparachchi: So then it will run, and you will… I mean, have Docker… did you guys have Docker Desktop in your machine?
+
+423
+00:42:06.290 --> 00:42:08.769
+Asela Illayapparachchi: I think some people were using Colima.
+
+424
+00:42:09.170 --> 00:42:11.460
+Annabel Tukiman: Yeah, I was using Koluma.
+
+425
+00:42:11.820 --> 00:42:13.900
+Asela Illayapparachchi: Yep, it can… I mean…
+
+426
+00:42:15.070 --> 00:42:18.870
+Asela Illayapparachchi: You can make it run, but if possible, run in Docker.
+
+427
+00:42:18.870 --> 00:42:19.420
+Annabel Tukiman: Okay.
+
+428
+00:42:19.860 --> 00:42:31.299
+Asela Illayapparachchi: Yeah, in the Docker desktop, because I think then we are doing things together, I mean, in a more aligned way, because Colima need another configurations. You can make it… I mean, not a drastic configurational change, but…
+
+429
+00:42:31.440 --> 00:42:34.770
+Asela Illayapparachchi: Configurations are… there are some small changes.
+
+430
+00:42:36.960 --> 00:42:39.319
+Asela Illayapparachchi: So then you can have this locally.
+
+431
+00:42:39.960 --> 00:42:45.090
+Asela Illayapparachchi: And then just play with it and see that, the way I did…
+
+432
+00:42:45.380 --> 00:42:51.140
+Asela Illayapparachchi: The missing pieces, and how things can be.
+
+433
+00:42:51.680 --> 00:43:00.309
+Asela Illayapparachchi: improve. And I think, like, we have another three tasks that we… I mean, I saw that. One is conflict resolution, how the conflict resolution should be going through, like.
+
+434
+00:43:00.540 --> 00:43:08.489
+Asela Illayapparachchi: whether… is it possible, like, for it… in this case, what I did was, I say it is fine and stopped, but I think the conflict is still there, right?
+
+435
+00:43:09.020 --> 00:43:15.160
+Asela Illayapparachchi: That, the thing is, like, if you do another analysis, like, we can see that the conflict happened
+
+436
+00:43:15.480 --> 00:43:26.989
+Asela Illayapparachchi: in the assertion 85 and 87. So the… what is the conflict resolution step should be looked like. So it should say, take that assertion and 85 and assertion 87.
+
+437
+00:43:27.270 --> 00:43:38.470
+Asela Illayapparachchi: And there's a kind of a… this is… let's say that accession 18… sorry, 9192B, like, accession 8587 identified this conflict, but the solution for this is,
+
+438
+00:43:38.570 --> 00:43:44.640
+Asela Illayapparachchi: It is okay to, be that, or else, like, say that it is, like, a miscommunication in 85.
+
+439
+00:43:44.890 --> 00:43:46.869
+Asela Illayapparachchi: Something like that should be there.
+
+440
+00:43:48.410 --> 00:43:52.179
+Asela Illayapparachchi: Right. And then… and then the Git handling of the users.
+
+441
+00:43:52.610 --> 00:43:56.339
+Asela Illayapparachchi: That part has to be automated, right? Since we are using GitD.
+
+442
+00:43:56.940 --> 00:44:02.990
+Asela Illayapparachchi: Instead of, like, user submitting the repository, we should create the repository
+
+443
+00:44:03.300 --> 00:44:09.660
+Asela Illayapparachchi: That has to think, like, we should create a… An organization?
+
+444
+00:44:11.890 --> 00:44:14.180
+Asela Illayapparachchi: And we should have,
+
+445
+00:44:16.730 --> 00:44:24.489
+Asela Illayapparachchi: multiple repositories for each, right? The team repository… I think here, itself, this UI can be simplified, right?
+
+446
+00:44:24.670 --> 00:44:32.069
+Asela Illayapparachchi: Even the team brain can be also created by by the backend.
+
+447
+00:44:32.920 --> 00:44:38.529
+Asela Illayapparachchi: So you can say that, create a brain, so then it will create, an organization, and then,
+
+448
+00:44:39.120 --> 00:44:47.569
+Asela Illayapparachchi: create these individual repositories for… one for team brain, one for code brain, one for each peer.
+
+449
+00:44:54.070 --> 00:44:55.920
+Asela Illayapparachchi: Using, GitT.
+
+450
+00:44:57.930 --> 00:44:59.700
+Ameen A: Okay, yeah, I'm trying that now.
+
+451
+00:45:03.110 --> 00:45:07.639
+Asela Illayapparachchi: Try to use superpowers, and do it like then you can get more clarity on…
+
+452
+00:45:07.910 --> 00:45:12.990
+Asela Illayapparachchi: how it is getting done. And ask… always ask, like, suggest alternatives.
+
+453
+00:45:13.540 --> 00:45:18.230
+Asela Illayapparachchi: And, any, any conflicts that you see on doing so?
+
+454
+00:45:30.000 --> 00:45:30.670
+Ameen A: Right.
+
+455
+00:45:33.100 --> 00:45:34.259
+Ameen A: Yeah, I'm trying it out.
+
+456
+00:45:45.160 --> 00:45:49.970
+Asela Illayapparachchi: So we are kind of… so one task is simplifying the UI using GitT.
+
+457
+00:45:50.690 --> 00:45:55.150
+Asela Illayapparachchi: Right? Instead of doing all these configurations, like the project name.
+
+458
+00:45:55.280 --> 00:45:57.570
+Asela Illayapparachchi: So, Amin is going to do that.
+
+459
+00:45:59.110 --> 00:46:02.829
+Ameen A: Yeah, you get, good tea, right?
+
+460
+00:46:03.370 --> 00:46:04.070
+Asela Illayapparachchi: Yeah.
+
+461
+00:46:04.740 --> 00:46:06.629
+Ameen A: Okay, simplifying the UI.
+
+462
+00:46:07.250 --> 00:46:19.110
+Asela Illayapparachchi: Yep, instead of individually, I mean, putting the repository URLs, repository,
+
+463
+00:46:19.770 --> 00:46:22.210
+Asela Illayapparachchi: Repository should be created in Giti.
+
+464
+00:46:24.530 --> 00:46:25.080
+Ameen A: Okay.
+
+465
+00:46:26.090 --> 00:46:34.970
+Asela Illayapparachchi: Right, we mentioned the project name, and based on the project name, repository should be created, and after creating, it should show what is the URL for the repositories.
+
+466
+00:46:35.640 --> 00:46:36.060
+Ameen A: Perfect.
+
+467
+00:46:36.060 --> 00:46:40.340
+Asela Illayapparachchi: And then the syncing hours, yeah, configuration and…
+
+468
+00:46:40.620 --> 00:46:44.590
+Asela Illayapparachchi: These two is fine, so then this… this is not required, right?
+
+469
+00:46:45.520 --> 00:46:49.310
+Ameen A: This is more for, like, the individual brains.
+
+470
+00:46:50.550 --> 00:46:56.510
+Asela Illayapparachchi: No, initially, when we are creating the project, the team brain repository and the code brain repository.
+
+471
+00:46:56.770 --> 00:46:57.610
+Ameen A: Okay.
+
+472
+00:46:58.020 --> 00:47:02.069
+Asela Illayapparachchi: So that should be, okay, code brain has to be…
+
+473
+00:47:02.240 --> 00:47:06.249
+Asela Illayapparachchi: Yeah, for now, like, let's, let's, do it, create them together.
+
+474
+00:47:07.220 --> 00:47:12.129
+Asela Illayapparachchi: Right? When we set the project, we should, say, create a team brain and the code brain.
+
+475
+00:47:12.740 --> 00:47:15.870
+Asela Illayapparachchi: Right. So that should be under the project organization.
+
+476
+00:47:16.490 --> 00:47:24.599
+Asela Illayapparachchi: In the Git T. And then when we… we can go and add members, when we add a member, they all get an independent Git repository.
+
+477
+00:47:25.570 --> 00:47:30.040
+Asela Illayapparachchi: Right, that's it.
+
+478
+00:47:32.390 --> 00:47:35.160
+Ameen A: Okay, I'm curious why,
+
+479
+00:47:35.460 --> 00:47:40.589
+Ameen A: If you have a team brain, right, what would be the… okay, the code brain is just to…
+
+480
+00:47:41.280 --> 00:47:42.790
+Asela Illayapparachchi: Brain for the code.
+
+481
+00:47:42.910 --> 00:47:44.770
+Asela Illayapparachchi: That is the objective.
+
+482
+00:47:45.330 --> 00:47:49.499
+Asela Illayapparachchi: Because, like, our expectation is team brain is not always…
+
+483
+00:47:49.680 --> 00:47:54.869
+Asela Illayapparachchi: 100% accurate representation of the reality.
+
+484
+00:47:55.240 --> 00:47:55.630
+Ameen A: Okay.
+
+485
+00:47:55.630 --> 00:47:58.049
+Asela Illayapparachchi: It is… it is what the team understands.
+
+486
+00:47:58.240 --> 00:47:59.010
+Ameen A: Right.
+
+487
+00:47:59.190 --> 00:48:10.210
+Asela Illayapparachchi: So teams' understanding can be divert from the reality, like, they may understand things a bit differently. So what we want is, like, intersubjective understanding to be aligned with the actual code.
+
+488
+00:48:12.230 --> 00:48:13.110
+Ameen A: Okay.
+
+489
+00:48:14.270 --> 00:48:17.419
+Asela Illayapparachchi: So, so the team brain,
+
+490
+00:48:17.810 --> 00:48:23.210
+Asela Illayapparachchi: So the code brain is, like, it is the actual reality.
+
+491
+00:48:24.240 --> 00:48:26.320
+Ameen A: Okay. Actual codebase.
+
+492
+00:48:27.320 --> 00:48:35.640
+Asela Illayapparachchi: So we need to have, like, create these three separate brains. And the next thing is, like, we have to create these brain chips, like, based on LLM wikis.
+
+493
+00:48:35.830 --> 00:48:42.200
+Asela Illayapparachchi: We should initiate as a brain, like a peer brain, and a team brain, and a…
+
+494
+00:48:42.560 --> 00:48:45.350
+Asela Illayapparachchi: Code brain, and then,
+
+495
+00:48:45.600 --> 00:48:48.490
+Asela Illayapparachchi: We should initialize these repositories with that.
+
+496
+00:48:49.220 --> 00:48:51.310
+Asela Illayapparachchi: brain, wiki struct.
+
+497
+00:48:53.030 --> 00:48:57.290
+Asela Illayapparachchi: Right? So that is also something that… A different task.
+
+498
+00:48:57.630 --> 00:49:00.440
+Asela Illayapparachchi: So what Amin can initially do is, like,
+
+499
+00:49:01.310 --> 00:49:08.539
+Asela Illayapparachchi: this, the Git repository creation. Once you create, like, you create… we have to create a team brain repository code brain repository.
+
+500
+00:49:08.720 --> 00:49:12.409
+Asela Illayapparachchi: And when we add teams, like, we should create team brain repositories.
+
+501
+00:49:12.770 --> 00:49:13.440
+Ameen A: Hmm.
+
+502
+00:49:14.730 --> 00:49:15.560
+Ameen A: Okay.
+
+503
+00:49:16.600 --> 00:49:18.020
+Asela Illayapparachchi: Sir, individual triple-duty.
+
+504
+00:49:19.610 --> 00:49:20.770
+Ameen A: Individual posts.
+
+505
+00:49:21.400 --> 00:49:24.769
+Ameen A: For the, the initial one is for the team brain.
+
+506
+00:49:25.120 --> 00:49:29.380
+Ameen A: And then you're adding the respective team members to the team, right?
+
+507
+00:49:29.830 --> 00:49:33.239
+Ameen A: And also, you're having your,
+
+508
+00:49:33.310 --> 00:49:50.930
+Ameen A: your code brain as well, which is… it's just going to be one repository, one repository, which is the code that refers to the overall code base for that team. Then team brain with individuals for each individual, they have their own GitHub to, ingest, the, conversations.
+
+509
+00:49:51.600 --> 00:49:52.370
+Asela Illayapparachchi: Yeah, yeah.
+
+510
+00:49:53.780 --> 00:50:02.009
+Asela Illayapparachchi: I think, yeah, this… I mean, you have to a little bit look into, like, how… how GitHub is doing… GitT is doing, because here I can see the organization.
+
+511
+00:50:02.310 --> 00:50:08.399
+Asela Illayapparachchi: an organization, in the… inside the organization, I don't see any, sorry, user, only user.
+
+512
+00:50:08.530 --> 00:50:16.000
+Asela Illayapparachchi: I mean, how it should be structured, like, organization, whether the whole project is an organization.
+
+513
+00:50:16.870 --> 00:50:25.899
+Asela Illayapparachchi: Right, and then for… are you thinking about a monorepo for everything, or… I think it was separate repositories for individuals will be fine.
+
+514
+00:50:27.070 --> 00:50:28.370
+Ameen A: Post again, Borden.
+
+515
+00:50:29.580 --> 00:50:35.850
+Ameen A: Okay, the individual repositories, are you talking for the… the…
+
+516
+00:50:35.850 --> 00:50:41.590
+Asela Illayapparachchi: Team… team code, team code and, Individuals.
+
+517
+00:50:42.130 --> 00:50:47.549
+Ameen A: Yeah, correct. One for team, one for code, and then multiple, one to many.
+
+518
+00:50:47.780 --> 00:50:48.660
+Asela Illayapparachchi: Yes.
+
+519
+00:50:50.720 --> 00:50:51.390
+Ameen A: Okay.
+
+520
+00:50:52.980 --> 00:50:53.700
+Ameen A: Okay.
+
+521
+00:50:57.420 --> 00:51:03.070
+Asela Illayapparachchi: And for Annabelle, any, any, anything, like, you see that you can work on first?
+
+522
+00:51:18.640 --> 00:51:19.440
+Asela Illayapparachchi: in the…
+
+523
+00:51:19.730 --> 00:51:29.029
+Annabel Tukiman: Sir, you mentioned about… Wait, what's left? Configt resolution, then the ontology-based initial…
+
+524
+00:51:29.410 --> 00:51:32.950
+Annabel Tukiman: Versus the initial summarizing wiki brings.
+
+525
+00:51:33.280 --> 00:51:33.800
+Asela Illayapparachchi: Yeah.
+
+526
+00:51:36.030 --> 00:51:38.250
+Asela Illayapparachchi: Yeah, that is also there, like, the brain…
+
+527
+00:51:39.480 --> 00:51:45.389
+Asela Illayapparachchi: But it will take a while to create that, because brand creation and everything,
+
+528
+00:51:46.360 --> 00:51:52.180
+Asela Illayapparachchi: will take, like, 30 minutes and 40 minutes. If you can do some… I mean, initially, since you are… we are starting.
+
+529
+00:51:52.280 --> 00:51:59.959
+Asela Illayapparachchi: some UI work, I think that will be good, so that we have a sense of UI, how things are working.
+
+530
+00:52:05.910 --> 00:52:09.799
+Asela Illayapparachchi: Currently, we have, we can talk with individuals.
+
+531
+00:52:11.090 --> 00:52:15.599
+Annabel Tukiman: But we're also supposed to be able to talk with the team brain versus the… and the code brain.
+
+532
+00:52:15.970 --> 00:52:17.620
+Annabel Tukiman: Modeling European.
+
+533
+00:52:20.240 --> 00:52:24.840
+Asela Illayapparachchi: Here, here, another thing is, like, I haven't explored, that how,
+
+534
+00:52:25.870 --> 00:52:30.049
+Asela Illayapparachchi: How these, assertions and everything are working underneath.
+
+535
+00:52:30.500 --> 00:52:41.039
+Asela Illayapparachchi: Right, can you, like, go through and… I mean, here it doesn't, so it will do a syncing up. Can you kind of, like, clean up the sync, stand-up sync?
+
+536
+00:52:41.950 --> 00:52:45.519
+Asela Illayapparachchi: So that, the stand-up sync should happen every day.
+
+537
+00:52:45.980 --> 00:52:46.700
+Asela Illayapparachchi: Right?
+
+538
+00:52:49.130 --> 00:52:54.110
+Asela Illayapparachchi: So this was the… This was one of the syncs that has happened.
+
+539
+00:52:54.600 --> 00:53:00.099
+Asela Illayapparachchi: Right here, I think one thing is, like, we need to, like, show this bit formatted based on markdown.
+
+540
+00:53:01.600 --> 00:53:06.709
+Asela Illayapparachchi: And then, then we create these assertions. Assertions are more like this,
+
+541
+00:53:07.000 --> 00:53:10.190
+Asela Illayapparachchi: Claims in the, in the, in the conversation, right?
+
+542
+00:53:13.390 --> 00:53:18.619
+Asela Illayapparachchi: And I think, like, in the repository database side, I believe, like, they should have this,
+
+543
+00:53:18.770 --> 00:53:23.989
+Asela Illayapparachchi: tables created. If not, like, we need to see that whether it is just a UI thing, or…
+
+544
+00:53:24.320 --> 00:53:27.789
+Asela Illayapparachchi: Just a… I mean, is there a backing for it?
+
+545
+00:53:46.750 --> 00:53:47.520
+Annabel Tukiman: We're doing?
+
+546
+00:53:47.890 --> 00:53:55.590
+Annabel Tukiman: Are you also storing the personal access tokens in the database, or how… Is that…
+
+547
+00:53:57.580 --> 00:53:59.980
+Asela Illayapparachchi: Access tokens for what, the…
+
+548
+00:53:59.980 --> 00:54:01.720
+Annabel Tukiman: What do I get to…
+
+549
+00:54:02.950 --> 00:54:07.530
+Asela Illayapparachchi: Oh, no, GitTi doesn't have… since it is locally hosted, yes.
+
+550
+00:54:09.800 --> 00:54:15.750
+Annabel Tukiman: Oh, sorry, then the… in the UI, when they ask for the access token, that part is no longer required.
+
+551
+00:54:16.010 --> 00:54:19.590
+Asela Illayapparachchi: Yes. Yeah, we don't… at this moment, we don't need that.
+
+552
+00:54:25.290 --> 00:54:28.050
+Asela Illayapparachchi: What was the password?
+
+553
+00:54:30.220 --> 00:54:30.900
+Asela Illayapparachchi: Cleo.
+
+554
+00:54:40.020 --> 00:54:43.520
+Asela Illayapparachchi: I forgot the password, I think I need to ask,
+
+555
+00:55:26.900 --> 00:55:27.970
+Asela Illayapparachchi: This one.
+
+556
+00:55:56.120 --> 00:55:57.130
+Asela Illayapparachchi: Oh, that's…
+
+557
+00:56:18.500 --> 00:56:25.550
+Asela Illayapparachchi: So this, Lambic is, the Python library for… Git handling.
+
+558
+00:56:26.620 --> 00:56:30.649
+Asela Illayapparachchi: Just, just check that. That may be also a thing that,
+
+559
+00:56:35.810 --> 00:56:40.979
+Asela Illayapparachchi: So here… Okay, it is only for handling the version numbers.
+
+560
+00:56:43.060 --> 00:56:46.079
+Asela Illayapparachchi: Okay, yeah, assertions were kept separately.
+
+561
+00:56:46.490 --> 00:56:53.219
+Asela Illayapparachchi: So we… I mean, in a database level, we were kind of handling assertions, and handling that part.
+
+562
+00:57:00.080 --> 00:57:02.770
+Asela Illayapparachchi: Synchron ID, member ID, answer ID text.
+
+563
+00:57:08.080 --> 00:57:14.840
+Asela Illayapparachchi: So, assertions, I think, still in the… not in the second brain, it is kept in the database for the team brain.
+
+564
+00:57:15.400 --> 00:57:18.100
+Asela Illayapparachchi: I think we need aft assertions are cleared out.
+
+565
+00:57:18.250 --> 00:57:22.399
+Asela Illayapparachchi: We should insert into the second brain. Sorry, team brain.
+
+566
+00:57:23.420 --> 00:57:25.400
+Asela Illayapparachchi: That part is not created.
+
+567
+00:57:38.460 --> 00:57:41.610
+Ameen A: Anyone has used to call the hackathon key?
+
+568
+00:57:43.530 --> 00:57:47.319
+Asela Illayapparachchi: Yeah, I think we have to wait, right? Another 4… 4 hours?
+
+569
+00:57:47.760 --> 00:57:57.040
+Annabel Tukiman: Yeah, I think, it's only accessible in Pacific time, midnight of June 8th Pacific time, so it's 3 PM here, I think.
+
+570
+00:57:57.600 --> 00:57:59.080
+Ameen A: Oh, that's lateness.
+
+571
+00:57:59.080 --> 00:58:00.070
+Annabel Tukiman: Yeah.
+
+572
+00:58:02.230 --> 00:58:09.469
+Asela Illayapparachchi: just have a look at the code, and then, yeah, do some… I mean, do initial… initial one, so then we all have a feeling about what is the project about.
+
+573
+00:58:10.160 --> 00:58:10.700
+Asela Illayapparachchi: Oh.
+
+574
+00:58:11.230 --> 00:58:16.610
+Ameen A: Because I, I exhausted my other Claudia QHAs for self-learning.
+
+575
+00:58:16.890 --> 00:58:17.610
+Ameen A: So…
+
+576
+00:58:17.610 --> 00:58:22.809
+Annabel Tukiman: My other… yeah. My other API key, I think the workspace is closed already, so I…
+
+577
+00:58:24.460 --> 00:58:27.810
+Asela Illayapparachchi: So AIFSD was closed, right?
+
+578
+00:58:29.230 --> 00:58:30.719
+Asela Illayapparachchi: I asked Sona.
+
+579
+00:58:33.240 --> 00:58:34.620
+Asela Illayapparachchi: So this,
+
+580
+00:58:55.390 --> 00:58:57.679
+Asela Illayapparachchi: Oh, yeah, I see that I cannot go back.
+
+581
+00:58:59.090 --> 00:58:59.969
+Asela Illayapparachchi: Okay, yeah.
+
+582
+00:59:00.640 --> 00:59:06.840
+Asela Illayapparachchi: So, this one was closed. Okay, now it is up. I think it should be up. Yeah, earlier… oh, no, I saw it, but it's…
+
+583
+00:59:06.840 --> 00:59:10.449
+Ameen A: It's up a lot since last week, but the problem is.
+
+584
+00:59:10.840 --> 00:59:11.600
+Asela Illayapparachchi: the keystone.
+
+585
+00:59:11.880 --> 00:59:16.270
+Ameen A: the, the Keith, I keep getting in Reddit key.
+
+586
+00:59:17.240 --> 00:59:17.810
+Asela Illayapparachchi: Okay.
+
+587
+00:59:17.810 --> 00:59:20.090
+Ameen A: produce, generated API key.
+
+588
+00:59:27.270 --> 00:59:30.719
+Asela Illayapparachchi: Okay, so for Annapil, what you can do is,
+
+589
+00:59:39.170 --> 00:59:41.740
+Annabel Tukiman: Oh, sorry, is Arcella speaking right now?
+
+590
+00:59:41.740 --> 00:59:44.140
+Asela Illayapparachchi: Oh, sorry, yeah. Can you hear me? Yeah.
+
+591
+00:59:45.060 --> 00:59:46.170
+Annabel Tukiman: Oh, yes.
+
+592
+00:59:46.430 --> 00:59:47.090
+Asela Illayapparachchi: Okay.
+
+593
+00:59:48.250 --> 00:59:55.830
+Asela Illayapparachchi: No, I was thinking, like, what, what you can do is, I mean, simple enough work, like, so that you can start using superpowers and…
+
+594
+00:59:56.090 --> 00:59:58.340
+Asela Illayapparachchi: Have you used WooCommerce? No, not yet, right?
+
+595
+01:00:00.140 --> 01:00:02.690
+Asela Illayapparachchi: They try one, an activity like,
+
+596
+01:00:21.330 --> 01:00:26.779
+Asela Illayapparachchi: Okay, can you work on, like, organizing this team brain, the syncing work, like,
+
+597
+01:00:27.990 --> 01:00:32.250
+Asela Illayapparachchi: How to make it more, friendly to understand, user-friendly to understand.
+
+598
+01:00:32.680 --> 01:00:35.669
+Asela Illayapparachchi: How and how assertion, like,
+
+599
+01:00:35.930 --> 01:00:40.649
+Asela Illayapparachchi: And another question I had was, like, this only has a one sinking, right?
+
+600
+01:00:41.030 --> 01:00:45.520
+Asela Illayapparachchi: So, ask Claude to, like, plan for another test, run multiple syncing.
+
+601
+01:00:45.960 --> 01:00:52.290
+Asela Illayapparachchi: Scenarios, and see how… how the conflicts around those syncing is kind of handled.
+
+602
+01:00:54.400 --> 01:00:55.860
+Annabel Tukiman: Multiple?
+
+603
+01:00:56.160 --> 01:00:57.969
+Annabel Tukiman: Same scenarios.
+
+604
+01:00:57.970 --> 01:01:01.479
+Asela Illayapparachchi: Yeah, no, yeah, I mean, let's say that it, syncing happened today.
+
+605
+01:01:01.590 --> 01:01:03.390
+Asela Illayapparachchi: And another thing happened tomorrow.
+
+606
+01:01:03.390 --> 01:01:04.630
+Annabel Tukiman: Sure,
+
+607
+01:01:04.630 --> 01:01:08.250
+Asela Illayapparachchi: So, between these two, like, if there's a conflict, how it is.
+
+608
+01:01:08.250 --> 01:01:09.490
+Annabel Tukiman: handled, and…
+
+609
+01:01:09.490 --> 01:01:12.279
+Asela Illayapparachchi: And asked to do a playwright scenario for that.
+
+610
+01:01:14.140 --> 01:01:17.989
+Asela Illayapparachchi: And, try to explore, like, how the conflict's getting handled.
+
+611
+01:01:19.330 --> 01:01:25.979
+Asela Illayapparachchi: Because I think that that may be one of our, I mean, key deliveries, right? I mean, our project is, like.
+
+612
+01:01:26.730 --> 01:01:28.689
+Asela Illayapparachchi: Constructing the team brain.
+
+613
+01:01:29.220 --> 01:01:34.290
+Asela Illayapparachchi: So the biggest point is in the team brain is, how the conflicts are getting handled.
+
+614
+01:01:41.650 --> 01:01:47.099
+Asela Illayapparachchi: And, I mean, if we have, like, a user-level access also, that's good.
+
+615
+01:01:47.310 --> 01:01:53.689
+Asela Illayapparachchi: But I was thinking, like, whether this… that will complicate things, so there will be an admin user.
+
+616
+01:01:53.860 --> 01:01:57.100
+Asela Illayapparachchi: And there was individual users, and they have separate UIs.
+
+617
+01:01:58.970 --> 01:02:03.890
+Asela Illayapparachchi: And they should get notified about the conflicts in their separate UIs.
+
+618
+01:02:07.050 --> 01:02:09.140
+Annabel Tukiman: I think we have to cover that in this…
+
+619
+01:02:10.770 --> 01:02:17.670
+Asela Illayapparachchi: It's not… not far-fetched, because, I mean, I mean, using Claude, it's not a far-fetched.
+
+620
+01:02:17.840 --> 01:02:18.620
+Asela Illayapparachchi: Think.
+
+621
+01:02:20.440 --> 01:02:24.879
+Asela Illayapparachchi: But here, I was wondering, like,
+
+622
+01:02:27.810 --> 01:02:31.579
+Asela Illayapparachchi: Here, all are from Bob, or is it both Bob and Alice?
+
+623
+01:02:32.280 --> 01:02:39.539
+Asela Illayapparachchi: Here, the assertion doesn't mention… okay, here it's mentioned. So, another thing is, like, are you taking a small knot, like…
+
+624
+01:02:40.040 --> 01:02:45.870
+Asela Illayapparachchi: check, check, put the user's name in assertions. Like, here, this assertion doesn't mention…
+
+625
+01:02:45.870 --> 01:02:46.660
+Annabel Tukiman: column.
+
+626
+01:02:46.970 --> 01:02:47.510
+Asela Illayapparachchi: Yeah.
+
+627
+01:02:49.970 --> 01:02:55.219
+Asela Illayapparachchi: Right? And as well as, like, an instructor asked Playwright to create another scenario where
+
+628
+01:02:55.800 --> 01:03:03.900
+Asela Illayapparachchi: I mean, scenarios are, like, conflicts within one user itself. This conflict is, like, two assertions Bob has told.
+
+629
+01:03:04.630 --> 01:03:05.120
+Annabel Tukiman: Right?
+
+630
+01:03:05.120 --> 01:03:09.520
+Asela Illayapparachchi: But we need to have conflicts between two assertions.
+
+631
+01:03:09.720 --> 01:03:19.670
+Asela Illayapparachchi: Bob and Alice made, like, how that conflict resolution works, and how… how the end state looks like after the assertion… the conflict has been, cleared.
+
+632
+01:03:20.690 --> 01:03:21.350
+Annabel Tukiman: Hmm.
+
+633
+01:03:24.480 --> 01:03:28.160
+Asela Illayapparachchi: Right, so, because then, in the next sync, how it will happen?
+
+634
+01:03:29.330 --> 01:03:30.150
+Asela Illayapparachchi: So…
+
+635
+01:03:30.150 --> 01:03:30.530
+Annabel Tukiman: Hmm.
+
+636
+01:03:32.280 --> 01:03:32.900
+Asela Illayapparachchi: Okay.
+
+637
+01:03:37.110 --> 01:03:42.809
+Asela Illayapparachchi: Yeah, that part, and, like, make it… and here also, like, allowing to communicate with the team, right?
+
+638
+01:03:42.810 --> 01:03:43.570
+Annabel Tukiman: D.
+
+639
+01:03:43.850 --> 01:03:45.540
+Asela Illayapparachchi: Team brain and the court brain.
+
+640
+01:03:48.160 --> 01:03:55.840
+Asela Illayapparachchi: So you can, like, work on this particular UI, Team Rain UI. So, I mean, non-configure and Team Rain… team members.
+
+641
+01:03:57.120 --> 01:03:59.389
+Ameen A: adding it to, you know, just…
+
+642
+01:03:59.960 --> 01:04:04.190
+Ameen A: I mean, this adds it, but it just does it through a manual way, so it's just much more…
+
+643
+01:04:04.390 --> 01:04:05.750
+Ameen A: Through an automated…
+
+644
+01:04:06.720 --> 01:04:07.460
+Asela Illayapparachchi: Yeah.
+
+645
+01:04:14.020 --> 01:04:17.850
+Asela Illayapparachchi: I will try out these, Brains Wikis,
+
+646
+01:04:18.550 --> 01:04:23.770
+Asela Illayapparachchi: Because I think it may require some more tokens to make it work.
+
+647
+01:04:24.500 --> 01:04:27.220
+Asela Illayapparachchi: So let me try that part.
+
+648
+01:04:32.910 --> 01:04:38.630
+Asela Illayapparachchi: Shall we connect again in the evening, like, to see any, any issues and how things are?
+
+649
+01:04:39.620 --> 01:04:43.150
+Asela Illayapparachchi: So we get the tokens, API key at 3PM.
+
+650
+01:04:44.130 --> 01:04:46.050
+Asela Illayapparachchi: 4.30.
+
+651
+01:04:47.710 --> 01:04:51.660
+Asela Illayapparachchi: So we have, like, 4 or 5 o'clock, like, for a short, short meeting, like.
+
+652
+01:04:52.350 --> 01:04:55.550
+Asela Illayapparachchi: To resolve any, any conflicts and align ourselves.
+
+653
+01:04:57.640 --> 01:04:58.340
+Ameen A: Better.
+
+654
+01:04:59.740 --> 01:05:00.900
+Asela Illayapparachchi: Is that finer?
+
+655
+01:05:01.430 --> 01:05:02.479
+Ameen A: Yeah, that's fine.
+
+656
+01:05:02.970 --> 01:05:04.650
+Annabel Tukiman: Okay. Yep.
+
+657
+01:05:07.320 --> 01:05:16.780
+Asela Illayapparachchi: And, like, meanwhile, I think you can check the code, because I think diaxis forms are quite easy to read, like, how to configure a project, I mean, just to get a sense.
+
+658
+01:05:17.990 --> 01:05:26.030
+Asela Illayapparachchi: I mean, generated, but the documentation is pretty clean, not very… Robos.
+
+659
+01:05:27.640 --> 01:05:28.210
+Ameen A: better.
+
+660
+01:05:30.870 --> 01:05:31.600
+Ameen A: Hmm…
+
+661
+01:05:31.600 --> 01:05:32.140
+Asela Illayapparachchi: True.
+
+662
+01:05:32.720 --> 01:05:33.620
+Ameen A: Okay, sure.
+
+663
+01:05:34.240 --> 01:05:35.170
+Ameen A: Yeah.
+
+664
+01:05:36.030 --> 01:05:40.019
+Asela Illayapparachchi: So, for videos to play, you need to open them in the web browser.
+
+665
+01:05:41.880 --> 01:05:43.659
+Asela Illayapparachchi: the WebM files, yeah.
+
+666
+01:05:46.260 --> 01:05:53.270
+Asela Illayapparachchi: Yeah, and just check superpower past specs and plans, like, you get an idea, like, what the project is having.
+
+667
+01:05:57.850 --> 01:06:00.020
+Ameen A: The other one you mentioned is good tea, isn't it?
+
+668
+01:06:00.520 --> 01:06:07.840
+Asela Illayapparachchi: Yeah, Git 3. Git 3 is already there, like, I mean, once you start the Docker container, like, it will… in the Docker Compose.
+
+669
+01:06:08.370 --> 01:06:10.390
+Asela Illayapparachchi: get these there.
+
+670
+01:06:11.480 --> 01:06:14.169
+Asela Illayapparachchi: Yeah, yeah, getti init, and getti.
+
+671
+01:06:14.420 --> 01:06:18.690
+Asela Illayapparachchi: Yeah, it is already there, like, if you start Docker, It'll load it.
+
+672
+01:06:24.800 --> 01:06:28.040
+Ameen A: So it's just like… it's like branching it, isn't it, Gitty?
+
+673
+01:06:29.810 --> 01:06:34.100
+Asela Illayapparachchi: You know, it's the same as a GitHub, but it is, hosting locally.
+
+674
+01:06:36.030 --> 01:06:39.230
+Ameen A: Hosting it locally, and what are the benefits of using that?
+
+675
+01:06:39.910 --> 01:06:46.400
+Asela Illayapparachchi: No, no, you don't have to have that API key, and it will be, like, a very open Git repository.
+
+676
+01:06:46.860 --> 01:06:47.680
+Ameen A: Okay.
+
+677
+01:06:48.630 --> 01:06:54.300
+Ameen A: And we want to use, in terms of generating the team links, the GitHub links, we want to use GitT.
+
+678
+01:06:54.670 --> 01:06:56.880
+Asela Illayapparachchi: Yeah, we need to create in Giti.
+
+679
+01:06:57.960 --> 01:07:03.140
+Ameen A: Okay, so that means, you will create those so-called repositories, but locally?
+
+680
+01:07:03.950 --> 01:07:07.149
+Asela Illayapparachchi: Yeah, in, in your, yeah, on local one, yeah.
+
+681
+01:07:07.780 --> 01:07:11.180
+Ameen A: Okay, so it would never be… you'd never have a remote version of it.
+
+682
+01:07:11.910 --> 01:07:17.980
+Asela Illayapparachchi: Yeah, we don't have to do that in this hackathon. I think that will make our lives easy.
+
+683
+01:07:18.110 --> 01:07:20.860
+Asela Illayapparachchi: Because… Everything is local.
+
+684
+01:07:21.210 --> 01:07:21.980
+Ameen A: Okay.
+
+685
+01:07:23.330 --> 01:07:23.700
+Annabel Tukiman: Okay.
+
+686
+01:07:23.700 --> 01:07:24.250
+Ameen A: Cook.
+
+687
+01:07:25.370 --> 01:07:30.920
+Annabel Tukiman: Wait, sorry, Asal, I just noticed that Docker Desktop is, like, in the banned software list.
+
+688
+01:07:31.060 --> 01:07:32.180
+Annabel Tukiman: Is it?
+
+689
+01:07:33.580 --> 01:07:36.909
+Annabel Tukiman: the Docker Desktop Free, Docker Personal?
+
+690
+01:07:37.620 --> 01:07:40.349
+Asela Illayapparachchi: But, I'm not signing in.
+
+691
+01:07:40.850 --> 01:07:41.710
+Annabel Tukiman: Oh.
+
+692
+01:07:43.020 --> 01:07:44.350
+Annabel Tukiman: Oh, okay.
+
+693
+01:07:44.390 --> 01:07:50.800
+Asela Illayapparachchi: I think the issue is, if you sign in, like, your repositories will be… go to, like,
+
+694
+01:07:51.310 --> 01:07:53.629
+Asela Illayapparachchi: the Docker side, right?
+
+695
+01:07:55.680 --> 01:07:57.369
+Asela Illayapparachchi: Is it, is it, I, I thought.
+
+696
+01:07:59.320 --> 01:08:00.020
+Annabel Tukiman: if…
+
+697
+01:08:00.020 --> 01:08:07.269
+Asela Illayapparachchi: If not, like, yeah, I'll all… like, can you check? So then I can also switch back to Collier, sorry, Colema.
+
+698
+01:08:09.040 --> 01:08:11.770
+Asela Illayapparachchi: I thought, like, if you are not signing in, that's fine.
+
+699
+01:08:13.220 --> 01:08:15.890
+Annabel Tukiman: I'm not too sure…
+
+700
+01:08:16.180 --> 01:08:18.680
+Asela Illayapparachchi: Yeah, let's… let's ask the buddy.
+
+701
+01:08:19.710 --> 01:08:22.270
+Asela Illayapparachchi: Oh, no, it's in the band list right now.
+
+702
+01:08:49.509 --> 01:08:54.169
+Annabel Tukiman: The reason they gave was about using a paid subscription instead of…
+
+703
+01:08:57.429 --> 01:09:00.149
+Annabel Tukiman: Doctor desktop requires a paid subscription.
+
+704
+01:09:14.680 --> 01:09:18.210
+Asela Illayapparachchi: Is it because, like, we can't share things or something?
+
+705
+01:09:25.130 --> 01:09:26.979
+Asela Illayapparachchi: No, Docker Desktop Team, right?
+
+706
+01:09:30.330 --> 01:09:31.729
+Annabel Tukiman: But we have a TV.
+
+707
+01:09:36.590 --> 01:09:37.989
+Asela Illayapparachchi: This is a Docker desktop.
+
+708
+01:09:44.160 --> 01:09:48.199
+Asela Illayapparachchi: Since you're not sharing, there's nothing… Going in or outright.
+
+709
+01:09:48.810 --> 01:09:50.180
+Asela Illayapparachchi: Because I had that,
+
+710
+01:09:50.810 --> 01:09:59.729
+Asela Illayapparachchi: the postman was not allowed, because Postman doesn't allow to run Postman without connecting to its central server.
+
+711
+01:10:02.430 --> 01:10:07.980
+Asela Illayapparachchi: So then our… every postman request or responses will be saved in remotely.
+
+712
+01:10:08.200 --> 01:10:13.630
+Asela Illayapparachchi: And that remote repository doesn't comply with, safety regulations, like,
+
+713
+01:10:14.450 --> 01:10:21.970
+Asela Illayapparachchi: Based on those, like, HIPAA, those, any, any of those, any of them, like, done by NGDPROs, anything.
+
+714
+01:10:22.610 --> 01:10:25.630
+Asela Illayapparachchi: So that is why it was… Not beloved.
+
+715
+01:10:26.850 --> 01:10:28.129
+Asela Illayapparachchi: Did you lose it?
+
+716
+01:10:28.600 --> 01:10:32.660
+Asela Illayapparachchi: Yeah, the reason for the postman not allowing in ThoughtWorks.
+
+717
+01:10:33.210 --> 01:10:38.459
+Asela Illayapparachchi: In the Docker desktop, I'm not sure, like, why it is, sounds like it's.
+
+718
+01:10:38.460 --> 01:10:39.280
+Annabel Tukiman: short.
+
+719
+01:10:39.550 --> 01:10:41.190
+Annabel Tukiman: Oh, okay.
+
+720
+01:10:49.850 --> 01:10:54.890
+Annabel Tukiman: But the reason also seems a bit… No.
+
+721
+01:10:56.250 --> 01:10:58.310
+Annabel Tukiman: I don't really understand anything.
+
+722
+01:11:15.960 --> 01:11:17.779
+Asela Illayapparachchi: Oh, oh, is it,
+
+723
+01:11:21.290 --> 01:11:27.390
+Asela Illayapparachchi: It's a… it's a… Collaboration issue, like, since we are a corporate, we cannot use it.
+
+724
+01:11:28.680 --> 01:11:32.909
+Ameen A: Hey, Tim, I'm just going to step out for a bit, maybe I'll connect with you guys later.
+
+725
+01:11:33.290 --> 01:11:39.800
+Asela Illayapparachchi: Okay, yeah, we can connect. Yeah, I think another thing is, like, try to use Colima, then I'll also try to use it.
+
+726
+01:11:41.190 --> 01:11:43.910
+Ameen A: I've never used that one player out. Okay.
+
+727
+01:11:43.910 --> 01:11:48.100
+Asela Illayapparachchi: Yeah. We'll connect in, 4, 5 p.m. in Singapore time.
+
+728
+01:11:48.340 --> 01:11:49.639
+Ameen A: Alright, good, thank you.
+
+729
+01:11:49.870 --> 01:11:50.770
+Annabel Tukiman: Thank you.
+
+730
+01:11:51.710 --> 01:11:52.410
+Annabel Tukiman: That's great.
+
+731
+01:11:53.060 --> 01:11:53.620
+Ameen A: Right.
+
+732
+01:12:30.760 --> 01:12:32.679
+Annabel Tukiman: Wait, sorry, Asila.
+

@@ -31,5 +31,18 @@ How the team framed the core distinction underpinning [[brain-sense]].
 second brain wraps RAG-style query with a synthesis-at-ingest step. Both are
 knowledge-management systems; the second brain originated as a *personal* KMS
 (see "Building a Second Brain", Tiago Forte, 2022 — pre-LLM).
+[[asela-illayapparachchi]]'s term (2026-05-20, answering the "isn't this just
+RAG?" challenge): **agentic pre-synthesization** — the harness synthesizes
+ahead of time, not at prompt time.
 
-## Related → [[ingestion-archetypes-ontologies]], [[team-brain-merging]], [[brain-sense]]
+## Differentiation from products
+- **Glean** (enterprise search): retrieves, doesn't synthesize — "a second
+  brain is a synthesizer that creates something new" (2026-05-19). In the
+  pitch deck: objective-only RAG with no subjective layer.
+- **Notebook LM**: answers only from pre-existing sources, creates no new
+  knowledge; the second brain *evolves* — Q&A interactions persist as rationale
+  trails (e.g. "why Gitea was selected"), so the brain compounds (2026-06-08).
+- **Confluence-style wikis**: explicit but manual; only up-to-date at creation,
+  then decay — continuous ingestion fixes this (Ameen, 2026-05-19).
+
+## Related → [[ingestion-archetypes-ontologies]], [[team-brain-merging]], [[knowledge-drift]], [[brain-sense]]

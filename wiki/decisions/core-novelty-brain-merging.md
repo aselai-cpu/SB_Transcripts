@@ -1,10 +1,10 @@
 ---
 type: decision
 title: Core novelty is merging individual brains into a team brain
-date: 2026-06-02
+date: 2026-05-19
 status: decided
 project: "[[brain-sense]]"
-source: "[[2026-06-02-brain-sense-design-discussion]]"
+source: "[[2026-05-19-brain-sense-ideation]]"
 ---
 
 # Decision: The novel contribution is brain merging
@@ -15,6 +15,11 @@ single-user second brain itself (which is the established Karpathy pattern).
 
 **Why.** The single-user second brain is well-trodden. The team-brain merge is
 where the team sees a genuinely new construct worth building and demoing.
+
+**Provenance.** First agreed at the origin meeting
+([[2026-05-19-brain-sense-ideation]], consensus called by [[ameen-a]]:
+"multiple second brains converging into one — that's all"); reaffirmed and
+elaborated 2026-06-02 ([[2026-06-02-brain-sense-design-discussion]]).
 
 **How.** Members ingest shared sources independently → divergent wikis (model
 randomness + different [[ingestion-archetypes-ontologies|archetypes]]). A central

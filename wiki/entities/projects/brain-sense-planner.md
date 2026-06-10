@@ -1,7 +1,7 @@
 ---
 type: project
 title: Brain Sense Planner
-status: planned
+status: built
 parent: "[[brain-sense]]"
 tags: [component, setup-wizard, deliverable]
 owner: "[[asela-illayapparachchi]]"
@@ -10,24 +10,33 @@ source: "[[2026-06-03-brain-sense-ontology-deep-dive]]"
 
 # Brain Sense Planner
 
-**Component / setup wizard for [[brain-sense]].** A website that bootstraps a
-team's brains so members don't start from a bare local machine.
+**Setup wizard for [[brain-sense]].** A web app that bootstraps a team's brains
+so members don't start from a bare local machine.
 
-## Purpose
-Log in → describe the project → add team members (each picks an
-[[ingestion-archetypes-ontologies|archetype]]) → the Planner creates the GitHub
-team repo + individual member repos and any initial LLM scaffolding. Members then
-download and start working.
-
-- **MVP**: create one team repo + N member repos (no archetypes yet — brains can
-  start empty).
-- Subject to the repo **privacy** question (public-first; private needed for
-  Singapore public-sector work) — see [[brain-sense]].
+## Evolution
+- **2026-06-03** — conceived as a website creating GitHub team + member repos
+  ([[2026-06-03-brain-sense-ontology-deep-dive]]); POC built that day by Asela
+  ("I just let Claude decide what to do").
+- **2026-06-04** — POC demoed ([[2026-06-04-brain-sense-merging-strategies]]):
+  Dockerized React/Next.js + FastAPI + Postgres; wizard took project
+  description, brain-repo links, optional code-repo link, GitHub token, members
+  + GitHub usernames, and offered a downloadable **brain.zip** template. Future
+  "passive" mode floated: Zoom API ingests conversations automatically.
+- **2026-06-08** — GitHub plumbing dropped for local **Gitea**
+  ([[use-local-gitea]]): backend auto-creates one org per project (team-brain +
+  code-brain repos at setup; member repos when members are added); repo-URL and
+  PAT fields removed ([[2026-06-08-brain-sense-prototype-walkthrough]]).
+- **2026-06-09** — wizard instantiates brains from the **six template repos**
+  and asks the user to pick summarization vs ontology flavor at team creation
+  ([[brain-templates-two-flavors]]); target UX = a single screen (project name,
+  description, members; code-repo URL optional); bootstrap script interviews
+  the user. Known bugs: broken repo links on the configure page (need
+  localhost URLs), Git-token field removed
+  ([[2026-06-09-brain-sense-pitch-review]]).
 
 ## Status
-Planned. [[asela-illayapparachchi]] to **write a spec** and **build it via
-Claude/Superpowers** (nothing by hand), then share a **Playwright** WebM walkthrough.
+Built and working (demoed by [[ameen-a]] on 2026-06-09 creating a project with
+auto-provisioned local repos). Remaining: template integration polish, code-
+brain repo creation, single-screen cleanup — all before the 06-12 submission.
 
-> Stub — expand when the spec exists; ingest the spec as a source.
-
-## Related → [[brain-sense]], [[future-directions]], [[2026-06-03-brain-sense-ontology-deep-dive]]
+## Related → [[brain-sense]], [[use-local-gitea]], [[brain-templates-two-flavors]], [[future-directions]]

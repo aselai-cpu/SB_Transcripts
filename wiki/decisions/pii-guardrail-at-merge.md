@@ -1,25 +1,34 @@
 ---
 type: decision
-title: Add a PII guardrail at merge time
+title: PII guardrail — keep PII out of the shared team brain
 date: 2026-06-03
-status: proposed
+status: in-progress
 project: "[[brain-sense]]"
 source: "[[2026-06-03-brain-sense-ontology-deep-dive]]"
 ---
 
-# Decision: PII guardrail at merge
+# Decision: PII guardrail
 
-**Decision (proposed).** When merging individual brains into the team brain,
-apply a **guardrail that excludes personally identifiable information** from the
-central wiki.
+**Decision.** Personally identifiable information never enters the shared team
+brain. Originally framed as a merge-time filter; by 2026-06-09 the mechanism
+moved earlier — **at ingestion/commit time on individual brains** too.
 
-**Why.** Ingestion faithfully captures off-topic chat (the meeting opened with
-religion/nationality). Useful as context in a *personal* brain, but such PII
-should not flow into a shared/central team brain — especially given Singapore
-public-sector sensitivity (raised by [[annabel-tukiman]]).
+**Why.** Ingestion faithfully captures off-topic chat (e.g. "your name is
+Asela, I'm from Sri Lanka"). Useful as context in a *personal* brain, but PII
+must not flow into a shared brain — Singapore public-sector sensitivity
+(raised by [[annabel-tukiman]]; privacy flagged from day 1 on
+[[2026-05-19-brain-sense-ideation]], where Ameen proposed the PR-consent
+workflow: every conversation participant must approve promotion).
 
-**How.** A merge-time filter classifies content; PII is dropped or quarantined
-before it reaches the team brain. Interacts with the broader privacy question
-(public vs private repos) tracked on [[brain-sense]].
+**How (concretized over time).**
+- 2026-06-04: **redaction at merge** (local retention optional); an
+  expose/deny **manifest**; pre-merge privacy review as a Claude **hook**;
+  candidate GDPR/HIPAA/repo-scanning tool integration
+  ([[2026-06-04-brain-sense-merging-strategies]]).
+- 2026-06-09: **GitLeaks / TruffleHog-style tools as Claude pre-commit hooks**
+  using AI to detect PII before content is committed to git —
+  [[ameen-a]] researching ([[2026-06-09-brain-sense-pitch-review]]).
+- Related consent rule: whole-team meetings ingest directly into the team
+  brain; 1:1/pair sessions only via individual brains.
 
-## Related → [[team-brain-merging]], [[brain-sense]]
+## Related → [[team-brain-merging]], [[brain-hierarchy]], [[brain-sense]]
