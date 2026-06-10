@@ -83,3 +83,13 @@ mid-batch; ingested same day). Created
 [[brain-sense]] (video slipped to planning; Neo repo + Zoom-URL submission),
 [[apec-ai-hackathon]] (organizers Matt/Truong; mentor "Kim"), all 3 people
 pages (action items as of 06-10), `index.md`.
+
+## [2026-06-10] query | 5-minute Round 1 presentation plan → filed
+Question: "plan a 5-minute presentation based on the conversations."
+Synthesized from [[2026-06-10-brain-sense-video-planning]] (storyboard),
+[[2026-06-09-brain-sense-pitch-review]] (deck content), [[apec-ai-hackathon]]
+(format constraints). Filed as [[round1-presentation-plan]]: ≤1 min problem
+(knowledge drift / cognitive debt) → 2.5 min demo (wizard → Obsidian →
+stand-up sync → conflict resolution → cross-brain query) → judge-proofing
+(differentiation, implicit hallucination answer, PII) → future vision + close.
+Linked from [[brain-sense]] hub and `index.md`.

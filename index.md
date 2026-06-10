@@ -54,6 +54,7 @@ Updated on every ingest.
 - [[team-brain-value-propositions]] — onboarding, resurrection, misunderstanding-fix, claim-verify, spec-gap.
 - [[team-psychology-and-intersubjectivity]] — Big Five/MBTI/Jung; intersubjectivity.
 - [[future-directions]] — speculative value-add: analytics, simulations, archetype agents, onboarding-by-story, org brains.
+- [[round1-presentation-plan]] — filed query: timed 5-minute Round 1 presentation plan (problem → demo → judge-proofing → vision).
 
 ## Sources
 - _(transcript raw sources are summarized by their meeting pages above)_

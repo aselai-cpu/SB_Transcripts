@@ -75,7 +75,8 @@ everything; the Merger became the stand-up sync + assertion pipeline.)
   to the US Thursday morning; Ameen possibly in office Thursday).
   ⚠️ Slipped: 06-10 went to *planning* the video (storyboard agreed, deck
   condensed to 15 slides `pitch.html`) — recording still pending
-  ([[2026-06-10-brain-sense-video-planning]]).
+  ([[2026-06-10-brain-sense-video-planning]]). Consolidated timed plan:
+  [[round1-presentation-plan]].
 - Submission: video recorded on **Zoom** (form expects a Zoom URL); code in a
   **Neo (company) repo**, per organizer Matt.
 - Demo = dogfooding Brain Sense on itself: team brain from the team's own
