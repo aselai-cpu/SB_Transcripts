@@ -34,8 +34,9 @@ have a very clear statement."*
   technical debt); cite industry studies on the AI era (copy-paste up,
   refactoring down, churn up — verify the exact source/numbers before putting
   them on camera, else keep it qualitative).
-- Best evidence: *this prototype was built by AI, and its author never read the
-  generated code* — drift happened to the team this very week.
+- Best evidence: *teams everywhere now ship working, AI-generated code that no
+  human has fully read* — verified by tests and demos, understood by no one in
+  depth. The understanding gap is already in production across the industry.
 - One infographic: the three-brain diagram — code brain = objective, individual
   brains = subjective, team brain = intersubjective.
 
