@@ -23,12 +23,17 @@ the functionality**.
 ## 0:00–1:00 — Problem: knowledge drift (hard cap at 1 minute)
 Ameen's rule: *"if we explain it for more than a minute, that means we don't
 have a very clear statement."*
-- Hook: **"Code is objective. Understanding is subjective — and the two drift
-  apart. AI makes it worse."** ([[knowledge-drift]])
-- Drift is silent, it compounds, and it's where incidents, bad estimates, and
-  broken onboarding come from. Name it **cognitive debt** (analog of technical
-  debt); cite the GitHub-era stats (copy-paste up 4%, refactoring down, churn
-  up).
+- Hook: **"Code is objective, but understanding is subjective — and that gap
+  is where bugs, rework, and bad decisions are born."** ([[knowledge-drift]])
+  Deliberately universal: drift is a problem for *every* software team, not
+  just AI-assisted ones.
+- Escalation: this has always been true — **AI just turns the dial up**. "Not
+  because AI writes bad code, but because it writes code faster than the team
+  can understand it." (And AI is also how we close the gap — sets up the demo.)
+- Drift is silent, it compounds, and it's named **cognitive debt** (analog of
+  technical debt); cite industry studies on the AI era (copy-paste up,
+  refactoring down, churn up — verify the exact source/numbers before putting
+  them on camera, else keep it qualitative).
 - Best evidence: *this prototype was built by AI, and its author never read the
   generated code* — drift happened to the team this very week.
 - One infographic: the three-brain diagram — code brain = objective, individual
