@@ -73,10 +73,16 @@ everything; the Merger became the stand-up sync + assertion pipeline.)
   advance.
 - Internal plan: video Wednesday 06-10, fixes by Thursday 06-11 (Annabel flies
   to the US Thursday morning; Ameen possibly in office Thursday).
+  ⚠️ Slipped: 06-10 went to *planning* the video (storyboard agreed, deck
+  condensed to 15 slides `pitch.html`) — recording still pending
+  ([[2026-06-10-brain-sense-video-planning]]).
+- Submission: video recorded on **Zoom** (form expects a Zoom URL); code in a
+  **Neo (company) repo**, per organizer Matt.
 - Demo = dogfooding Brain Sense on itself: team brain from the team's own
   conversation logs; code brain from the Brain Sense codebase
-  ([[dogfood-individual-brains-then-merge]]).
+  ([[dogfood-individual-brains-then-merge]]) — including ingesting the 06-10
+  meeting's own transcript to generate the video plan.
 
 ## Team → [[asela-illayapparachchi]], [[ameen-a]], [[annabel-tukiman]]
-## Meetings → [[2026-05-19-brain-sense-ideation]], [[2026-05-20-brain-sense-naming-and-submission]], [[2026-06-02-brain-sense-design-discussion]], [[2026-06-03-brain-sense-ontology-deep-dive]], [[2026-06-04-brain-sense-merging-strategies]], [[2026-06-08-brain-sense-prototype-walkthrough]], [[2026-06-09-brain-sense-morning-sync]], [[2026-06-09-brain-sense-pitch-review]]
+## Meetings → [[2026-05-19-brain-sense-ideation]], [[2026-05-20-brain-sense-naming-and-submission]], [[2026-06-02-brain-sense-design-discussion]], [[2026-06-03-brain-sense-ontology-deep-dive]], [[2026-06-04-brain-sense-merging-strategies]], [[2026-06-08-brain-sense-prototype-walkthrough]], [[2026-06-09-brain-sense-morning-sync]], [[2026-06-09-brain-sense-pitch-review]], [[2026-06-10-brain-sense-video-planning]]
 ## Decisions → [[build-on-karpathy-llm-wiki]], [[core-novelty-brain-merging]], [[zoom-transcripts-primary-source]], [[scope-poc-single-team]], [[start-with-gcp]], [[dogfood-individual-brains-then-merge]], [[adopt-ontology-based-ingestion]], [[pii-guardrail-at-merge]], [[simulated-team-data-for-merging]], [[use-local-gitea]], [[record-conflicts-dont-auto-resolve]], [[brain-templates-two-flavors]]

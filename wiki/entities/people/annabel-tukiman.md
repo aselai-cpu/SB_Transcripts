@@ -45,11 +45,12 @@ privacy conscience of the team. Coined the team name **"Three A's"**
   earlier "on leave from 11 June" note) but available later.
 - Knows iMovie — closest thing the team has to a video editor.
 
-## Action items (as of [[2026-06-09-brain-sense-pitch-review]])
-- Test querying the **team brain and code brain** (not just individuals).
-- Create the **mentor group chat** (mentor + all three members).
-- Playwright multi-sync / cross-user conflict scenarios; dogfood the shared
-  brain zips once Asela pushes them.
+## Action items (as of [[2026-06-10-brain-sense-video-planning]])
+- Build Team/Code Brain query UI as separate **cards** (her proposal,
+  approved); add a people-involved column to assertions.
+- Tested the stand-up sync (5 members × 5 days of synthetic data): output too
+  long, needs a condensed version.
+- Rehearse a 5-min Zoom presentation; mentor call 3 PM 06-10; flies 06-11 AM.
 
 ## Projects → [[brain-sense]]
-## Meetings → [[2026-05-19-brain-sense-ideation]], [[2026-05-20-brain-sense-naming-and-submission]], [[2026-06-02-brain-sense-design-discussion]], [[2026-06-03-brain-sense-ontology-deep-dive]], [[2026-06-04-brain-sense-merging-strategies]], [[2026-06-08-brain-sense-prototype-walkthrough]], [[2026-06-09-brain-sense-morning-sync]], [[2026-06-09-brain-sense-pitch-review]]
+## Meetings → [[2026-05-19-brain-sense-ideation]], [[2026-05-20-brain-sense-naming-and-submission]], [[2026-06-02-brain-sense-design-discussion]], [[2026-06-03-brain-sense-ontology-deep-dive]], [[2026-06-04-brain-sense-merging-strategies]], [[2026-06-08-brain-sense-prototype-walkthrough]], [[2026-06-09-brain-sense-morning-sync]], [[2026-06-09-brain-sense-pitch-review]], [[2026-06-10-brain-sense-video-planning]]

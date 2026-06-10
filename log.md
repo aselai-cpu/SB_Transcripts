@@ -74,3 +74,12 @@ flavor choice), [[start-with-gcp]] (⚠️ superseded for Round 1),
 Notable: origin meetings predate prior ingests — provenance corrected, no
 contradictions; Asela works through his leave (nuance recorded); demo format
 "no slides" supersedes earlier assumptions.
+
+## [2026-06-10] ingest | Brain Sense video planning (2026-06-10 transcript)
+Source: `raw/transcripts/GMT20260610-022818_Recording.transcript.vtt` (appeared
+mid-batch; ingested same day). Created
+[[2026-06-10-brain-sense-video-planning]]. Updated [[pii-guardrail-at-merge]]
+(⚠️ as-built = regex scrubbing hooks, supersedes the GitLeaks/TruffleHog plan),
+[[brain-sense]] (video slipped to planning; Neo repo + Zoom-URL submission),
+[[apec-ai-hackathon]] (organizers Matt/Truong; mentor "Kim"), all 3 people
+pages (action items as of 06-10), `index.md`.

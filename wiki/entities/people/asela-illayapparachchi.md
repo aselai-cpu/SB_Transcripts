@@ -58,10 +58,14 @@ His **HTX** submission was not selected; he believes he **over-engineered / went
 off the requirement**, making the work harder to validate. Takeaway: keep
 deliverables within scope and **validatable**.
 
-## Action items (as of [[2026-06-09-brain-sense-pitch-review]])
-- Push the 6 brain templates into the codebase + wizard fixes (localhost URLs,
-  remove Git-token field, brain repo template); ping the team — 2026-06-09.
-- Finish the pitch deck (trim toward 8–10 slides); video 2026-06-10.
+## Action items (as of [[2026-06-10-brain-sense-video-planning]])
+- ~~Trim the deck~~ done: condensed 43 → **15 slides (`pitch.html`)**.
+- Fix UI regressions (stray "GPT" labels, localhost references, Playwright-
+  overwritten stand-up questions); download & share all Zoom transcripts;
+  ingest the 06-10 transcript and extract the video structure.
+- Record the demo video on Zoom; submit by 2026-06-12 22:59 PT.
+- Was first to try the new Anthropic **Fable** model (06-10): ~2× faster than
+  Opus, comparable reasoning.
 
 ## Projects → [[brain-sense]], [[brain-sense-planner]]
-## Meetings → [[2026-05-19-brain-sense-ideation]], [[2026-05-20-brain-sense-naming-and-submission]], [[2026-06-02-brain-sense-design-discussion]], [[2026-06-03-brain-sense-ontology-deep-dive]], [[2026-06-04-brain-sense-merging-strategies]], [[2026-06-08-brain-sense-prototype-walkthrough]], [[2026-06-09-brain-sense-morning-sync]], [[2026-06-09-brain-sense-pitch-review]]
+## Meetings → [[2026-05-19-brain-sense-ideation]], [[2026-05-20-brain-sense-naming-and-submission]], [[2026-06-02-brain-sense-design-discussion]], [[2026-06-03-brain-sense-ontology-deep-dive]], [[2026-06-04-brain-sense-merging-strategies]], [[2026-06-08-brain-sense-prototype-walkthrough]], [[2026-06-09-brain-sense-morning-sync]], [[2026-06-09-brain-sense-pitch-review]], [[2026-06-10-brain-sense-video-planning]]

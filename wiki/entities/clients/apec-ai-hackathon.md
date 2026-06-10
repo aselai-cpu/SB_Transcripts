@@ -24,9 +24,14 @@ entering. (Treated as the "client/org" context here.)
 - All Singapore teams appear to share the **same mentor** — the team has one
   (busy calendar); contact via group chat
   ([[2026-06-09-brain-sense-pitch-review]]).
-- Coordinators **Tao and Trang** send session invites (e.g. the 2026-06-05
-  2 PM session); the hackathon **Claude API key** unlocked at midnight Pacific
-  on 2026-06-08 (~3 PM SGT).
+- Coordinators **Tao and Trang/Truong** send session invites (e.g. the
+  2026-06-05 2 PM session); the hackathon **Claude API key** unlocked at
+  midnight Pacific on 2026-06-08 (~3 PM SGT).
+- Submission mechanics (per [[2026-06-10-brain-sense-video-planning]]): the
+  form expects a **Zoom video URL**; code should live in a **Neo (company)
+  repo** — organizer **Matt** corrected Truong's earlier personal-repo-is-fine
+  guidance. The team's mentor is apparently named **Kim** (call held 3 PM
+  2026-06-10).
 - Team submission: name **"Three A's"**, project **Brain Sense**, 3 members,
   Python — drafted 2026-05-20, submitted ~2026-05-21
   ([[2026-05-20-brain-sense-naming-and-submission]]).

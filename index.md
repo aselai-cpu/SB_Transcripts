@@ -25,6 +25,7 @@ Updated on every ingest.
 - [[2026-06-08-brain-sense-prototype-walkthrough]] — weekend prototype: Gitea, three brains, stand-up sync, assertions/tensions; Colima switch.
 - [[2026-06-09-brain-sense-morning-sync]] — six brain templates, connected-brain wiring, drift pitch narrative, dogfood-on-itself.
 - [[2026-06-09-brain-sense-pitch-review]] — Reveal.js deck (knowledge drift / cognitive debt), hallucination debate, final-sprint plan.
+- [[2026-06-10-brain-sense-video-planning]] — video storyboard agreed, PII regex scrubbing approved, deck → 15 slides; Neo repo + Zoom URL submission.
 
 ## Decisions
 - [[core-novelty-brain-merging]] — the differentiator is merging brains into a team brain (origin 2026-05-19).
@@ -34,7 +35,7 @@ Updated on every ingest.
 - [[start-with-gcp]] — GCP first ⚠️ superseded for Round 1 by fully-local Gitea/Colima.
 - [[dogfood-individual-brains-then-merge]] — each member builds a brain, then merge; now also dogfooding Brain Sense on itself.
 - [[adopt-ontology-based-ingestion]] — ontology-driven wiki variant; softened to a user-selectable flavor.
-- [[pii-guardrail-at-merge]] — keep PII out of the shared team brain; GitLeaks/TruffleHog Claude pre-commit hooks.
+- [[pii-guardrail-at-merge]] — keep PII out of the shared team brain; built as regex scrubbing hooks (names gap accepted).
 - [[simulated-team-data-for-merging]] — AI-generated fictional 30-day team transcripts to test merging.
 - [[use-local-gitea]] — self-hosted local Gitea replaces GitHub; one org per project, auto-created repos.
 - [[record-conflicts-dont-auto-resolve]] — record tensions, notify in-app, humans (team lead) resolve.

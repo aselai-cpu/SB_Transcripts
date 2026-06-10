@@ -47,12 +47,12 @@ what a hackathon can prove.
   Puppeteer-MCP scraping run (2026-06-04). Got the codebase running via
   **Colima** + Claude Code. Unwell on 2026-06-09 (dental appointment).
 
-## Action items (as of [[2026-06-09-brain-sense-pitch-review]])
-- Research PII filtering (GitLeaks / TruffleHog as Claude pre-commit hooks) —
-  by 2026-06-10.
-- Integrate brain templates into the wizard; optional code-repo-URL field;
-  single-screen cleanup.
-- End-to-end test with Annabel once Asela pushes the templates.
+## Action items (as of [[2026-06-10-brain-sense-video-planning]])
+- ~~PII filtering~~ **done**: built and pushed regex scrubbing hooks (emails/
+  phones/cards/IPs at three pipeline points; names pass through — accepted
+  POC gap). Superseded his own GitLeaks/TruffleHog research.
+- Rehearse a 5-min Zoom presentation; mentor call 3 PM 06-10.
+- Job **interview 2026-06-11**.
 
 ## Projects → [[brain-sense]]
-## Meetings → [[2026-05-19-brain-sense-ideation]], [[2026-05-20-brain-sense-naming-and-submission]], [[2026-06-02-brain-sense-design-discussion]], [[2026-06-03-brain-sense-ontology-deep-dive]], [[2026-06-04-brain-sense-merging-strategies]], [[2026-06-08-brain-sense-prototype-walkthrough]], [[2026-06-09-brain-sense-morning-sync]], [[2026-06-09-brain-sense-pitch-review]]
+## Meetings → [[2026-05-19-brain-sense-ideation]], [[2026-05-20-brain-sense-naming-and-submission]], [[2026-06-02-brain-sense-design-discussion]], [[2026-06-03-brain-sense-ontology-deep-dive]], [[2026-06-04-brain-sense-merging-strategies]], [[2026-06-08-brain-sense-prototype-walkthrough]], [[2026-06-09-brain-sense-morning-sync]], [[2026-06-09-brain-sense-pitch-review]], [[2026-06-10-brain-sense-video-planning]]

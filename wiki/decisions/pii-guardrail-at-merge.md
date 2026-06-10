@@ -28,6 +28,12 @@ workflow: every conversation participant must approve promotion).
 - 2026-06-09: **GitLeaks / TruffleHog-style tools as Claude pre-commit hooks**
   using AI to detect PII before content is committed to git —
   [[ameen-a]] researching ([[2026-06-09-brain-sense-pitch-review]]).
+- 2026-06-10 — **as built** (supersedes the GitLeaks/TruffleHog plan):
+  [[ameen-a]] implemented **deterministic regex scrubbing** (emails, phones,
+  credit cards, IPs) at three pipeline hooks — before the Anthropic API,
+  before DB save, before publishing. Known gap: semantic PII (personal names)
+  passes through — accepted POC limitation. Approved & pushed
+  ([[2026-06-10-brain-sense-video-planning]]).
 - Related consent rule: whole-team meetings ingest directly into the team
   brain; 1:1/pair sessions only via individual brains.
 
